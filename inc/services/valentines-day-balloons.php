@@ -12,6 +12,7 @@ return [
     ],
     'hero_button' => 'Plan My Valentine’s Day Decor',
     'hero_image' => 91,
+    'page_class' => 'hd-val',
     'card_asset' => 'assets/images/valentines-day-balloon-decoration-toronto.webp',
     'sections' => [
         [
