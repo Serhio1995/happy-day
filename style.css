@@ -1160,7 +1160,7 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-bday .service-options-section .service-bullet-list li:nth-child(3n+2):before{background-image:var(--bd-balloon-2)}.hd-bday .service-options-section .service-bullet-list li:nth-child(3n):before{background-image:var(--bd-balloon-3)}
 @media(max-width:600px){.hd-bday .service-options-section .service-bullet-list:after{right:-8px;top:-30px;width:70px;height:52px}}
 /* Room: a balloon bunch fills the space under the heading. */
-.hd-bday .service-room-section .service-prose:after{content:"";grid-column:1;grid-row:1/4;align-self:end;justify-self:start;width:190px;height:200px;margin-top:150px;background:var(--bd-bunch) left bottom/contain no-repeat}
+.hd-bday .service-room-section .service-prose:after{content:"";grid-column:1;grid-row:4;align-self:start;justify-self:start;width:190px;height:200px;margin-top:28px;background:var(--bd-bunch) left bottom/contain no-repeat}
 @media(max-width:900px){.hd-bday .service-room-section .service-prose:after{display:none}}
 /* Price cards get a party hat in the corner. */
 .hd-bday .hd-price-card{border-color:rgba(241,124,164,.22)}
@@ -1217,7 +1217,7 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-wed .service-options-section .service-bullet-list:after{right:-22px;top:-26px;width:66px;height:66px;border:0;border-radius:0;background:var(--wd-seal) center/contain no-repeat;transform:rotate(-12deg);filter:drop-shadow(0 6px 10px rgba(120,40,60,.25))}
 @media(max-width:600px){.hd-wed .service-options-section .service-bullet-list:after{right:-6px;top:-22px;width:52px;height:52px}}
 /* At home: two champagne glasses under the heading. */
-.hd-wed .service-room-section .service-prose:after{content:"";grid-column:1;grid-row:1/4;align-self:end;justify-self:start;width:170px;height:170px;margin-top:190px;background:var(--wd-flutes) left bottom/contain no-repeat}
+.hd-wed .service-room-section .service-prose:after{content:"";grid-column:1;grid-row:4;align-self:start;justify-self:start;width:170px;height:170px;margin-top:28px;background:var(--wd-flutes) left bottom/contain no-repeat}
 @media(max-width:900px){.hd-wed .service-room-section .service-prose:after{display:none}}
 /* Booking steps hang from the string lights; each number wears a ring. */
 .hd-wed .service-process .process-grid{padding-top:104px}
@@ -1263,7 +1263,7 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-corp .service-options-section .service-bullet-list li:before{top:12px;width:18px;height:18px;border-radius:0;background:var(--cp-check-dark) center/contain no-repeat}
 @media(max-width:600px){.hd-corp .service-options-section .service-bullet-list:after{left:auto;right:24px;margin-left:0}}
 /* Branded decor: a venue floor plan under the heading. */
-.hd-corp .service-room-section .service-prose:after{content:"";grid-column:1;grid-row:1/5;align-self:end;justify-self:start;width:230px;height:210px;margin-top:190px;background:var(--cp-plan) left bottom/contain no-repeat}
+.hd-corp .service-room-section .service-prose:after{content:"";grid-column:1;grid-row:4;align-self:start;justify-self:start;width:230px;height:210px;margin-top:28px;background:var(--cp-plan) left bottom/contain no-repeat}
 @media(max-width:900px){.hd-corp .service-room-section .service-prose:after{display:none}}
 /* Booking steps under an opening-day ribbon; numbers as badges on a clip. */
 .hd-corp .service-process .process-grid{padding-top:104px}
@@ -1315,7 +1315,7 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-anniv .service-options-section .service-bullet-list:after{right:-30px;top:-44px;width:104px;height:66px;border:0;border-radius:0;background:var(--an-coins) center/contain no-repeat;transform:rotate(-8deg);filter:drop-shadow(0 6px 10px rgba(37,61,120,.2))}
 @media(max-width:600px){.hd-anniv .service-options-section .service-bullet-list:after{right:-6px;top:-40px;width:80px;height:51px}}
 /* Backdrops and photo areas: a love letter under the heading. */
-.hd-anniv .service-room-section .service-prose:after{content:"";grid-column:1;grid-row:1/4;align-self:end;justify-self:start;width:190px;height:162px;margin-top:180px;background:var(--an-envelope) left bottom/contain no-repeat}
+.hd-anniv .service-room-section .service-prose:after{content:"";grid-column:1;grid-row:4;align-self:start;justify-self:start;width:190px;height:162px;margin-top:28px;background:var(--an-envelope) left bottom/contain no-repeat}
 @media(max-width:900px){.hd-anniv .service-room-section .service-prose:after{display:none}}
 /* Booking steps hang from a string of hearts; each number has a heart charm. */
 .hd-anniv .service-process .process-grid{padding-top:96px}
