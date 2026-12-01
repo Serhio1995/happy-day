@@ -12,6 +12,7 @@ return [
     ],
     'hero_button' => 'Plan My Graduation Decor',
     'hero_image' => 89,
+    'page_class' => 'hd-grad',
     'card_asset' => 'assets/images/graduation-balloon-decoration-toronto.webp',
     'sections' => [
         [
