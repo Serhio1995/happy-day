@@ -171,3 +171,12 @@
 .hd-home .home-process .process-grid .step b{position:static;display:block;width:auto;height:auto;margin:0 0 14px;border:0;border-radius:0;background:none;box-shadow:none;color:#f17ca4;font-size:40px;font-weight:850;line-height:1;letter-spacing:-.04em}
 @media(max-width:900px){.hd-home .home-process .process-grid{padding-top:30px;row-gap:40px}.hd-home .home-process .process-grid .step:nth-child(even){transform:rotate(.5deg)}}
 @media(prefers-reduced-motion:reduce){.hd-home .home-process .process-grid .step{transition:none}}
+
+/* Section backgrounds: flat surfaces instead of rings, blobs and gradient fades.
+   Cream dotted paper under the taped cards, blush for GTA and FAQ, white elsewhere. */
+body .hd-home #about:before,body .hd-home #about:after,body .hd-home .hd-instagram-section:before,body .hd-home .hd-instagram-section:after,body .hd-home .gta-events-section:before,body .hd-home .gta-events-section:after,body .hd-home .why-section:before,body .hd-home .why-section:after,body .hd-home .google-reviews-section:before,body .hd-home .google-reviews-section:after,body .hd-home #contact:before,body .hd-home #contact:after,body .hd-home .home-faq-section:before,body .hd-home .home-faq-section:after,body .hd-home .soft+section:not(.band):before{content:none!important;display:none!important}
+body .hd-home #about,body .hd-home .hd-instagram-section,body .hd-home .why-section,body .hd-home .google-reviews-section,body .hd-home #contact{background:#fff!important}
+body .hd-home #services,body .hd-home .home-process{background:radial-gradient(circle,rgba(37,61,120,.1) 1px,transparent 1.6px) 0 0/24px 24px,#fbf7f1!important}
+body .hd-home .gta-events-section,body .hd-home .home-faq-section{background:#fdf2f5!important}
+body .hd-home .gta-section-wave{display:none!important}
+body .hd-home #contact .quote-copy:before{content:none!important;display:none!important}
