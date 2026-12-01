@@ -1719,3 +1719,6 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-ceil .service-process .process-grid:before{display:none}
 .hd-ceil .hd-instagram-section{background:var(--cl-bunch) 98% 90%/80px no-repeat,#fff!important}
 @media(max-width:600px){.hd-ceil .service-content-section{background-size:60px,auto!important}.hd-ceil .hd-instagram-section{background-size:60px,auto!important}}
+
+/* Ceiling page: no room diagram under the heading. */
+.hd-ceil .service-room-section .service-prose:after{display:none!important}
