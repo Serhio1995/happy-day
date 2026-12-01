@@ -12,6 +12,7 @@ return [
     ],
     'hero_button' => 'Plan My Baby Shower Decor',
     'hero_image' => 78,
+    'page_class' => 'hd-baby',
     'card_asset' => 'assets/images/baby-shower-balloon-decor-toronto.webp',
     'sections' => [
         [
