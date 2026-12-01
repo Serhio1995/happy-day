@@ -15,6 +15,7 @@ return [
     ],
     'hero_button' => 'Plan My Anniversary Decor',
     'hero_image' => 77,
+    'page_class' => 'hd-anniv',
     'card_asset' => 'assets/images/anniversary-balloon-decoration-toronto.webp',
     'sections' => [
         [
