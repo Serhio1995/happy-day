@@ -12,6 +12,7 @@ return [
     ],
     'hero_button' => 'Plan My Ceiling Balloon Setup',
     'hero_image' => 82,
+    'page_class' => 'hd-ceil',
     'card_asset' => 'assets/images/balloon-ceiling-decoration-toronto.webp',
     'sections' => [
         [
