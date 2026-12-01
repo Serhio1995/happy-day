@@ -15,6 +15,7 @@ return [
     ],
     'hero_button' => 'Plan My Mitzvah Decor',
     'hero_image' => 84,
+    'page_class' => 'hd-mitz',
     'card_asset' => 'assets/images/bar-bat-mitzvah-balloon-decoration-toronto.webp',
     'sections' => [
         [
