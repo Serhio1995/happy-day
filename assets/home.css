@@ -155,3 +155,19 @@
 .hero-content.hd-wrap{max-width:1160px}
 .hd-hero h1{max-width:650px}
 @media(max-width:600px){.gta-section-wave{height:38px;margin-top:-38px}}
+
+/* How it works: gift tags hanging from a satin ribbon. */
+.hd-home .home-process{background:#fff}
+.hd-home .home-process .process-grid{gap:26px;padding:84px 0 40px}
+.hd-home .home-process .process-grid:before{top:14px;left:-30px;right:-30px;height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='30' viewBox='0 0 300 30'%3E%3Cpath d='M0 15c50-12 100-12 150 0s100 12 150 0' fill='none' stroke='%23ec6f9b' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M0 13c50-12 100-12 150 0s100 12 150 0' fill='none' stroke='%23ffd0df' stroke-width='1.6'/%3E%3C/svg%3E") 0 0/300px 30px repeat-x;box-shadow:none}
+.hd-home .home-process .process-grid .step{--tag:#f6a7c1;min-height:250px;padding:54px 22px 34px;border:0;border-radius:0;background:none;box-shadow:none;text-align:center;filter:drop-shadow(0 1px 1px rgba(37,61,120,.12)) drop-shadow(0 12px 18px rgba(37,61,120,.1));transform:rotate(-2deg);transform-origin:50% 24px;transition:transform .45s cubic-bezier(.3,1.4,.5,1)}
+.hd-home .home-process .process-grid .step:after{content:"";position:absolute;z-index:-1;inset:0;right:0;top:0;width:auto;height:auto;border:0;border-radius:0;box-shadow:none;background:linear-gradient(to top,var(--tag) 0 9px,transparent 9px),radial-gradient(circle at 50% 24px,transparent 0 6px,#d9b874 6px 9px,#fff 9.5px);clip-path:polygon(30px 0,calc(100% - 30px) 0,100% 30px,100% 100%,0 100%,0 30px)}
+.hd-home .home-process .process-grid .step:before{content:"";position:absolute;z-index:1;left:50%;top:-54px;width:2px;height:78px;margin-left:-1px;border-radius:2px;background:#c9a46a}
+.hd-home .home-process .process-grid .step:nth-child(even){transform:translateY(26px) rotate(2deg)}
+.hd-home .home-process .process-grid .step:nth-child(even):before{top:-80px;height:104px}
+.hd-home .home-process .process-grid .step:nth-child(2){--tag:#93dbc7}.hd-home .home-process .process-grid .step:nth-child(3){--tag:#ffd27a}.hd-home .home-process .process-grid .step:nth-child(4){--tag:#c6b2ef}
+.hd-home .home-process .process-grid .step:hover{transform:rotate(0)}.hd-home .home-process .process-grid .step:nth-child(even):hover{transform:translateY(26px) rotate(0)}
+.hd-home .home-process .process-grid .step b{position:static;display:block;width:auto;height:auto;margin:6px 0 10px;border:0;border-radius:0;background:none;box-shadow:none;color:#e0588a;font-family:Georgia,"Times New Roman",serif;font-size:44px;font-style:italic;font-weight:700;line-height:1;letter-spacing:0}
+.hd-home .home-process .process-grid .step h3{font-size:19px}
+@media(max-width:900px){.hd-home .home-process .process-grid{padding-top:40px;row-gap:34px}.hd-home .home-process .process-grid:before,.hd-home .home-process .process-grid .step:before{display:none}.hd-home .home-process .process-grid .step{min-height:0;padding-bottom:30px}.hd-home .home-process .process-grid .step:nth-child(n){transform:rotate(-1deg)}.hd-home .home-process .process-grid .step:nth-child(even){transform:rotate(1deg)}}
+@media(prefers-reduced-motion:reduce){.hd-home .home-process .process-grid .step{transition:none}}
