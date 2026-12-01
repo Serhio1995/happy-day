@@ -12,6 +12,7 @@ return [
     ],
     'hero_button' => 'Plan My Halloween Decor',
     'hero_image' => 90,
+    'page_class' => 'hd-hall',
     'card_asset' => 'assets/images/halloween-balloon-decoration-toronto.webp',
     'sections' => [
         [
