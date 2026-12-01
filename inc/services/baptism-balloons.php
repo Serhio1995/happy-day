@@ -12,6 +12,7 @@ return [
     ],
     'hero_button' => 'Plan My Baptism Decor',
     'hero_image' => 83,
+    'page_class' => 'hd-bapt',
     'card_asset' => 'assets/images/baptism-balloon-decoration-toronto.webp',
     'sections' => [
         [
