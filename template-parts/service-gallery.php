@@ -8,7 +8,7 @@ $gallery_match=function_exists('hd_get_gallery_category_for_service')
 if(!$gallery_match && !hd_is_location_page()) return;
 
 $gallery_category=$gallery_match['slug'] ?? '';
-$gallery_label=$gallery_match['title'] ?? 'Balloon Decorations';
+$gallery_label=$service_data['gallery_title'] ?? $gallery_match['title'] ?? 'Balloon Decorations';
 
 $gallery_items=function_exists('hd_get_gallery_items_by_category')
   ?hd_get_gallery_items_by_category($gallery_category,0)

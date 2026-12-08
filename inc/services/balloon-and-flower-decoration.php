@@ -14,6 +14,7 @@ return [
     'hero_button' => 'Plan My Balloon & Flower Setup',
     'hero_image' => 80,
     'page_class' => 'hd-flor',
+    'gallery_title' => 'Balloon and Flower Setups',
     'card_asset' => 'assets/images/balloon-and-flower-decoration-toronto.webp',
     'sections' => [
         [
