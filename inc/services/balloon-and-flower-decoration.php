@@ -6,7 +6,7 @@ $link = function ($path, $label) {
 };
 
 return [
-    'schema' => ['name' => 'Balloon and Flower Decoration', 'service_type' => 'Balloon and flower event decoration', 'offers' => ['garland', 'backdrop', 'latex', 'foil', 'numbers']],
+    'schema' => ['name' => 'Balloon and Flower Decoration', 'service_type' => 'Balloon and flower event decoration'],
     'title' => 'Balloon and Flower Decoration for Birthdays, Weddings & Showers',    'intro' => [
         'Balloons and flowers in one setup, designed and installed in Toronto and across the GTA. Happy Day Toronto decorates birthdays, weddings, baby showers, bridal showers, engagements, anniversaries and private dinners.',
         'Floral balloon garlands, arches, flower walls, backdrops and table centrepieces, matched to your colours and venue.',
@@ -107,26 +107,6 @@ return [
                 'Home party rooms',
                 'Banquet hall stages',
                 'Private event spaces',
-            ],
-        ],
-        [
-            'title' => 'Balloon and Flower Decoration Prices',
-            'class' => 'service-prices-section',
-            'paragraphs' => [
-                'Starting prices in CAD for the balloon part of the setup. ' . hd_price_terms(),
-                'Flowers are added to the quote by type and amount: a few clusters on a garland cost far less than a full flower wall. ' . hd_price_factors() . ' For planning, read ' . $link('blog/how-to-budget-for-balloon-decor', 'how to budget for balloon decor') . '.',
-            ],
-            'price_table' => ['garland', 'backdrop', 'latex', 'foil', 'numbers'],
-            'combos' => [
-                'title' => 'Example Prices',
-                'intro' => 'Popular setups and what the balloon part starts at.',
-                'note' => 'Estimates from our starting prices in CAD, before delivery and flowers. Your exact price is confirmed in the quote.',
-                'items' => [
-                    ['title' => 'Garland for Floral Accents', 'for' => 'Cake table or sweetheart table', 'items' => [['garland', 1, 'Balloon garland']]],
-                    ['title' => 'Restaurant Party', 'for' => 'Garland plus helium balloons for the tables', 'items' => [['garland', 1, 'Balloon garland'], ['latex', 30, 'Latex helium balloons']]],
-                    ['title' => 'Floral Photo Backdrop', 'for' => 'Shower, engagement or dinner', 'items' => [['backdrop', 1, 'Backdrop'], ['garland', 1, 'Balloon garland']]],
-                    ['title' => 'Birthday With the Age', 'for' => 'Backdrop, garland and the age in lights', 'items' => [['backdrop', 1, 'Backdrop'], ['garland', 1, 'Balloon garland'], ['numbers', 1, '4-ft marquee number']]],
-                ],
             ],
         ],
         [
