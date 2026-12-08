@@ -1613,6 +1613,7 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-bapt .service-room-section{background:var(--bp-cluster) calc(100% - 10px) 10px/130px no-repeat,#fbf7ef}
 .hd-bapt .service-backdrops-section{background:var(--bp-cluster) calc(100% - 10px) 10px/130px no-repeat,#f4f0ea!important}
 .hd-bapt .service-gta-section{background:var(--bp-cluster) calc(100% - 10px) 10px/130px no-repeat,#fff}
+.hd-bapt .service-prices-section{background:var(--bp-cluster) 10px 10px/130px no-repeat,#f2f7fc}
 .hd-bapt .service-section-photo{box-shadow:16px 20px 0 rgba(212,175,106,.18),0 26px 60px rgba(37,61,120,.12)}
 /* Shell-scallop edge where one section meets the next. */
 .hd-bapt .service-content-section+.service-content-section{--scallop:16px;margin-top:calc(-1*var(--scallop));padding-top:calc(88px + var(--scallop));-webkit-mask:radial-gradient(var(--scallop) at 50% var(--scallop),#000 97%,#0000) 50% 0/calc(2*var(--scallop)) calc(2*var(--scallop)) repeat-x,linear-gradient(#000 0 0) 0 var(--scallop)/100% calc(100% - var(--scallop)) no-repeat;mask:radial-gradient(var(--scallop) at 50% var(--scallop),#000 97%,#0000) 50% 0/calc(2*var(--scallop)) calc(2*var(--scallop)) repeat-x,linear-gradient(#000 0 0) 0 var(--scallop)/100% calc(100% - var(--scallop)) no-repeat}
