@@ -6,9 +6,10 @@ $link = function ($path, $label) {
 };
 
 return [
-    'title' => 'Christmas Balloon Decor That Feels Like Holiday Magic',    'intro' => [
-        'Bring your holiday celebration to life with festive Christmas balloon decor in Toronto and across the GTA. Happy Day Toronto creates custom balloon decorations for Christmas parties, office events, family gatherings, retail displays, restaurant celebrations, photo areas, and seasonal event setups.',
-        'From elegant balloon garlands to Christmas backdrops, balloon arches, and festive tree-inspired displays, we design each setup around your space, colours, theme, and celebration style.',
+    'schema' => ['name' => 'Christmas Balloon Decoration', 'service_type' => 'Christmas balloon decoration', 'offers' => ['garland', 'backdrop', 'latex', 'foil']],
+    'title' => 'Christmas Balloon Decorations for Offices, Shops & Homes',    'intro' => [
+        'Christmas balloon decor in Toronto and across the GTA for office parties, family gatherings, store displays, restaurants and holiday photo areas. Happy Day Toronto designs it, brings it and installs it.',
+        'Garlands, arches, backdrops, balloon Christmas trees and foil elves, Santas and stars, planned around your space and colours.',
     ],
     'hero_button' => 'Plan My Christmas Decor',
     'page_class' => 'hd-holiday hd-xmas',
@@ -16,12 +17,12 @@ return [
     'card_asset' => 'assets/images/christmas-balloon-decoration-toronto.webp',
     'sections' => [
         [
-            'title' => 'Festive Christmas Balloon Decorations',
+            'title' => 'Christmas Balloon Decorations and Foil Characters',
             'image' => 126,
             'paragraphs' => [
-                'Christmas decor should make the space feel warm, joyful, and celebration-ready. Our Christmas balloon decorations can be designed for small family gatherings, office holiday parties, corporate events, retail activations, school celebrations, restaurants, banquet halls, and private venues.',
-                'We can create a clean and elegant holiday setup or a bright and playful Christmas display with balloons, backdrops, garlands, props, signage, and themed decorative details. The design can be classic red and green, winter white, gold and champagne, silver and blue, candy cane inspired, luxury black and gold, or custom colours that match your event.',
-                'For a fuller setup, Christmas balloon decor can be combined with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', ' . $link('services/balloon-ceiling-decor', 'balloon ceiling decor') . ', or ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . '.',
+                'We decorate small family gatherings, office holiday parties, corporate events, store promotions, school celebrations, restaurants, banquet halls and private venues. Shops and cafés often ask for foil characters: elves sitting on a shelf, Santa riding a reindeer by the door, silver stars hanging from the ceiling. They look festive and take almost no floor space.',
+                'The look can be quiet and elegant or bright and playful, with balloons, backdrops, garlands, props and signs. Colours go from classic red and green to winter white, gold and champagne, silver and blue, candy cane, black and gold, or your own palette. For more looks, browse our ' . $link('blog/christmas-balloon-decoration-ideas', 'Christmas balloon decoration ideas') . '.',
+                'For a fuller setup, combine the balloons with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', ' . $link('services/balloon-ceiling-decor', 'balloon ceiling decor') . ', or ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . '.',
             ],
         ],
         [
@@ -30,8 +31,8 @@ return [
             'list_style' => 'tags',
             'image' => 127,
             'paragraphs' => [
-                'Xmas balloon decoration works well for both private and business events. It can help define the main party area, create a photo spot, decorate the entrance, highlight a dessert table, or make an office space feel more festive.',
-                'Each setup can be customized for your venue size, guest count, theme, and preferred level of detail.',
+                'Xmas balloons work for private and business parties alike. They mark the main party area, give guests a photo spot, decorate the entrance or the dessert table, and turn a plain office into a holiday room for the evening.',
+                'We size each setup to the venue, the guest count, your theme and how much detail you want.',
             ],
             'lead' => 'Popular holiday party setups include:',
             'list' => [
@@ -48,12 +49,12 @@ return [
             ],
         ],
         [
-            'title' => 'Christmas Party Balloon Decor',
+            'title' => 'Office & Family Christmas Party Balloon Decor',
             'class' => 'ny-bg ny-bg-ice',
             'list_style' => 'nice-list',
             'paragraphs' => [
-                'Christmas party balloon decor can be playful, elegant, branded, or family-friendly depending on the event. For corporate holiday parties, many clients choose clean colour palettes, branded accents, entrance arches, or photo backdrops. For family events, brighter colours, Santa and snowman figures, candy cane themes, and festive balloon displays can make the space feel more fun.',
-                'If your Christmas party needs a main photo moment, a backdrop with balloon garland is usually one of the strongest options.',
+                'For office holiday parties, most clients choose a clean palette, a few brand-colour accents, an entrance arch or a photo backdrop. If the party is in the office itself, read our tips on ' . $link('blog/office-party-balloon-decor-small-spaces', 'balloon decor for small office spaces') . '. Family parties usually go brighter, with Santa and snowman figures, candy cane colours and helium balloons for the kids.',
+                'If the party needs one main photo spot, a backdrop with a balloon garland is the safest choice.',
             ],
             'lead' => 'We can decorate:',
             'list' => [
@@ -70,13 +71,13 @@ return [
             ],
         ],
         [
-            'title' => 'Christmas Backdrops, Arches & Garlands',
+            'title' => 'Christmas Balloon Arches, Garlands & Backdrops',
             'class' => 'ny-bg ny-bg-pine',
             'image' => 128,
             'paragraphs' => [
-                'Backdrops, arches, and garlands are some of the most popular choices for Christmas balloon decoration because they create a clear feature area. A Christmas backdrop can be used for guest photos, family pictures, company holiday portraits, Santa photos, product displays, or social media content.',
-                'A balloon arch can frame an entrance, stage, photo area, or dessert table. A balloon garland can add holiday colour to a sign, wall, backdrop, fireplace, staircase, or event display.',
-                'Popular palettes include red, green and white; gold, white and champagne; silver, blue and white; candy cane red and white; winter wonderland tones; neutral beige and gold; or custom brand colours. For more options, visit our ' . $link('services/balloon-arch-garland', 'balloon arch and garland') . ' page.',
+                'An arch, a garland or a backdrop gives the room one clear feature area. People use a Christmas backdrop for guest photos, family pictures, company holiday portraits, photos with Santa, product displays and social media content.',
+                'An arch frames an entrance, a stage, a photo area or the dessert table. A garland adds holiday colour along a sign, a wall, a fireplace mantel or a staircase railing. For a display that stays up through December, see ' . $link('blog/how-long-do-balloon-garlands-arches-last', 'how long garlands and arches last') . '.',
+                'Popular palettes are below. For sizes and styles, see our ' . $link('services/balloon-arch-garland', 'balloon arch and garland') . ' page.',
             ],
             'palettes' => [
                 ['name' => 'Red, green and white', 'note' => 'Classic Christmas', 'colors' => ['#c8323c', '#2f6b4f', '#ffffff']],
@@ -90,23 +91,23 @@ return [
             ],
         ],
         [
-            'title' => 'Balloon Christmas Tree Decorations',
+            'title' => 'Balloon Christmas Trees',
             'class' => 'ny-bg ny-bg-rose',
             'placeholder' => true,
             'paragraphs' => [
-                'Balloon Christmas tree decorations are a fun way to create a unique holiday display. A balloon tree can be used in offices, retail spaces, event venues, schools, restaurants, party rooms, and photo areas. It can be designed as a playful Christmas feature or as part of a more polished holiday installation.',
-                'Christmas tree balloon decorations can be made with green balloons, metallic accents, ornaments, stars, candy cane colours, winter colours, or brand colours. They work well as a standalone feature or together with a backdrop, garland, arch, or holiday display.',
-                'A balloon Christmas tree creates a memorable focal point while allowing the scale, colours, and decorative details to be tailored to the venue.',
+                'A balloon Christmas tree is built from balloon clusters stacked into a cone, so it needs no pine needles, no water and no outlet. It suits offices, stores, venues, schools, restaurants, party rooms and photo areas, either as a playful piece or as part of a more polished installation.',
+                'Trees are usually green with metallic accents, ornament-style balloons and a star on top, but they can also go candy cane, winter white or your brand colours. Use one on its own or next to a backdrop, garland or arch.',
+                'We size the tree to the room: a tabletop tree for a reception desk, or a tall one for a lobby or the corner of a hall.',
             ],
         ],
         [
-            'title' => 'Christmas Decorations with Balloons for Businesses',
+            'title' => 'Christmas Balloon Decor for Stores, Lobbies & Restaurants',
             'class' => 'ny-bg ny-bg-champagne ny-reverse',
             'image' => 129,
             'paragraphs' => [
-                'Christmas decorations with balloons are useful for businesses that want a festive setup without permanent decor. Balloon installations can be created for a one-day event, a weekend promotion, a holiday party, or a seasonal display.',
-                'For business and corporate spaces, we can create balloon decor for entrances, lobbies, reception areas, product displays, staff parties, photo walls, retail windows, and branded holiday events.',
-                'If your business is planning a holiday celebration, you may also want to explore our ' . $link('services/corporate-event-balloons', 'corporate event balloons') . ' page for branded balloon displays, grand openings, office parties, and company events.',
+                'Balloons give a business a festive look without buying and storing permanent decor. We install for a one-day event, a weekend promotion, a holiday party or the whole season.',
+                'In business spaces we decorate entrances, lobbies, reception desks, product displays, staff parties, photo walls, store windows and branded holiday events.',
+                'For branded displays, grand openings and company events the rest of the year, see our ' . $link('services/corporate-event-balloons', 'corporate event balloons') . ' page.',
             ],
             'menu' => [
                 'title' => 'Holiday Menu',
@@ -122,19 +123,40 @@ return [
             ],
         ],
         [
+            'title' => 'Christmas Balloon Decor Prices',
+            'class' => 'ny-bg ny-bg-rose',
+            'paragraphs' => [
+                'Starting prices in CAD. ' . hd_price_terms(),
+                hd_price_factors() . ' December weekends book up first, so send your date early. Balloon trees and large foil characters are quoted by size. For planning, read ' . $link('blog/how-to-budget-for-balloon-decor', 'how to budget for balloon decor') . '.',
+            ],
+            'price_table' => ['garland', 'backdrop', 'latex', 'foil'],
+            'combos' => [
+                'title' => 'Example Prices',
+                'intro' => 'Popular Christmas setups and what they start at.',
+                'note' => 'Estimates from our starting prices in CAD, before delivery. Your exact price is confirmed in the quote.',
+                'items' => [
+                    ['title' => 'Mantel or Staircase Garland', 'for' => 'Family Christmas at home', 'items' => [['garland', 1, 'Balloon garland']]],
+                    ['title' => 'Store Window & Ceiling Stars', 'for' => 'Shops, salons and cafés', 'items' => [['garland', 1, 'Window or door garland'], ['foil', 20, 'Foil star balloons']]],
+                    ['title' => 'Family Christmas Party', 'for' => 'Garland plus helium balloons for the kids', 'items' => [['garland', 1, 'Balloon garland'], ['latex', 30, 'Latex helium balloons']]],
+                    ['title' => 'Office Party Photo Wall', 'for' => 'Holiday party photo spot', 'items' => [['backdrop', 1, 'Backdrop'], ['garland', 1, 'Balloon garland']]],
+                    ['title' => 'Office Holiday Party', 'for' => 'Photo wall plus ceiling balloons', 'items' => [['backdrop', 1, 'Backdrop'], ['garland', 1, 'Balloon garland'], ['latex', 50, 'Helium ceiling balloons']]],
+                ],
+            ],
+        ],
+        [
             'title' => 'Christmas Balloon Decor in Toronto & GTA',
             'class' => 'service-gta-section ny-bg ny-bg-ice',
             'paragraphs' => [
-                'Happy Day Toronto provides Christmas balloon decor in Toronto and across the Greater Toronto Area. We decorate homes, restaurants, offices, retail spaces, banquet halls, schools, community venues, event spaces, and private party locations.',
-                'If you are looking for Christmas balloon decorations, Xmas balloon decor, Christmas party balloon decor, or balloon decoration for Christmas in Toronto, send us your event date, location, theme, colour preferences, and setup ideas. We will help you choose the right festive balloon setup for your space.',
+                'Happy Day Toronto decorates for Christmas in Toronto and across the Greater Toronto Area: homes, restaurants, offices, stores, banquet halls, schools, community venues and event spaces.',
+                'Send us your date, location, theme, colours and setup ideas, and we will suggest a setup that fits the space. Celebrating New Year too? See our ' . $link('services/new-year-balloons', 'New Year balloon decor') . '.',
             ],
         ],
     ],
     'process_title' => 'How Christmas Balloon Booking Works',
     'process' => [
-        ['Share Your Holiday Event Details', 'Tell us your event date, location, venue type, theme, colour palette, setup area, and any inspiration photos you have.'],
-        ['Choose the Christmas Setup Style', 'We can help you choose a balloon garland, balloon arch, Christmas backdrop, balloon tree display, entrance decor, photo area, or full holiday setup.'],
-        ['We Plan the Design', 'Our team prepares the balloon colours, layout, decor elements, installation details, and timing based on your event space and schedule.'],
+        ['Share Your Holiday Event Details', 'Tell us the date, location, venue type, theme, colours and setup area, and send any inspiration photos.'],
+        ['Choose the Christmas Setup Style', 'Pick a garland, an arch, a Christmas backdrop, a balloon tree, entrance decor, a photo area or a full holiday setup. We can help you decide.'],
+        ['We Plan the Design', 'We work out the colours, layout, decor pieces, installation details and timing for your space and schedule.'],
         ['We Set Up the Decor', 'We arrive at your location and install the Christmas balloon decorations before guests, customers, staff, or family members arrive.'],
     ],
     'faq' => [
@@ -150,8 +172,8 @@ return [
     'cta_title' => 'Plan Your Christmas Balloon Decor',
     'event_type' => 'Christmas Party',
     'cta_text' => [
-        'Ready to make your holiday celebration feel festive and photo-ready? Happy Day Toronto designs custom Christmas balloon decor in Toronto and the GTA for office parties, family gatherings, restaurants, retail spaces, backdrops, arches, balloon trees, and seasonal event setups.',
-        'Tell us your event date, location, theme, colours, and the type of Christmas balloon decoration you have in mind. We will help you plan the next step.',
+        'Happy Day Toronto designs Christmas balloon decor in Toronto and the GTA for office parties, family gatherings, restaurants and stores: backdrops, arches, balloon trees and seasonal setups.',
+        'Tell us your date, location, theme, colours and the decor you have in mind, and we will help you plan the next step.',
     ],
     'cta_button' => 'Get Christmas Balloon Decor Quote',
 ];

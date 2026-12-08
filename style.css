@@ -1768,3 +1768,4 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-back .hd-instagram-section:before,.hd-back .hd-instagram-section:after{display:none!important}
 .hd-back .service-quote-section:before,.hd-back .service-faq:before{border:0;border-radius:0;background:var(--bk-cluster) center/contain no-repeat;opacity:.8}
 @media(max-width:600px){.hd-back .service-content-section{background-size:75px,auto!important}}
+.hd-holiday .service-visual-placeholder span{display:none}
