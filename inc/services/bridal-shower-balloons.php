@@ -6,21 +6,23 @@ $link = function ($path, $label) {
 };
 
 return [
-    'title' => 'Bridal Shower Balloons for Her Moment to Shine',    'intro' => [
-        'Celebrate the bride-to-be with elegant, stylish, and photo-ready bridal shower balloons in Toronto and across the GTA. Happy Day Toronto creates custom balloon decor for bridal showers, bride-to-be parties, restaurant celebrations, home gatherings, banquet halls, and private event spaces.',
-        'From soft balloon garlands to beautiful backdrops and bride-to-be decor, we design each setup around your colours, venue, theme, and celebration style.',
+    'schema' => ['name' => 'Bridal Shower Balloon Decoration', 'service_type' => 'Bridal shower balloon decoration', 'offers' => ['garland', 'backdrop', 'latex', 'foil', 'letters']],
+    'title' => 'Bridal Shower Balloons & Bride-to-Be Decor',    'intro' => [
+        'Bridal shower balloons in Toronto and across the GTA, designed and installed before the guests arrive. Happy Day Toronto decorates bridal showers, bride-to-be parties and bachelorettes at home, at a restaurant brunch, in banquet halls and private venues.',
+        'Garlands, arches with flowers, backdrops and bouquets, in the colours you picked for the shower.',
     ],
     'hero_button' => 'Plan My Bridal Shower Decor',
     'hero_image' => 85,
+    'page_class' => 'hd-bride',
     'card_asset' => 'assets/images/bridal-shower-balloon-decoration-toronto.webp',
     'sections' => [
         [
-            'title' => 'Elegant Bridal Shower Balloon Decor',
+            'title' => 'Bridal Shower Balloon Decor for Home, Brunch or Hall',
             'image' => 118,
             'paragraphs' => [
-                'A bridal shower should feel personal, beautiful, and memorable. Our bridal shower balloon decor can be designed for soft romantic themes, modern neutral palettes, luxury displays, floral-inspired setups, playful bride-to-be parties, or elegant pre-wedding celebrations.',
-                'We can create a simple balloon garland around a sign or dessert table, or a larger setup with a backdrop, balloon arch, balloon wall, floral accents, custom signage, and a photo area. Each design is planned around the space, guest flow, colours, and the type of photos you want to create.',
-                'For a fuller event setup, bridal shower balloons can be paired with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . ', or ' . $link('services/wedding-balloons', 'wedding balloon decor') . '.',
+                'Hosts usually come to us with one of a few looks in mind: soft and romantic, modern neutral, a luxury display, garden florals, or a playful bride-to-be party with hearts and foil lips. A restaurant brunch needs something compact that goes up quickly; a hall can take an arch and a full photo wall.',
+                'The smallest setup is a garland around the welcome sign or the dessert table. A bigger one adds a backdrop, an arch, a balloon wall, flowers, a custom sign and a photo area. We plan it around the room, where guests will stand and the photos you want.',
+                'For a fuller setup, pair the balloons with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . ', or ' . $link('services/wedding-balloons', 'wedding balloon decor') . '.',
             ],
         ],
         [
@@ -28,9 +30,9 @@ return [
             'class' => 'service-age-section',
             'image' => 119,
             'paragraphs' => [
-                'A bridal shower balloon arch is one of the most popular ways to create a strong focal point. It can be placed around the entrance, behind the dessert table, near the gift area, or as part of a main photo setup.',
-                'Balloon arches can be soft and minimal or full and dramatic depending on the venue and theme. Popular colours include white, blush, nude, champagne, gold, silver, sage, pink, lavender, ivory, and pearl-inspired tones.',
-                'A bridal shower balloon arch works especially well with a welcome sign, custom bride-to-be sign, flower accents, a shimmer wall, a round backdrop, or a dessert table display.',
+                'An arch is where the bride and her friends will take most of the photos. It can go over the entrance, behind the dessert table, by the gift area or around the main photo spot. For more shapes, see our ' . $link('blog/bridal-shower-balloon-arch-ideas', 'bridal shower balloon arch ideas') . '.',
+                'An arch can be light and minimal or full and dramatic, depending on the venue. Popular colours are white, blush, nude, champagne, gold, silver, sage, pink, lavender, ivory and pearl tones. Organic arches in soft yellow and white work well outdoors on a deck or in a garden.',
+                'Arches with flowers are the most requested version; they also pair well with a welcome sign, a bride-to-be sign, a shimmer wall, a round backdrop or the dessert table. To size one for your space, see ' . $link('blog/how-many-balloons-for-balloon-arch', 'how many balloons an arch needs') . '.',
             ],
             'lead' => 'A bridal shower arch can frame:',
             'list' => [
@@ -46,8 +48,8 @@ return [
             'title' => 'Bridal Shower Balloon Garland & Backdrop',
             'class' => 'service-options-section',
             'paragraphs' => [
-                'A bridal shower balloon garland is a flexible decor option that can be used in many areas of the event. It can frame a backdrop, decorate a welcome sign, wrap around a dessert table, highlight the bride’s chair, or create a soft photo area for guests.',
-                'For backdrop-focused setups, visit our ' . $link('services/backdrop-rental', 'backdrop rental') . ' page.',
+                'A garland fits almost anywhere: around a backdrop, along the welcome sign, across the dessert table, over the bride\'s chair, or as a soft photo corner. Mixing chrome gold with pink and burgundy on a wooden backdrop is one look that photographs well.',
+                'For stands and panels, see our ' . $link('services/backdrop-rental', 'backdrop rental') . ' page. "MRS" or the bride\'s initials in ' . $link('services/number-rental', 'light-up marquee letters') . ' turn a garland into the main photo spot.',
             ],
             'lead' => 'Popular options include:',
             'list' => [
@@ -68,27 +70,27 @@ return [
             'class' => 'service-themes-section',
             'image' => 120,
             'paragraphs' => [
-                'Bride-to-be balloon decoration is perfect for creating a fun and beautiful area for photos, gifts, cake, and group moments. This can include a bride-to-be sign, balloon garland, backdrop, balloon bouquets, floral accents, and colour-matched decor.',
-                'We can create soft and elegant bride-to-be balloons for a classy bridal shower or something more playful for a pre-wedding celebration. Bride balloons can carry her name, initials or the wedding date, and bachelorette balloons can go bolder with metallic finishes, heart details or a bright photo area for the whole group.',
-                'Every setup is tailored to the event rather than copied from a fixed theme, so the design feels right for the bride, venue, and celebration style.',
+                'Bride-to-be decor gives the group a place for photos, gifts, cake and toasts. It can be a bride-to-be sign with a garland, a backdrop, helium bouquets, flowers and colour-matched pieces.',
+                'For a classic shower we keep it soft. For a bachelorette it can go louder: bouquets of red foil hearts, stars and lips, gold crowns on balloon columns at the door, metallic finishes and a bright photo area for the whole group. Bride balloons can carry her name, initials or the wedding date.',
+                'We build each setup for this bride, this venue and this party, so it does not look copied from a catalogue.',
             ],
         ],
         [
             'title' => 'Bridal Shower Balloon Centerpieces, Bouquets & Table Decor',
             'class' => 'service-room-section',
             'paragraphs' => [
-                'Not every bridal shower needs a large installation. Smaller decor pieces can also make the event feel styled and intentional. Bridal shower balloon centerpieces and bridal shower balloon bouquets work well for tables, entrances, gift areas, dessert tables, and restaurant spaces.',
-                'Balloon bouquets can be used as standalone accents or combined with a main backdrop or garland. Table decor can include small balloon arrangements, floral details, mini signs, soft ribbons, metallic accents, and colour-matched pieces that fit the event theme.',
-                'These details are especially useful for smaller rooms, restaurant showers, condo party rooms, and intimate home celebrations.',
+                'Not every shower needs a big installation. Centerpieces and helium bouquets on tables, at the entrance, by the gifts or at the dessert table make the room look decorated without taking floor space.',
+                'Bouquets can stand on their own or go with a main backdrop or garland. On the tables we add small balloon arrangements, flowers, mini signs, ribbons and metallic accents in your colours.',
+                'This is usually the best choice for small rooms, restaurant brunches, condo party rooms and showers at home.',
             ],
         ],
         [
-            'title' => 'Bridal Shower Balloons for Different Themes',
+            'title' => 'Bridal Shower Balloon Ideas by Theme',
             'class' => 'service-backdrops-section',
             'image' => 121,
             'paragraphs' => [
-                'Bridal shower balloons can be customized to match many different styles. Some clients prefer a clean and elegant setup, while others want something fun, bright, floral, romantic, or modern.',
-                'If you already have inspiration photos, colours, or a theme name, we can help turn it into a bridal shower balloon setup that fits your venue.',
+                'Some hosts want clean and elegant; others want fun, bright, floral, romantic or modern. A "Queen for a day" shower with gold crowns and purple is as easy to build as a white and champagne brunch. For more inspiration, browse our ' . $link('blog/wedding-balloon-decoration-ideas', 'wedding balloon decoration ideas') . '.',
+                'Send us inspiration photos, colours or just the theme name, and we will turn it into a setup that fits your venue.',
             ],
             'lead' => 'Popular bridal shower themes include:',
             'list' => [
@@ -105,20 +107,40 @@ return [
             ],
         ],
         [
+            'title' => 'Bridal Shower Balloon Decor Prices',
+            'class' => 'service-prices-section',
+            'paragraphs' => [
+                'Starting prices in CAD. ' . hd_price_terms(),
+                hd_price_factors() . ' Flowers are added to the quote by type and amount. For planning, read ' . $link('blog/how-to-budget-for-balloon-decor', 'how to budget for balloon decor') . '.',
+            ],
+            'price_table' => ['garland', 'backdrop', 'latex', 'foil', 'letters'],
+            'combos' => [
+                'title' => 'Example Prices',
+                'intro' => 'Popular bridal shower setups and what they start at.',
+                'note' => 'Estimates from our starting prices in CAD, before delivery and flowers. Your exact price is confirmed in the quote.',
+                'items' => [
+                    ['title' => 'Welcome Sign Garland', 'for' => 'Home shower or restaurant brunch', 'items' => [['garland', 1, 'Balloon garland']]],
+                    ['title' => 'Bachelorette Bouquets', 'for' => 'Foil hearts and stars plus helium balloons', 'items' => [['foil', 10, 'Foil hearts, stars or lips'], ['latex', 20, 'Latex helium balloons']]],
+                    ['title' => 'Backdrop With a Garland', 'for' => 'Main photo spot', 'items' => [['backdrop', 1, 'Backdrop'], ['garland', 1, 'Balloon garland']]],
+                    ['title' => 'Miss to Mrs Photo Wall', 'for' => 'Backdrop, garland and MRS in lights', 'items' => [['backdrop', 1, 'Backdrop'], ['garland', 1, 'Balloon garland'], ['letters', 3, 'Marquee letters “MRS”']]],
+                ],
+            ],
+        ],
+        [
             'title' => 'Bridal Shower Balloons in Toronto & GTA',
             'class' => 'service-gta-section',
             'paragraphs' => [
-                'Happy Day Toronto provides bridal shower balloons in Toronto and across the Greater Toronto Area. We decorate homes, condos, restaurants, banquet halls, party rooms, private venues, community spaces, and outdoor celebration areas.',
-                'If you are searching for bridal shower balloons near me, bridal shower balloon decor, bridal shower balloon arch, or balloons for bridal shower events in Toronto, send us your event date, location, colours, theme, and inspiration photos. We will help you choose the right setup for your celebration.',
+                'Happy Day Toronto decorates bridal showers in Toronto and across the Greater Toronto Area: homes, condos, restaurants, banquet halls, party rooms, private venues, community spaces and backyards.',
+                'Send us your date, location, colours, theme and inspiration photos, and we will suggest a setup that fits. Planning the engagement party too? See our ' . $link('services/engagement-balloons', 'engagement balloon decor') . '.',
             ],
         ],
     ],
     'process_title' => 'How Bridal Shower Balloon Booking Works',
     'process' => [
-        ['Share Your Bridal Shower Details', 'Tell us your event date, location, theme, colours, venue type, and any inspiration photos you have.'],
-        ['Choose the Setup Style', 'We can help you choose a balloon arch, garland, backdrop, balloon bouquet, table decor, balloon and flower decoration, or a full bridal shower setup.'],
-        ['We Plan the Design', 'Our team prepares the balloon colours, decor elements, installation details, setup size, and timing based on your event space.'],
-        ['We Set Up the Decor', 'We arrive at your location and install the bridal shower balloon decorations before guests arrive, so the space is ready for photos and celebration.'],
+        ['Share Your Bridal Shower Details', 'Tell us the date, location, theme, colours and venue, and send any inspiration photos.'],
+        ['Choose the Setup Style', 'Pick an arch, a garland, a backdrop, bouquets, table decor, balloons with flowers or a full shower setup. We can help you decide.'],
+        ['We Plan the Design', 'We work out the colours, decor pieces, size, installation details and timing for your space.'],
+        ['We Set Up the Decor', 'We install everything before the guests and the bride arrive, so the room is ready for photos.'],
     ],
     'faq' => [
         ['Do you offer bridal shower balloons in Toronto?', 'Yes. Happy Day Toronto offers bridal shower balloons in Toronto and across the GTA for home celebrations, restaurants, banquet halls, condo party rooms, private venues, and outdoor events. We can create balloon arches, garlands, backdrops, balloon bouquets, centerpieces, table decor, and full bridal shower setups.'],
@@ -134,8 +156,8 @@ return [
     'cta_title' => 'Plan Your Bridal Shower Balloons',
     'event_type' => 'Bridal Shower',
     'cta_text' => [
-        'Ready to create a beautiful bridal shower setup? Happy Day Toronto designs custom bridal shower balloons in Toronto and the GTA for arches, garlands, backdrops, bouquets, centerpieces, table decor, photo areas, and bride-to-be celebrations.',
-        'Tell us your event date, location, colours, theme, and the type of setup you have in mind. We will help you plan the next step.',
+        'Happy Day Toronto designs bridal shower balloons in Toronto and the GTA: arches, garlands, backdrops, bouquets, centerpieces, table decor and bride-to-be photo areas.',
+        'Tell us your date, location, colours, theme and the setup you have in mind, and we will help you plan the next step.',
     ],
     'cta_button' => 'Get Bridal Shower Balloon Quote',
 ];
