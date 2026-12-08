@@ -6,30 +6,32 @@ $link = function ($path, $label) {
 };
 
 return [
-    'title' => 'Balloon and Flower Decoration for Effortless Elegance',    'intro' => [
-        'Create a softer, more elegant event setup with custom balloon and flower decoration in Toronto and across the GTA. Happy Day Toronto designs flower balloon decor for birthdays, weddings, baby showers, bridal showers, engagements, anniversaries, backdrops, wall displays, room setups, and private celebrations.',
-        'From floral balloon garlands to balloon flower wall decoration and photo-ready backdrops, we create each setup around your colours, venue, theme, and celebration style.',
+    'schema' => ['name' => 'Balloon and Flower Decoration', 'service_type' => 'Balloon and flower event decoration', 'offers' => ['garland', 'backdrop', 'latex', 'foil', 'numbers']],
+    'title' => 'Balloon and Flower Decoration for Birthdays, Weddings & Showers',    'intro' => [
+        'Balloons and flowers in one setup, designed and installed in Toronto and across the GTA. Happy Day Toronto decorates birthdays, weddings, baby showers, bridal showers, engagements, anniversaries and private dinners.',
+        'Floral balloon garlands, arches, flower walls, backdrops and table centrepieces, matched to your colours and venue.',
     ],
     'hero_button' => 'Plan My Balloon & Flower Setup',
     'hero_image' => 80,
+    'page_class' => 'hd-flor',
     'card_asset' => 'assets/images/balloon-and-flower-decoration-toronto.webp',
     'sections' => [
         [
-            'title' => 'Elegant Flower Balloon Decor for Events',
+            'title' => 'Flower Balloon Decor for Events',
             'image' => 173,
             'paragraphs' => [
-                'Flower balloon decor is a beautiful option when you want the celebration to feel stylish, soft, and more polished than standard balloon decoration. The combination of balloons and floral accents adds texture, colour, and a more premium look to the event space.',
-                'This style works well for events where photos matter, including birthdays, weddings, baby showers, bridal showers, engagements, anniversaries, private dinners, and luxury party setups. It can be used as the main feature or as an accent around a backdrop, arch, garland, table, wall, or entrance.',
-                'For a complete setup, balloon and flower decoration can be paired with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', ' . $link('services/wedding-balloons', 'wedding balloon decor') . ', ' . $link('services/balloons-for-birthdays', 'birthday balloon decoration') . ', or ' . $link('services/baby-shower-balloons', 'baby shower balloons') . '.',
+                'Flowers tucked into a balloon garland change how it looks up close: the round shapes get texture, and the setup reads softer and more finished in photos. On guest tables, a low flower arrangement next to a few balloons keeps the colours going across the room, as in the restaurant parties on this page.',
+                'Families choose this style when photos matter: birthdays, weddings, baby and bridal showers, engagements, anniversaries and private dinners. Flowers can be the main feature, or an accent on a backdrop, arch, garland, table, wall or entrance. Wondering whether to spend on balloons or flowers? Read ' . $link('blog/balloon-decor-vs-fresh-flowers', 'balloon decor vs fresh flowers') . '.',
+                'For a complete setup, pair it with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', ' . $link('services/wedding-balloons', 'wedding balloon decor') . ', ' . $link('services/balloons-for-birthdays', 'birthday balloon decoration') . ', or ' . $link('services/baby-shower-balloons', 'baby shower balloons') . '.',
             ],
         ],
         [
-            'title' => 'Balloon Flower Decoration for Backdrops & Photo Areas',
+            'title' => 'Floral Balloon Garlands, Arches & Backdrops',
             'class' => 'service-age-section',
             'image' => 174,
             'paragraphs' => [
-                'Balloon flower decoration is especially effective for backdrops and photo zones. A backdrop with balloons and flowers gives the event a clear visual focal point and creates a polished area for guest photos, family photos, couple photos, or branded event content.',
-                'A balloon and flower backdrop can be soft and romantic, bright and playful, neutral and modern, or bold and luxury-inspired depending on your event style.',
+                'Backdrops and photo areas are where flowers pay off most, because that is where every guest takes a picture. We usually place flower clusters where the garland starts and ends, or where it crosses a sign, so they sit at camera height.',
+                'A floral balloon arch or garland can look soft and romantic, bright and playful, neutral and modern, or bold and luxurious, depending on the event.',
             ],
             'lead' => 'Popular backdrop styles include:',
             'list' => [
@@ -49,9 +51,9 @@ return [
             'title' => 'Balloon Flower Wall Decoration',
             'class' => 'service-options-section',
             'paragraphs' => [
-                'Balloon flower wall decoration is a strong choice when you want one main feature area for photos. It can be used behind a dessert table, near the entrance, beside a seating area, or as the main event backdrop.',
-                'A flower wall with balloons can work for birthdays, weddings, baby showers, bridal showers, engagements, anniversaries, corporate events, and private celebrations. The design can include artificial flowers, balloon garlands, custom signs, themed colours, metallic accents, or soft floral details.',
-                'For wall-style setups, we recommend choosing one clear colour direction so the balloons, flowers, signage, and venue work together.',
+                'A flower wall with a balloon garland over it gives you one main photo spot. Put it behind the dessert table, near the entrance, beside the seating area, or use it as the main backdrop.',
+                'It works for birthdays, weddings, baby and bridal showers, engagements, anniversaries, corporate events and private parties. The wall can carry artificial flowers, a garland, a custom sign, metallic accents or softer floral details.',
+                'Pick one colour direction for the whole wall, so the balloons, flowers, sign and venue do not compete.',
             ],
             'lead' => 'Popular wall colour combinations:',
             'list' => [
@@ -66,31 +68,31 @@ return [
             ],
         ],
         [
-            'title' => 'Flower Balloon Decoration for Birthday Celebrations',
+            'title' => 'Balloon and Flower Decoration for Birthdays',
             'class' => 'service-themes-section',
             'image' => 175,
             'paragraphs' => [
-                'Flower balloon decoration for birthday events is ideal when you want a birthday setup that feels more elegant or photo-ready. This can be used for kids’ birthdays, first birthdays, adult birthdays, milestone birthdays, Sweet 16 celebrations, and private dinner parties.',
-                'Birthday balloon flower decoration can include a balloon garland with flowers, a backdrop, a cake table display, a number balloon setup, a flower wall, or a room decoration with balloons and flowers.',
-                'This style works especially well for princess and pastel themes, adult dinners, milestone celebrations, luxury backdrops, restaurant setups, and photo-ready party areas. For more details, visit our ' . $link('services/balloons-for-birthdays', 'birthday balloon decoration') . ' page.',
+                'Flowers make a birthday setup look more grown-up and photogenic. We add them for kids\' birthdays, first birthdays, adult and milestone birthdays, Sweet 16 parties and birthday dinners.',
+                'A birthday setup with flowers can include a garland, a backdrop, a cake table display, the age in numbers, a flower wall, or balloons and small bouquets around the room. At a kids\' party, tulips or roses on the tables next to balloon columns are an easy way to start.',
+                'The style suits princess and pastel themes, adult dinners, milestone birthdays and restaurant parties. For all birthday options, see our ' . $link('services/balloons-for-birthdays', 'birthday balloon decoration') . ' page.',
             ],
         ],
         [
             'title' => 'Balloon and Flower Decorations for Weddings',
             'class' => 'service-room-section',
             'paragraphs' => [
-                'Balloon and flower decorations for weddings can create a romantic and elegant look when designed with the right colours and placement. This style can be used for wedding receptions, sweetheart tables, ceremony areas, bridal showers, engagement parties, wedding backdrops, and photo areas.',
-                'Popular wedding-style setups include soft balloon garlands with flowers, neutral balloon backdrops, floral arches, sweetheart table displays, champagne and ivory palettes, and romantic photo zones.',
-                'Wedding balloon and flower decor can feel modern, minimal, classic, or luxury-inspired. For wedding-focused decor, visit our ' . $link('services/wedding-balloons', 'wedding balloon decor') . ' page. For bridal showers, visit our ' . $link('services/bridal-shower-balloons', 'bridal shower balloons') . ' page.',
+                'With a restrained palette and careful placement, balloons and flowers look romantic rather than casual at a wedding. We decorate receptions, sweetheart tables, ceremony areas, bridal showers, engagement parties, wedding backdrops and photo areas.',
+                'Couples most often ask for soft garlands with flowers, neutral backdrops, floral arches, sweetheart table displays and champagne and ivory palettes. If your florist is doing the bouquets, send us their palette and flower list so the balloons match. More looks are in our ' . $link('blog/wedding-balloon-decoration-ideas', 'wedding balloon decoration ideas') . '.',
+                'The style can be modern, minimal, classic or luxurious. For everything wedding-related, see our ' . $link('services/wedding-balloons', 'wedding balloon decor') . ' page. For bridal showers, visit our ' . $link('services/bridal-shower-balloons', 'bridal shower balloons') . ' page.',
             ],
         ],
         [
-            'title' => 'Decoration with Balloons and Flowers for Different Spaces',
+            'title' => 'Balloon and Flower Decoration at Home, Restaurants & Halls',
             'class' => 'service-backdrops-section',
             'image' => 176,
             'paragraphs' => [
-                'Decoration with balloons and flowers can be adapted to many event spaces. It can be used for a full venue setup or one main focal point. The right setup depends on the size of the room, event type, guest flow, and where people will take photos.',
-                'For larger venues, balloon and flower decoration can be used around a stage or main display area. For smaller events, a compact backdrop or garland can still create a strong visual effect without overwhelming the room.',
+                'We decorate whole venues or just one focal point. The right size depends on the room, the event, where guests walk and where they will take photos.',
+                'In a banquet hall, flowers and balloons usually frame the stage or the main display. At home or in a private restaurant room, a compact garland with flowers or a few table arrangements is often enough. For surprise setups at home, see our ' . $link('blog/anniversary-balloon-decoration-at-home', 'anniversary decoration at home') . ' ideas.',
             ],
             'lead' => 'Common setup areas include:',
             'list' => [
@@ -107,20 +109,40 @@ return [
             ],
         ],
         [
+            'title' => 'Balloon and Flower Decoration Prices',
+            'class' => 'service-prices-section',
+            'paragraphs' => [
+                'Starting prices in CAD for the balloon part of the setup. ' . hd_price_terms(),
+                'Flowers are added to the quote by type and amount: a few clusters on a garland cost far less than a full flower wall. ' . hd_price_factors() . ' For planning, read ' . $link('blog/how-to-budget-for-balloon-decor', 'how to budget for balloon decor') . '.',
+            ],
+            'price_table' => ['garland', 'backdrop', 'latex', 'foil', 'numbers'],
+            'combos' => [
+                'title' => 'Example Prices',
+                'intro' => 'Popular setups and what the balloon part starts at.',
+                'note' => 'Estimates from our starting prices in CAD, before delivery and flowers. Your exact price is confirmed in the quote.',
+                'items' => [
+                    ['title' => 'Garland for Floral Accents', 'for' => 'Cake table or sweetheart table', 'items' => [['garland', 1, 'Balloon garland']]],
+                    ['title' => 'Restaurant Party', 'for' => 'Garland plus helium balloons for the tables', 'items' => [['garland', 1, 'Balloon garland'], ['latex', 30, 'Latex helium balloons']]],
+                    ['title' => 'Floral Photo Backdrop', 'for' => 'Shower, engagement or dinner', 'items' => [['backdrop', 1, 'Backdrop'], ['garland', 1, 'Balloon garland']]],
+                    ['title' => 'Birthday With the Age', 'for' => 'Backdrop, garland and the age in lights', 'items' => [['backdrop', 1, 'Backdrop'], ['garland', 1, 'Balloon garland'], ['numbers', 1, '4-ft marquee number']]],
+                ],
+            ],
+        ],
+        [
             'title' => 'Balloon and Flower Decoration in Toronto & GTA',
             'class' => 'service-gta-section',
             'paragraphs' => [
-                'Happy Day Toronto provides balloon and flower decoration in Toronto and across the Greater Toronto Area. We decorate homes, condos, restaurants, banquet halls, event venues, party rooms, offices, retail spaces, and private celebration locations.',
-                'If you are searching for flower and balloon decoration near me, balloon flower decoration, flower balloon decor, or decoration with balloons and flowers in Toronto, send us your event date, location, colours, theme, and inspiration photos. We will help you choose the right setup for your celebration.',
+                'Happy Day Toronto decorates with balloons and flowers in Toronto and across the Greater Toronto Area: homes, condos, restaurants, banquet halls, event venues, party rooms, offices and stores.',
+                'Send us your date, location, colours, theme and inspiration photos, and we will suggest a setup that fits the space and your budget.',
             ],
         ],
     ],
     'process_title' => 'How Balloon and Flower Decoration Booking Works',
     'process' => [
-        ['Share Your Event Details', 'Tell us your event date, location, event type, colour palette, venue type, and any inspiration photos you have.'],
-        ['Choose the Setup Style', 'We can help you choose a balloon and flower backdrop, garland, arch, wall display, room setup, table decor, or full event installation.'],
-        ['We Plan the Design', 'Our team prepares the balloon colours, floral accents, layout, installation details, setup size, and timing based on your space and event style.'],
-        ['We Set Up the Decor', 'We arrive at your event location and install the balloon and flower decoration before guests arrive, so the space is ready for photos and celebration.'],
+        ['Share Your Event Details', 'Tell us the date, location, event type, colours and venue, and send any inspiration photos.'],
+        ['Choose the Setup Style', 'Pick a floral backdrop, garland, arch, flower wall, room setup, table decor or a full installation. We can help you decide.'],
+        ['We Plan the Design', 'We choose the balloon colours and flowers and work out the layout, size and installation time for your space.'],
+        ['We Set Up the Decor', 'We install everything before guests arrive, with the flowers added last so they look fresh for photos.'],
     ],
     'faq' => [
         ['Do you offer balloon and flower decoration in Toronto?', 'Yes. Happy Day Toronto offers balloon and flower decoration in Toronto and across the GTA for birthdays, weddings, baby showers, bridal showers, engagements, anniversaries, and private events. We can create balloon garlands with flowers, floral balloon backdrops, balloon flower wall decoration, arches, table displays, and photo-ready event setups.'],
@@ -135,8 +157,8 @@ return [
     'cta_title' => 'Plan Your Balloon & Flower Setup',
     'event_type' => 'Balloon & Flower Decoration',
     'cta_text' => [
-        'Ready to create a soft, elegant, and photo-ready event setup? Happy Day Toronto designs custom balloon and flower decoration in Toronto and the GTA for birthdays, weddings, baby showers, bridal showers, engagements, backdrops, room decor, wall displays, and private celebrations.',
-        'Tell us your event date, location, colours, theme, and the type of flower balloon decor you have in mind. We will help you plan the next step.',
+        'Happy Day Toronto designs balloon and flower decoration in Toronto and the GTA for birthdays, weddings, baby and bridal showers, engagements and private dinners: backdrops, garlands, flower walls and table decor.',
+        'Tell us your date, location, colours, theme and the setup you have in mind, and we will help you plan the next step.',
     ],
     'cta_button' => 'Get Balloon & Flower Decor Quote',
 ];
