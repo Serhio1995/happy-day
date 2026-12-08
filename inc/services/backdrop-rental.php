@@ -18,6 +18,7 @@ return [
     'hero_button' => 'Plan My Backdrop Setup',
     'hero_image' => 79,
     'hero_alt' => 'Balloon backdrop rental setup for an event in Toronto',
+    'page_class' => 'hd-back',
     'card_asset' => 'assets/images/backdrop-rental-toronto-gta.webp',
     'sections' => [
         [
