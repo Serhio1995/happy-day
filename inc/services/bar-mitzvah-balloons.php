@@ -7,7 +7,7 @@ $link = function ($path, $label) {
 
 return [
     'seo' => [
-        'title' => 'Bar & Bat Mitzvah Balloons Toronto | Centerpieces & Backdrops',
+        'title' => 'Bar & Bat Mitzvah Balloons Toronto | Centerpieces & Arches',
     ],
     'schema' => ['name' => 'Bar & Bat Mitzvah Balloon Decoration', 'service_type' => 'Bar and Bat Mitzvah balloon decoration', 'offers' => ['garland', 'backdrop', 'latex', 'foil', 'numbers', 'letters']],
     'title' => 'Bar & Bat Mitzvah Balloon Decorations for a Milestone to Remember',    'intro' => [
