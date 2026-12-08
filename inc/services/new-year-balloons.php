@@ -18,7 +18,8 @@ return [
         'December 31 is one of the busiest days of our year, and every setup has to be ready before the first guest arrives. Tell us your date, address and colours and we will tell you what fits your space and budget.',
     ],
     'hero_button' => 'Plan My New Year’s Decor',
-    'hero_alt' => 'New Year’s Eve balloon decoration in Toronto',
+    'hero_image' => 675,
+    'hero_alt' => 'Navy and gold New Year’s Eve balloon garland with stars and gift boxes',
     'page_class' => 'hd-holiday hd-ny',
     'sections' => [
         [
@@ -78,7 +79,7 @@ return [
         ],
         [
             'title' => 'Decorating Your Home for New Year’s',
-            'image' => 451,
+            'image' => 360,
             'paragraphs' => [
                 'Most New Year’s parties in the GTA happen at home, and a house is a different job from a banquet hall. Rooms are smaller, ceilings are lower, there are stairs, kids and pets. We plan the decor so it looks full in photos but still leaves space to walk, sit and dance.',
                 'If you have young kids who will not last until midnight, a lot of families do an early countdown at 7 or 8 pm. We can set up a smaller photo corner for that, with brighter colours and a balloon drop the kids can actually reach.',
