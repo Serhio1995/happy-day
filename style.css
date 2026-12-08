@@ -1509,6 +1509,7 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-mitz .service-room-section{background:var(--mz-cluster) 98% 12%/115px no-repeat,#fbf8f0}
 .hd-mitz .service-backdrops-section{background:var(--mz-cluster) 98% 10%/115px no-repeat,var(--mz-cluster) 3% 97%/90px no-repeat,#eaf2fb!important}
 .hd-mitz .service-gta-section{background:var(--mz-cluster) 98% 8%/120px no-repeat,#fff}
+.hd-mitz .service-prices-section{background:var(--mz-cluster) 2% 8%/115px no-repeat,var(--mz-cluster) 98% 96%/95px no-repeat,#f1f6fc}
 .hd-mitz .service-section-photo{box-shadow:16px 20px 0 rgba(47,98,173,.16),0 26px 60px rgba(31,63,122,.14)}
 /* Tallit stripes along the top of each following section. */
 .hd-mitz .service-content-section+.service-content-section:before{content:"";display:block;position:absolute;z-index:0;inset:0 0 auto 0;width:auto;height:16px;margin:0;border:0;border-radius:0;opacity:1;transform:none;background:linear-gradient(180deg,#fff 0 3px,#2f62ad 3px 6px,#fff 6px 8px,#2f62ad 8px 13px,#fff 13px 16px)}
