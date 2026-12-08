@@ -79,7 +79,7 @@ return [
         ],
         [
             'title' => 'Decorating Your Home for New Year’s',
-            'image' => 360,
+            'image' => 676,
             'paragraphs' => [
                 'Most New Year’s parties in the GTA happen at home, and a house is a different job from a banquet hall. Rooms are smaller, ceilings are lower, there are stairs, kids and pets. We plan the decor so it looks full in photos but still leaves space to walk, sit and dance.',
                 'If you have young kids who will not last until midnight, a lot of families do an early countdown at 7 or 8 pm. We can set up a smaller photo corner for that, with brighter colours and a balloon drop the kids can actually reach.',
