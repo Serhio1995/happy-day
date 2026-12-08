@@ -1872,3 +1872,13 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .header-brand-bar-inner.is-holiday .header-brand-message{color:#e6eefc}
 .header-brand-bar-inner.is-holiday .header-brand-message i{background:#ffd36e;box-shadow:0 0 0 4px rgba(255,211,110,.14)}
 @media(max-width:600px){.header-brand-bar-inner.is-holiday{justify-content:center;gap:16px}.header-brand-bar-inner.is-holiday>a{display:inline-flex}}
+
+/* Holiday items in the Services menu (menu classes menu-holiday / -xmas / -ny): champagne card with a tree or glasses icon. Remove the classes in Appearance > Menus after the holidays. */
+.site-nav .sub-menu .menu-holiday>a{color:#1f4d3a;background:linear-gradient(90deg,#fdf5e4,#fffaf1);box-shadow:inset 0 0 0 1px rgba(212,175,106,.55)}
+.site-nav .sub-menu .menu-holiday-ny>a{color:#23336a}
+.site-nav .sub-menu .menu-holiday>a:before{left:10px;width:16px;height:16px;border:0;border-radius:0;box-shadow:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1l2.6 4H9.2l3 4H10.6l3.2 4.2H2.2L5.4 9H3.8l3-4H5.4z' fill='%232f7a55'/%3E%3Crect x='7' y='13' width='2' height='2.4' fill='%23a8743f'/%3E%3Ccircle cx='8' cy='1.6' r='1.3' fill='%23d4a032'/%3E%3Ccircle cx='6.4' cy='8.2' r='.8' fill='%23e0475d'/%3E%3Ccircle cx='9.6' cy='11' r='.8' fill='%23d4a032'/%3E%3C/svg%3E") center/contain no-repeat}
+.site-nav .sub-menu .menu-holiday-ny>a:before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 2h4l-.4 4.2A1.6 1.6 0 0 1 5 7.6V12h1.4v1H2.6v-1H4V7.6A1.6 1.6 0 0 1 2.4 6.2zM9 2h4l.6 4.2A1.6 1.6 0 0 1 12 7.6V12h1.4v1H9.6v-1H11V7.6a1.6 1.6 0 0 1-1.6-1.4z' fill='%23c99a3e'/%3E%3C/svg%3E")}
+.site-nav .sub-menu .menu-holiday>a:hover{color:#1f4d3a;background:linear-gradient(90deg,#fbecc9,#fdf5e4)}
+.site-nav .sub-menu .menu-holiday>a:hover:before{background-color:transparent}
+.site-nav .sub-menu .menu-holiday>a:after{content:"Season";margin-left:auto;padding:2px 7px;border-radius:999px;background:#1f4d3a;color:#ffd36e;font-size:9px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.site-nav .sub-menu .menu-holiday-ny>a:after{background:#23336a}
