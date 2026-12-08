@@ -2,6 +2,7 @@
 if(!defined('ABSPATH')) exit;
 $link=function($path,$label){return '<a href="'.esc_url(hd_local_url($path)).'">'.esc_html($label).'</a>';};
 return [
+'schema'=>['name'=>'Birthday Balloon Decoration','service_type'=>'Birthday balloon decoration','offers'=>['garland','backdrop','latex','foil','numbers']],
 'title'=>'Birthday Balloon Decoration That Starts the Party','intro'=>[
 'Make the celebration feel special from the moment guests walk in. Happy Day Toronto creates custom birthday balloon decoration in Toronto and across the GTA for kids’ birthdays, adult parties, milestone celebrations, home events, restaurant parties, banquet halls, and private venues.',
 'From playful balloon garlands to elegant birthday backdrops, we design each setup around your colours, theme, space, and celebration style.'
@@ -15,16 +16,16 @@ return [
 ],'image_asset'=>'assets/images/birthday-balloons-that-set-the-scene.jpg','image_alt'=>'Birthday balloon decoration designed to set the scene for a celebration'],
 ['title'=>'Birthday Balloon Decoration for Every Age','class'=>'service-age-section','image'=>26,'paragraphs'=>[
 'Every birthday has a different mood. A first birthday may need soft colours, cute details, and a photo-ready cake table. A teen birthday may need bold colours, a trendy backdrop, or a themed balloon wall. An adult birthday may call for a more polished look with metallic balloons, elegant garlands, or a stylish backdrop.',
-'For milestone birthdays, we can include number balloons, custom colours, photo backdrops, balloon garlands, cake table decor, and entrance displays.'
-],'lead'=>'We create birthday balloon decor for:','list'=>['1st birthdays and kids’ parties','Sweet 16 celebrations','18th birthday parties','30th, 40th, '.$link('blog/50th-birthday-balloon-decorations','50th').', '.$link('blog/60th-birthday-balloon-decorations','60th').', 75th, and 80th birthdays','Surprise birthday parties','Home birthday setups','Restaurant and banquet hall birthdays','Outdoor birthday celebrations','Themed birthday parties']],
+'For milestone birthdays, we can include number balloons, '.$link('services/number-rental','light-up marquee numbers').', custom colours, photo backdrops, balloon garlands, cake table decor, and entrance displays.'
+],'lead'=>'We create birthday balloon decor for:','list'=>[$link('blog/first-birthday-balloon-decoration-ideas','1st birthdays').' and kids’ parties',$link('blog/16th-birthday-balloon-decoration-ideas','Sweet 16 celebrations'),$link('blog/18th-birthday-balloon-decoration-ideas','18th birthday parties'),'30th, 40th, '.$link('blog/50th-birthday-balloon-decorations','50th').', '.$link('blog/60th-birthday-balloon-decorations','60th').', 75th, and 80th birthdays','Surprise birthday parties',$link('blog/birthday-balloon-decoration-at-home','Home birthday setups'),'Restaurant and banquet hall birthdays','Outdoor birthday celebrations','Themed birthday parties']],
 ['title'=>'Birthday Balloon Decorations We Create','class'=>'service-options-section','paragraphs'=>[
 'Our birthday balloons can be simple or detailed depending on your event. Some clients need one beautiful focal point for photos. Others want multiple decor areas throughout the space.',
 'If you are not sure what works best, we can help you choose the right birthday balloon decoration based on your venue, guest count, photos, and budget.'
 ],'lead'=>'Popular options include:','list'=>['Birthday balloon garlands','Balloon arches for entrances or photo areas','Birthday balloon backdrops','Balloon walls and feature displays','Number balloon setups','Birthday cake table balloon decorations','Ceiling balloons for indoor parties','Themed birthday balloon decor','Balloon bouquets and room decoration','Balloon and flower accents']],
 ['title'=>'Balloon Decoration for Birthday Party Themes','class'=>'service-themes-section','image'=>27,'paragraphs'=>[
 'Themed parties are one of the best ways to make a birthday feel unique. We can create balloon birthday decoration based on your chosen colours, age, season, or event style. Every theme is delivered through colours, shapes, props, and wording, not copied characters.',
-'Popular birthday themes include soft pastels, princess parties, jungle themes, sports themes, luxury black and gold, pink and gold, blue and silver, neutral beige tones, rainbow balloons, red and blue superhero colour schemes, pink princess looks, and elegant adult birthday setups.',
-'You can send us inspiration photos, colour ideas, or a theme name, and we will help plan a balloon setup that matches the look you want. If your theme needs a main photo area, we may recommend a backdrop, balloon garland, number display, or cake table setup.'
+'Popular birthday themes include soft pastels, '.$link('blog/princess-birthday-balloon-decoration-ideas','princess parties').', jungle themes, sports themes, luxury black and gold, pink and gold, blue and silver, neutral beige tones, rainbow balloons, red and blue '.$link('blog/superhero-birthday-balloon-decoration-ideas','superhero colour schemes').', pink princess looks, and elegant adult birthday setups.',
+'Need a starting point? Browse our '.$link('blog/birthday-balloon-decoration-ideas','birthday balloon decoration ideas').'. You can send us inspiration photos, colour ideas, or a theme name, and we will help plan a balloon setup that matches the look you want. If your theme needs a main photo area, we may recommend a backdrop, balloon garland, number display, or cake table setup.'
 ]],
 ['title'=>'Birthday Balloon Room Decoration','class'=>'service-room-section','paragraphs'=>[
 'For smaller events, birthday balloon room decoration can completely change the feel of a home, condo, hotel room, or private party space. A room setup can include balloons around the bed, table, window, wall, ceiling, or main photo area.',
@@ -39,7 +40,14 @@ return [
 ['title'=>'Birthday Balloon Decoration Prices','paragraphs'=>[
 'Starting prices in CAD. '.hd_price_terms(),
 hd_price_factors().' Send your party details and we will confirm the exact price before you book.'
-],'price_table'=>['garland','backdrop','latex','foil','numbers']],
+],'price_table'=>['garland','backdrop','latex','foil','numbers'],
+'combos'=>['title'=>'Example Prices','intro'=>'Popular birthday setups and what they start at.','note'=>'Estimates from our starting prices in CAD, before delivery. Your exact price is confirmed in the quote.','items'=>[
+['title'=>'Cake Table Garland','for'=>'Home party or small celebration','items'=>[['garland',1,'Balloon garland']]],
+['title'=>'Kids’ Party','for'=>'Garland plus helium balloons for the room','items'=>[['garland',1,'Balloon garland'],['latex',20,'Latex helium balloons']]],
+['title'=>'Age With a Garland','for'=>'Milestone birthday photo spot','items'=>[['garland',1,'Balloon garland'],['numbers',2,'4-ft marquee numbers']]],
+['title'=>'First Birthday','for'=>'Backdrop, garland and the number 1','items'=>[['backdrop',1,'Backdrop'],['garland',1,'Balloon garland'],['numbers',1,'4-ft marquee number']]],
+['title'=>'Full Photo Wall','for'=>'Restaurant or banquet hall birthday','items'=>[['backdrop',1,'Backdrop'],['garland',1,'Balloon garland'],['numbers',2,'4-ft marquee numbers']]],
+]]],
 ['title'=>'Birthday Balloon Decoration in Toronto & GTA','class'=>'service-gta-section','paragraphs'=>[
 'Happy Day Toronto provides birthday balloon decoration in Toronto and across the Greater Toronto Area. We decorate many types of birthday venues, including homes, restaurants, banquet halls, condo party rooms, event spaces, schools, community centres, and outdoor locations.',
 'If you are searching for birthday balloon decoration near me, balloon decoration for birthday near me, or birthday balloon decor near me, contact us with your event date, location, theme, and setup ideas. We will confirm availability and help recommend the right decor option for your celebration.'
