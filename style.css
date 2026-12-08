@@ -1558,6 +1558,7 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-baby .service-room-section{background:var(--bb-cluster) 98% 10%/115px no-repeat,#f1faf6}
 .hd-baby .service-backdrops-section{background:var(--bb-cluster) 98% 8%/115px no-repeat,var(--bb-cluster) 3% 97%/90px no-repeat,#fdf0f4!important}
 .hd-baby .service-gta-section{background:var(--bb-cluster) 98% 6%/120px no-repeat,#fff}
+.hd-baby .service-prices-section{background:var(--bb-cluster) 1.5% 6%/115px no-repeat,var(--bb-cluster) 98.5% 96%/95px no-repeat,#eef7fd}
 .hd-baby .service-section-photo{box-shadow:16px 20px 0 rgba(156,203,238,.3),0 26px 60px rgba(37,61,120,.12)}
 /* Puffy cloud edge where one section meets the next. */
 .hd-baby .service-content-section+.service-content-section{--scallop:24px;margin-top:calc(-1*var(--scallop));padding-top:calc(88px + var(--scallop));-webkit-mask:radial-gradient(var(--scallop) at 50% var(--scallop),#000 97%,#0000) 50% 0/calc(2*var(--scallop)) calc(2*var(--scallop)) repeat-x,linear-gradient(#000 0 0) 0 var(--scallop)/100% calc(100% - var(--scallop)) no-repeat;mask:radial-gradient(var(--scallop) at 50% var(--scallop),#000 97%,#0000) 50% 0/calc(2*var(--scallop)) calc(2*var(--scallop)) repeat-x,linear-gradient(#000 0 0) 0 var(--scallop)/100% calc(100% - var(--scallop)) no-repeat}
