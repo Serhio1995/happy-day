@@ -1861,3 +1861,14 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-bride .hd-instagram-section:before,.hd-bride .hd-instagram-section:after{display:none!important}
 .hd-bride .service-quote-section:before,.hd-bride .service-faq:before{border:0;border-radius:0;background:var(--br-cluster) center/contain no-repeat;opacity:.85}
 @media(max-width:600px){.hd-bride .service-hero+.service-content-section,.hd-bride .service-themes-section.service-soft{background-position:98% 1.5%,2% 99.5%,0 0;background-size:85px,75px,auto}.hd-bride .service-age-section.service-soft,.hd-bride .service-backdrops-section{background-size:80px,70px,auto}}
+
+/* Holiday header bar (HD_HOLIDAY_BAR in functions.php): pine-to-navy band, string of lights along the bottom, snowflakes. */
+.header-brand-bar.is-holiday{background:radial-gradient(circle at 6% 30%,rgba(255,255,255,.5) 0 1px,transparent 1.6px) 0 0/58px 34px,radial-gradient(circle at 60% 70%,rgba(255,255,255,.35) 0 1px,transparent 1.6px) 0 0/90px 34px,linear-gradient(100deg,#174a3a 0%,#1f3f6e 55%,#3d2c62 100%)}
+.header-brand-bar.is-holiday:after{display:none}
+.header-brand-bar.is-holiday:before{content:"";position:absolute;left:0;right:0;bottom:0;height:9px;pointer-events:none;background:radial-gradient(circle at 9px 6px,#ff6b7d 0 2.6px,transparent 3.2px) 0 0/72px 9px repeat-x,radial-gradient(circle at 27px 6px,#ffd36e 0 2.6px,transparent 3.2px) 0 0/72px 9px repeat-x,radial-gradient(circle at 45px 6px,#7fd3a0 0 2.6px,transparent 3.2px) 0 0/72px 9px repeat-x,radial-gradient(circle at 63px 6px,#8cc8ff 0 2.6px,transparent 3.2px) 0 0/72px 9px repeat-x,linear-gradient(rgba(255,255,255,.28),rgba(255,255,255,.28)) 0 2px/100% 1px no-repeat}
+.header-brand-bar-inner.is-holiday>a{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;color:#fff;text-decoration:underline;text-decoration-color:rgba(255,211,110,.55);text-underline-offset:3px}
+.header-brand-bar-inner.is-holiday>a:hover{color:#ffd36e}
+.header-brand-bar-inner.is-holiday .hb-ico{width:14px;height:14px;flex:none}
+.header-brand-bar-inner.is-holiday .header-brand-message{color:#e6eefc}
+.header-brand-bar-inner.is-holiday .header-brand-message i{background:#ffd36e;box-shadow:0 0 0 4px rgba(255,211,110,.14)}
+@media(max-width:600px){.header-brand-bar-inner.is-holiday{justify-content:center;gap:16px}.header-brand-bar-inner.is-holiday>a{display:inline-flex}}

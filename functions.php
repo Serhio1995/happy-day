@@ -7,6 +7,10 @@ function hd_asset_ver($path){
   return is_file($path)?substr(md5_file($path),0,10):'';
 }
 
+/* Holiday version of the top header bar (Christmas / New Year's Eve links).
+   Set to false after the holidays to bring back the regular bar. */
+if (!defined('HD_HOLIDAY_BAR')) define('HD_HOLIDAY_BAR', true);
+
 require_once get_template_directory().'/inc/gallery.php';
 require_once get_template_directory().'/inc/customizer.php';
 require_once get_template_directory().'/inc/pricing.php';

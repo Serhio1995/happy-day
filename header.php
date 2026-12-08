@@ -8,12 +8,20 @@
 <body id="top" <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 <header class="site-header">
-  <div class="header-brand-bar">
+  <div class="header-brand-bar<?php echo HD_HOLIDAY_BAR ? ' is-holiday' : ''; ?>">
+    <?php if (HD_HOLIDAY_BAR): ?>
+    <div class="hd-wrap header-brand-bar-inner is-holiday">
+      <a href="<?php echo esc_url(hd_local_url('services/christmas-balloons')); ?>"><svg class="hb-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1l2.6 4H9.2l3 4H10.6l3.2 4.2H2.2L5.4 9H3.8l3-4H5.4z" fill="#7fd3a0"/><rect x="7" y="13" width="2" height="2.4" fill="#c9965a"/><circle cx="8" cy="1.6" r="1.3" fill="#ffd36e"/></svg> Christmas decor</a>
+      <span class="header-brand-message">Homes <i></i> Office parties <i></i> Restaurants &amp; venues <i></i> Dates are filling up</span>
+      <a href="<?php echo esc_url(hd_local_url('services/new-year-balloons')); ?>"><svg class="hb-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4l-.4 4.2A1.6 1.6 0 0 1 5 7.6V12h1.4v1H2.6v-1H4V7.6A1.6 1.6 0 0 1 2.4 6.2zM9 2h4l.6 4.2A1.6 1.6 0 0 1 12 7.6V12h1.4v1H9.6v-1H11V7.6a1.6 1.6 0 0 1-1.6-1.4z" fill="#ffd36e"/></svg> New Year’s Eve decor</a>
+    </div>
+    <?php else: ?>
     <div class="hd-wrap header-brand-bar-inner">
       <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Toronto &amp; the GTA</span>
       <span class="header-brand-message">Custom decor <i></i> Thoughtful setup <i></i> Photo-ready moments</span>
       <a href="<?php echo esc_url(hd_email_href()); ?>"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Let’s plan your event</a>
     </div>
+    <?php endif; ?>
   </div>
   <div class="header-main">
     <div class="hd-wrap header-row">
