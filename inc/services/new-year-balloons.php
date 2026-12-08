@@ -8,8 +8,10 @@ $year = hd_upcoming_new_year();
 
 return [
     'seo' => [
-        'title' => 'New Year’s Eve Balloon Decorations Toronto ' . $year . ' | Happy Day Toronto',
+        'title' => 'New Year’s Eve Balloons Toronto ' . $year . ' | Countdown & Ceiling',
+        'description' => 'New Year’s Eve ' . $year . ' balloon decor in Toronto & the GTA: countdown photo walls, ceiling balloons, midnight drops and the year in lights, installed for you.',
     ],
+    'schema' => ['name' => 'New Year’s Eve Balloon Decoration', 'service_type' => 'New Year’s Eve balloon decoration', 'offers' => ['garland', 'backdrop', 'numbers', 'latex', 'foil', 'letters']],
     'title' => 'New Year’s Eve Balloon Decorations in Toronto & the GTA',
     'intro' => [
         'Balloon decor for New Year’s Eve ' . $year . ': countdown photo walls, ceiling balloons, ' . $year . ' number displays, front door garlands and full party setups. We design it, bring it and install it at your home, restaurant, office or venue in Toronto, Vaughan, Richmond Hill and across the GTA.',
@@ -21,7 +23,7 @@ return [
     'sections' => [
         [
             'title' => 'Balloon Decor That Is Ready Before Midnight',
-            'placeholder' => true,
+            'image' => 410,
             'paragraphs' => [
                 'Most New Year’s Eve balloons in Toronto are sold as bouquets that you pick up or get delivered and then arrange yourself. We do the other part: we look at the room, plan where the decor goes, and install it on site, so you are not standing on a chair at 8 pm taping balloons to the wall.',
                 'A typical New Year’s setup is built around one place where everyone takes photos at midnight, plus a few details that carry the look through the room: balloons on the ceiling, a garland over the bar or fireplace, the year in big numbers, and something at the front door so guests know they are at the right house.',
@@ -76,10 +78,11 @@ return [
         ],
         [
             'title' => 'Decorating Your Home for New Year’s',
-            'placeholder' => true,
+            'image' => 451,
             'paragraphs' => [
                 'Most New Year’s parties in the GTA happen at home, and a house is a different job from a banquet hall. Rooms are smaller, ceilings are lower, there are stairs, kids and pets. We plan the decor so it looks full in photos but still leaves space to walk, sit and dance.',
                 'If you have young kids who will not last until midnight, a lot of families do an early countdown at 7 or 8 pm. We can set up a smaller photo corner for that, with brighter colours and a balloon drop the kids can actually reach.',
+                'For more home ideas, from a mantel garland to a full living room, see our ' . $link('blog/new-years-eve-balloon-decor', 'New Year’s Eve balloon decor guide') . '.',
             ],
             'lead' => 'Places in a house we usually decorate:',
             'list' => [
@@ -123,7 +126,7 @@ return [
         ],
         [
             'title' => 'Colours for New Year’s Eve',
-            'placeholder' => true,
+            'image' => 286,
             'paragraphs' => [
                 'Black and gold is the classic, but it is not the only option, and it can look heavy in a small room with dark walls. Tell us what your space looks like and we will suggest a palette that photographs well in it.',
             ],
@@ -142,7 +145,7 @@ return [
         [
             'title' => 'New Year’s Eve at Restaurants, Offices and Venues',
             'class' => 'ny-bg ny-bg-champagne ny-reverse',
-            'placeholder' => true,
+            'image' => 404,
             'paragraphs' => [
                 'For restaurants and venues, New Year’s Eve decor has to be installed around your schedule: before lunch service, between seatings, or the morning of the event. We agree on the time slot in advance and arrive on time, because on December 31 nobody can wait.',
                 'For offices and companies we also do year-end parties in December, with logo colours, a branded photo wall and decor for the stage or reception. See our ' . $link('services/corporate-event-balloons', 'corporate event balloons') . ' and ' . $link('services/christmas-balloons', 'Christmas balloon decor') . ' pages for holiday party ideas.',
@@ -247,7 +250,7 @@ return [
         ['How much does New Year’s Eve balloon decor cost in Toronto?', 'At Happy Day Toronto, a New Year’s Eve balloon garland starts ' . lcfirst(hd_price('garland')) . ' and a backdrop starts ' . lcfirst(hd_price('backdrop')) . ' (CAD). Single latex balloons are ' . hd_price('latex') . ', foil balloons ' . hd_price('foil') . ', 4-ft light-up marquee numbers ' . lcfirst(hd_price('numbers')) . ' and marquee letters ' . hd_price('letters') . '. Installation is included in garland and backdrop prices; delivery is priced by distance. The final quote depends on the size of the setup, whether a backdrop is added, the distance to your address and the install time on December 31.'],
         ['What is included in the price?', 'Garland and backdrop prices include the design, the balloons, delivery-day installation on site and takedown after the party. Delivery is not included and is priced by distance from our base in the north of Toronto. Single balloons and marquee numbers are priced per item.'],
         ['Do you install New Year’s Eve decor on December 31?', 'Yes. Happy Day Toronto installs New Year’s Eve balloon decor on December 31 and on the days before it, at homes, condos, restaurants, banquet halls, offices and event venues. Every setup is finished before your guests arrive. Install slots on December 31 are limited, so the time slot is confirmed when you book.'],
-        ['How early should I book New Year’s Eve balloon decor?', 'Book in November or early December. December 31 install slots usually fill up before Christmas, and booking early gives you more choice of install time. To get a quote, send your address, the time guests arrive, the room to decorate, your colours and a photo of the space.'],
+        ['How early should I book New Year’s Eve balloon decor?', 'Book as early as you can, ideally by mid-December. December 31 install slots usually fill up before Christmas, and booking early gives you more choice of install time. To get a quote, send your address, the time guests arrive, the room to decorate, your colours and a photo of the space.'],
         ['Can you decorate my house for a New Year’s party?', 'Yes. Most of our New Year’s setups are in private houses and condos. We decorate living room ceilings, fireplaces and mantels, staircase railings, the wall behind the dining table, bar carts and kitchen islands, basement party rooms and front doors. For families with young kids we also set up a smaller early-countdown corner for 7 or 8 pm.'],
         ['Do you take the decorations down after the party?', 'Yes, if you need it. We agree on the takedown time when you book, come back after the party and remove all balloons, frames and decor, so you do not have to clear anything on New Year’s Day.'],
         ['Will helium balloons stay up until midnight?', 'Yes. Helium balloons are filled on the day of the party, so they are still floating at midnight. Ceiling balloons usually stay up through New Year’s Day as well.'],
