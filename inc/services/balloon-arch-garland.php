@@ -7,7 +7,7 @@ $link = function ($path, $label) {
 
 return [
     'seo' => [
-        'title' => 'Balloon Arches & Garlands Toronto | Organic, Entrance & Columns',
+        'title' => 'Balloon Arch & Garland Toronto | Organic, Entrance & Columns',
     ],
     'schema' => ['name' => 'Balloon Arch and Garland Decoration', 'service_type' => 'Balloon arch and garland installation', 'offers' => ['garland', 'backdrop']],
     'title' => 'Balloon Arches & Garlands in Toronto, Designed and Installed',    'intro' => [
