@@ -6,9 +6,10 @@ $link = function ($path, $label) {
 };
 
 return [
-    'title' => 'Balloon Ceiling Decor That Brings the Party Overhead',    'intro' => [
-        'Create a festive indoor party atmosphere with custom balloon ceiling decor in Toronto and across the GTA. Happy Day Toronto designs ceiling balloon setups for birthdays, home parties, kids’ celebrations, private events, indoor venues, restaurants, banquet halls, and special occasions.',
-        'From floating-style ceiling balloons to hanging balloon decorations and full ceiling installations, we create each setup around your event space, colours, theme, and celebration style.',
+    'schema' => ['name' => 'Balloon Ceiling Decoration', 'service_type' => 'Helium and hanging ceiling balloon decoration'],
+    'title' => 'Ceiling Balloon Decoration for Parties, Halls & Homes',    'intro' => [
+        'Balloon ceiling decor in Toronto and across the GTA: helium balloons with ribbons, hanging clusters, giant balloons and setups without helium, installed before the party.',
+        'We decorate living rooms, restaurants, banquet halls, party rooms and venues for birthdays, weddings, showers and holiday parties.',
     ],
     'hero_button' => 'Plan My Ceiling Balloon Setup',
     'hero_image' => 82,
@@ -16,12 +17,12 @@ return [
     'card_asset' => 'assets/images/balloon-ceiling-decoration-toronto.webp',
     'sections' => [
         [
-            'title' => 'Custom Balloon Ceiling Decoration for Events',
+            'title' => 'Helium Ceiling Balloons with Ribbons',
             'image' => 154,
             'paragraphs' => [
-                'Balloon ceiling decoration is a great way to make an indoor space feel more festive without taking up floor space. Instead of focusing only on walls, tables, or backdrops, ceiling balloons add colour and movement above the room and help create a fuller party atmosphere.',
-                'This type of decor works well for birthday parties, kids’ events, private home celebrations, school parties, banquet halls, restaurants, and indoor event spaces. It can be simple and playful or more polished depending on the event style.',
-                'For a more complete setup, balloon ceiling decor can be combined with ' . $link('services/balloons-for-birthdays', 'birthday balloon decoration') . ', ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', or ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . '.',
+                'The classic ceiling is helium balloons floating up against the ceiling with ribbons hanging down over the tables. It decorates the whole room at once and takes no floor space, which is why restaurants and banquet halls book it for birthdays and weddings.',
+                'Colours set the mood: blush, lilac and white for a soft evening, gold and white for a birthday in a hall, silver foil under coloured lights for a party. We fill the balloons on the day so they are still up when the party ends; for winter events and how long they float, see ' . $link('blog/helium-balloons-cold-weather', 'helium balloons in cold weather') . '.',
+                'For a fuller setup, combine the ceiling with ' . $link('services/balloons-for-birthdays', 'birthday balloon decoration') . ', ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', or ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . '.',
             ],
         ],
         [
@@ -29,8 +30,8 @@ return [
             'class' => 'service-age-section',
             'image' => 155,
             'paragraphs' => [
-                'Birthday balloon ceiling decor can make the room feel instantly more fun and celebration-ready. It is especially useful for indoor birthday parties where you want to create a strong party look without needing a large backdrop or floor installation.',
-                'Birthday balloon ceiling decoration can be used in living rooms, condo party rooms, banquet halls, restaurants, playrooms, schools, and private venues. It can be styled with balloons in one colour palette or a full themed mix that matches the birthday setup.',
+                'For a birthday, a ceiling full of balloons makes the room look like a party the second people walk in, even without a big backdrop.',
+                'We decorate living rooms, condo party rooms, banquet halls, restaurants, playrooms and schools, in one palette or a themed mix that matches the cake table.',
                 'For birthday-specific event styling, visit our ' . $link('services/balloons-for-birthdays', 'birthday balloon decoration') . ' page.',
             ],
             'lead' => 'Popular birthday ceiling setups include:',
@@ -51,9 +52,9 @@ return [
             'title' => 'Balloon Ceiling Decor Without Helium',
             'class' => 'service-options-section',
             'paragraphs' => [
-                'Many people ask whether balloon ceiling decor without helium is possible. In many cases, yes. Depending on the ceiling type, venue rules, setup method, and event space, balloons can be arranged or installed to create a ceiling effect without relying only on helium.',
-                'A helium-free ceiling setup may use hanging balloons, attached balloons, ceiling-safe installation methods, ribbons, or structured decor elements. The right option depends on the venue surface, ceiling height, access, and how long the setup needs to stay in place.',
-                'If your venue does not allow helium or you prefer another option, send us your room photos and ceiling details. We can recommend what type of ceiling balloon decoration may work best.',
+                'Yes, a ceiling can be decorated without helium. Air-filled balloons are hung from the ceiling in clusters or garlands, or attached in a way the venue allows. They do not float away or sink overnight, so this option also suits decor that has to stay up for several days.',
+                'What works depends on the ceiling surface, its height, the venue rules and how long the decor has to stay. More ideas are in our guide to ' . $link('blog/balloon-decoration-ideas-without-helium', 'balloon decoration without helium') . '.',
+                'Send us photos of the room and the ceiling, and we will tell you which option fits.',
             ],
             'lead' => 'Possible setup methods include:',
             'list' => [
@@ -66,31 +67,31 @@ return [
             ],
         ],
         [
-            'title' => 'Balloon Decoration on Ceiling at Home',
+            'title' => 'Ceiling Balloon Decoration at Home',
             'class' => 'service-themes-section',
-            'image' => 156,
+            'image' => 445,
             'paragraphs' => [
-                'Balloon decoration on ceiling at home is a good option for surprise parties, kids’ birthdays, family celebrations, romantic setups, and small private events. It can make a familiar room feel more festive and decorated without requiring a large installation.',
-                'Home ceiling balloon decor can be used in living rooms, dining rooms, basements, bedrooms, playrooms, and condo party rooms.',
-                'The setup can stay simple with balloons and ribbons or coordinate with a full party design that includes a backdrop, garland, cake table, or number balloons.',
+                'At home, ceiling balloons are the quickest way to change a room for a surprise party, a kids\' birthday, an anniversary or a romantic evening. Pink and white balloons over the staircase greet guests at the door; white ones over the bed or the living room make a surprise.',
+                'We decorate living rooms, dining rooms, basements, bedrooms, playrooms and condo party rooms. Tell us the ceiling height and whether there are ceiling fans or smoke detectors in the way.',
+                'Keep it to balloons and ribbons, or add a backdrop, a garland, a cake table or the age in numbers.',
             ],
         ],
         [
-            'title' => 'Ceiling Hanging Balloon Decoration',
+            'title' => 'Hanging Balloon Clusters & Giant Balloons',
             'class' => 'service-room-section',
             'paragraphs' => [
-                'Ceiling hanging balloon decoration can create a playful, floating, or dramatic effect depending on the setup. Hanging balloons can be used above tables, dance floors, play areas, dessert tables, or photo corners.',
-                'This option is useful for events where you want the room to feel decorated from top to bottom. It can also work well when the walls are not ideal for a backdrop or when you want a lighter decor style that still fills the space.',
-                'The arrangement is planned around ceiling height, room layout, guest movement, lighting, and venue installation rules.',
+                'Instead of covering the whole ceiling, we can hang clusters or single giant balloons at different heights: white and chrome clusters over a long dinner table, giant white balloons above banquet tables in pink uplighting. It looks lighter and more designed than a full ceiling.',
+                'Hanging decor works above tables, dance floors, play areas, dessert tables and photo corners, and helps when the walls are not good for a backdrop.',
+                'We plan the heights around the ceiling, the lighting and where guests stand, so nobody walks into a balloon.',
             ],
         ],
         [
-            'title' => 'Balloon Ceiling Decor for Indoor Events',
+            'title' => 'Balloon Ceilings for Weddings, Halls & Restaurants',
             'class' => 'service-backdrops-section',
             'image' => 157,
             'paragraphs' => [
-                'Balloon ceiling decor is especially effective for indoor parties because it helps create atmosphere throughout the room. It can be used as the main decor feature or as a supporting detail alongside arches, garlands, backdrops, and table decor.',
-                'For larger events, ceiling balloons can also be coordinated with entrance decor, a stage area, or a main backdrop.',
+                'In a banquet hall or restaurant the ceiling is the biggest surface in the room, and decorating it changes every photo. At weddings it often goes over the dance floor; see our ' . $link('services/wedding-balloons', 'wedding balloon decor') . '. For New Year\'s Eve, gold, silver and clear confetti balloons are the usual mix; see ' . $link('services/new-year-balloons', 'New Year balloon decor') . '.',
+                'It can be the main decor or support arches, garlands, backdrops and table decor, and we can match it to the entrance, the stage or the main backdrop.',
             ],
             'lead' => 'Ceiling decor works well for:',
             'list' => [
@@ -110,17 +111,17 @@ return [
             'title' => 'Balloon Ceiling Decor in Toronto & GTA',
             'class' => 'service-gta-section',
             'paragraphs' => [
-                'Happy Day Toronto provides balloon ceiling decor in Toronto and across the Greater Toronto Area. We decorate homes, condos, restaurants, banquet halls, schools, community spaces, event venues, party rooms, and private indoor locations.',
-                'If you are looking for balloon ceiling decoration, ceiling balloon decoration, balloons on ceiling decor, ceiling hanging balloon decoration, or birthday balloon ceiling decor in Toronto, send us your event date, location, room photos, ceiling details, and colour preferences.',
+                'Happy Day Toronto decorates ceilings in Toronto and across the Greater Toronto Area: homes, condos, restaurants, banquet halls, schools, community spaces, venues and party rooms.',
+                'Send us the date, address, room photos, ceiling height and colours, and we will suggest helium, hanging or air-filled decor for your space.',
             ],
         ],
     ],
     'process_title' => 'How Balloon Ceiling Decor Booking Works',
     'process' => [
-        ['Share Your Event Details', 'Tell us your event date, location, event type, ceiling height, room size, colour palette, and any inspiration photos you have.'],
-        ['Confirm the Ceiling Setup Area', 'We review the space, ceiling type, venue rules, and access details to understand what kind of balloon ceiling decor can work safely and effectively.'],
-        ['Choose the Decor Style', 'We can help you choose balloons on the ceiling, hanging balloon decoration, balloon ceiling decor without helium, birthday ceiling balloons, or a coordinated party setup.'],
-        ['We Install the Decor', 'Our team arrives at the event location and installs the ceiling balloon decoration before guests arrive, so the room is ready for celebration.'],
+        ['Share Your Event Details', 'Tell us the date, address, event type, ceiling height, room size and colours, and send inspiration photos.'],
+        ['Confirm the Ceiling Setup Area', 'We check the ceiling type, the venue rules and access, and what can work safely in your room.'],
+        ['Choose the Decor Style', 'Pick helium balloons with ribbons, hanging clusters, giant balloons, decor without helium or a full party setup.'],
+        ['We Install the Decor', 'We install the ceiling before guests arrive.'],
     ],
     'faq' => [
         ['Do you offer balloon ceiling decor in Toronto?', 'Yes. Happy Day Toronto offers balloon ceiling decor in Toronto and across the GTA for birthdays, home parties, kids’ celebrations, indoor venues, restaurants, banquet halls, schools, and private events. We can create ceiling balloon decoration with ribbons, hanging balloons, floating-style effects, colour themes, and coordinated party decor.'],
@@ -135,8 +136,8 @@ return [
     'cta_title' => 'Plan Your Balloon Ceiling Decor',
     'event_type' => 'Balloon Ceiling Decor',
     'cta_text' => [
-        'Ready to make your indoor event feel festive from top to bottom? Happy Day Toronto creates custom balloon ceiling decor in Toronto and the GTA for birthdays, home parties, kids’ celebrations, restaurants, banquet halls, and private events.',
-        'Tell us your event date, location, room details, colours, and the type of ceiling balloon setup you have in mind. We will help you plan the next step.',
+        'Happy Day Toronto designs balloon ceiling decor in Toronto and the GTA for birthdays, home parties, weddings, restaurants and banquet halls.',
+        'Tell us your date, address, room details and colours, and we will help you plan the next step.',
     ],
     'cta_button' => 'Get Balloon Ceiling Decor Quote',
 ];
