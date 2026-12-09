@@ -6,9 +6,10 @@ $link = function ($path, $label) {
 };
 
 return [
-    'title' => 'Valentine’s Day Balloon Decor Made for Romance',    'intro' => [
-        'Create a romantic, stylish, and photo-ready setup with custom Valentine’s Day balloon decor in Toronto and across the GTA. Happy Day Toronto designs balloon decorations for romantic room setups, proposals, date nights, private celebrations, restaurant events, brand displays, and Valentine’s Day parties.',
-        'From heart balloons and soft garlands to elegant backdrops and surprise room decor, we create each setup around your colours, space, occasion, and celebration style.',
+    'schema' => ['name' => 'Valentine’s Day Balloon Decoration', 'service_type' => 'Valentine’s Day balloon decoration', 'offers' => ['garland', 'backdrop', 'latex', 'foil', 'letters']],
+    'title' => 'Valentine’s Day Balloons: Room Surprises, Bouquets & Backdrops',    'intro' => [
+        'Valentine’s Day balloons in Toronto and across the GTA: surprise room setups at home or in a hotel, heart bouquets delivered to the door, and backdrops for restaurants, cafés and shops.',
+        'We set everything up while your partner is out, or before your doors open, in the colours you choose.',
     ],
     'hero_button' => 'Plan My Valentine’s Day Decor',
     'hero_image' => 91,
@@ -16,12 +17,12 @@ return [
     'card_asset' => 'assets/images/valentines-day-balloon-decoration-toronto.webp',
     'sections' => [
         [
-            'title' => 'Romantic Valentine Balloon Decoration',
+            'title' => 'Valentine’s Balloon Decoration for Couples',
             'image' => 130,
             'paragraphs' => [
-                'Valentine balloon decoration can turn a simple space into something warm, personal, and memorable. Whether you are planning a surprise at home, a proposal, a romantic dinner, a restaurant setup, or a small private event, balloons can help create the right mood without making the space feel too heavy.',
-                'Our Valentine’s Day balloons decorations can be soft and elegant, bold and romantic, playful and fun, or luxury-inspired depending on the look you want. Popular colour palettes include red and pink, red and white, blush and gold, black and red, champagne and nude, white and rose gold, or custom colours that match your event.',
-                'For a fuller setup, Valentine’s Day balloon decor can be paired with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', or ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . '.',
+                'Most Valentine’s bookings we get are surprises: a condo living room filled with red ceiling balloons before she comes home, a candle-lit path of rose petals to the table, a hotel room ready before check-in. The other big group is gifts: a bouquet of foil hearts and helium balloons delivered in the morning, sometimes with a teddy bear sealed inside a clear balloon.',
+                'The look can be soft and elegant, bold and romantic, or playful. Popular palettes are red and pink, red and white, blush and gold, black and red, champagne and nude, and white with rose gold. For timing a delivery so it lands before work, see our guide to a ' . $link('blog/surprise-your-loved-one-with-a-morning-balloon-bouquet-delivery', 'morning balloon bouquet delivery') . '.',
+                'For a fuller setup, pair the balloons with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', or ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . '.',
             ],
         ],
         [
@@ -29,8 +30,8 @@ return [
             'class' => 'service-age-section',
             'image' => 131,
             'paragraphs' => [
-                'Balloon decoration for Valentine’s Day is not only for couples. It can also be used for restaurants, retail shops, salons, cafes, offices, content shoots, pop-up events, and themed parties. A strong balloon setup can create a clear photo area, decorate an entrance, highlight a product display, or make a venue feel more festive for the season.',
-                'Each setup can be customized for the location, theme, colour palette, and amount of space available.',
+                'Valentine’s balloons are not only for couples. Restaurants, shops, salons, cafés and offices book them too, along with content shoots, pop-ups and Galentine’s parties. A good setup gives people a photo spot, marks the entrance or draws eyes to a product display.',
+                'We size each setup to the location, the theme, the colours and the space you have.',
             ],
             'lead' => 'Valentine’s Day setups include:',
             'list' => [
@@ -47,11 +48,11 @@ return [
             ],
         ],
         [
-            'title' => 'Valentine’s Day Backdrops, Garlands & Photo Areas',
+            'title' => 'Valentine’s Balloon Arches, Garlands & Backdrops',
             'class' => 'service-options-section',
             'paragraphs' => [
-                'A Valentine’s Day backdrop is one of the best choices if you want the setup to look polished in photos. It can be used for a proposal, romantic dinner, party, restaurant display, retail event, or content shoot.',
-                'Balloon garlands can frame the backdrop, decorate a wall, surround a sign, highlight a dessert table, or create a soft photo area. Heart balloons, foil balloons, flowers, signage, and fabric details can be added to make the setup feel more personal.',
+                'A backdrop makes the setup look finished in photos, whether it is for a romantic dinner, a party, a restaurant display, a store event or a content shoot. A red and pink garland with foil hearts around a round panel is the look most people ask for.',
+                'Garlands also frame walls, signs and dessert tables. Add foil hearts, flowers, a custom sign or ' . $link('services/number-rental', 'LOVE in light-up marquee letters') . ' to make it personal. For a proposal on Valentine’s Day, our ' . $link('services/engagement-balloons', 'engagement and proposal decor') . ' page covers the full setup.',
             ],
             'lead' => 'Popular setup styles include:',
             'list' => [
@@ -68,22 +69,22 @@ return [
             ],
         ],
         [
-            'title' => 'Romantic Room Balloon Setups',
+            'title' => 'Valentine’s Room Decoration with Balloons',
             'class' => 'service-themes-section',
             'image' => 132,
             'paragraphs' => [
-                'A romantic room setup is a popular choice for Valentine’s Day, anniversaries, proposals, birthdays, and private surprises. Balloons can be used around the bed, wall, floor area, table, window, ceiling, or main photo corner to make the room feel more special.',
-                'Room setups can include heart balloons, balloon garlands, rose petals, floral details, number or letter balloons, custom signs, and a colour palette that matches the mood of the celebration. The design can be simple and sweet or more detailed for a stronger surprise effect.',
-                'This service focuses on custom Valentine’s Day balloon decor and romantic room setups planned specifically for your space and occasion.',
+                'A room surprise is the most booked Valentine’s setup. We decorate around the bed, the wall above it, the floor, the table, the window and the ceiling, so the room changes completely when the door opens.',
+                'A typical room has red or pink helium balloons covering the ceiling with ribbons hanging down, foil hearts, rose petals on the bed and floor, LED candles, and a letter balloon or sign. Hotel rooms need the front desk to give us access before check-in; see our ' . $link('blog/romantic-hotel-room-decoration-ideas', 'romantic hotel room decoration ideas') . ' and ' . $link('blog/valentines-day-room-surprise-ideas', 'Valentine’s room surprise ideas') . '.',
+                'We use LED candles for anything near fabric or petals, and keep a path clear to the bed and the balcony door.',
             ],
         ],
         [
-            'title' => 'Valentine’s Day Balloon Decor for Businesses',
+            'title' => 'Valentine’s Day Balloons for Restaurants, Cafés & Shops',
             'class' => 'service-room-section',
             'paragraphs' => [
-                'Valentine’s Day is also a strong seasonal opportunity for businesses. Restaurants, cafes, salons, boutiques, studios, and retail stores can use balloons to create a festive display that attracts attention and gives customers a place to take photos.',
-                'Business setups can include entrance decor, window displays, branded Valentine’s Day backdrops, product photo areas, heart balloon garlands, and seasonal balloon installations.',
-                'If you are planning a branded or business-focused setup, explore our ' . $link('services/corporate-event-balloons', 'corporate event balloons') . ' page for more event display options.',
+                'February 14 is one of the busiest restaurant nights of the year, and a display at the door or by the window gets photographed all evening. Cafés, salons, boutiques and studios use the same idea to bring people in during the week before.',
+                'Business setups include entrance decor, window displays, giant red balloons over the dessert table, branded backdrops, product photo areas and heart garlands. We install before opening or between lunch and dinner service.',
+                'For branded displays the rest of the year, see our ' . $link('services/corporate-event-balloons', 'corporate event balloons') . ' page for more event display options.',
             ],
         ],
         [
@@ -91,8 +92,8 @@ return [
             'class' => 'service-backdrops-section',
             'image' => 133,
             'paragraphs' => [
-                'The right colour palette changes the mood of Valentine’s Day decor. A classic red and pink setup feels festive and romantic, while blush, champagne, nude, or rose gold can create a softer look. Black, burgundy, and gold work well for a more dramatic setting.',
-                'We can coordinate balloons with flowers, furniture, restaurant interiors, hotel rooms, brand colours, signage, and the lighting of your space.',
+                'Red and pink is festive and classic. Blush, champagne, nude or rose gold look softer. Black, burgundy and gold suit a dramatic evening. Clear balloons with red confetti work in any of them.',
+                'We match the balloons to the flowers, furniture, restaurant interior, hotel room, brand colours and lighting.',
             ],
             'lead' => 'Popular colour directions include:',
             'list' => [
@@ -107,20 +108,40 @@ return [
             ],
         ],
         [
+            'title' => 'Valentine’s Day Balloon Prices',
+            'class' => 'service-prices-section',
+            'paragraphs' => [
+                'Starting prices in CAD. ' . hd_price_terms(),
+                hd_price_factors() . ' February 14 install and delivery slots fill up first, so send your time and address early.',
+            ],
+            'price_table' => ['garland', 'backdrop', 'latex', 'foil', 'letters'],
+            'combos' => [
+                'title' => 'Example Prices',
+                'intro' => 'Popular Valentine’s setups and what they start at.',
+                'note' => 'Estimates from our starting prices in CAD, before delivery. Rose petals and candles are added to the quote. Your exact price is confirmed in the quote.',
+                'items' => [
+                    ['title' => 'Heart Bouquet', 'for' => 'Delivered to home or the office', 'items' => [['foil', 6, 'Foil heart balloons'], ['latex', 6, 'Latex helium balloons']]],
+                    ['title' => 'Romantic Room Surprise', 'for' => 'Bedroom, living room or hotel room', 'items' => [['latex', 50, 'Helium ceiling balloons'], ['foil', 10, 'Foil hearts']]],
+                    ['title' => 'Restaurant or Shop Display', 'for' => 'Photo spot by the door or window', 'items' => [['backdrop', 1, 'Backdrop'], ['garland', 1, 'Balloon garland']]],
+                    ['title' => 'LOVE in Lights', 'for' => 'Garland with LOVE in marquee letters', 'items' => [['garland', 1, 'Balloon garland'], ['letters', 4, 'Marquee letters “LOVE”']]],
+                ],
+            ],
+        ],
+        [
             'title' => 'Valentine’s Day Balloon Decor in Toronto & GTA',
             'class' => 'service-gta-section',
             'paragraphs' => [
-                'Happy Day Toronto provides Valentine’s Day balloon decor in Toronto and across the Greater Toronto Area. We decorate homes, condos, restaurants, cafes, retail spaces, studios, hotels, event venues, and private party locations.',
-                'If you are looking for Valentine’s balloon decor, Valentine balloon decoration, Valentine’s Day balloon decoration, or balloon decorations for Valentine’s Day in Toronto, send us your event date, location, colour preferences, and setup ideas. We will help you choose the right romantic balloon setup for your space.',
+                'Happy Day Toronto decorates for Valentine’s Day in Toronto and across the Greater Toronto Area: homes, condos, hotel rooms, restaurants, cafés, stores, studios and event venues.',
+                'Send us the date, time, address, colours and what you have in mind. For a surprise, tell us when the room will be empty and who will let us in.',
             ],
         ],
     ],
     'process_title' => 'How Valentine’s Day Balloon Booking Works',
     'process' => [
-        ['Share Your Setup Details', 'Tell us your date, location, occasion, colour palette, setup area, and any inspiration photos you have.'],
-        ['Choose the Decor Style', 'We can help you choose a romantic balloon garland, heart balloon display, backdrop, room setup, balloon and flower decoration, or full Valentine’s Day setup.'],
-        ['We Plan the Design', 'Our team prepares the balloon colours, layout, decor elements, installation details, and timing based on your space and schedule.'],
-        ['We Set Up the Decor', 'We arrive at your location and install the Valentine’s Day balloon decorations before the surprise, event, dinner, party, or photos begin.'],
+        ['Share Your Setup Details', 'Tell us the date, time, address, occasion and colours, and send any inspiration photos.'],
+        ['Choose the Decor Style', 'Pick a room surprise, a heart bouquet, a garland, a backdrop, balloons with flowers or a full setup. We can help you decide.'],
+        ['We Plan the Design', 'We work out the colours, layout, decor pieces and timing, and agree on how we get in for a surprise.'],
+        ['We Set Up the Decor', 'We install everything before the surprise, the dinner or opening time, and leave quietly.'],
     ],
     'faq' => [
         ['Do you offer Valentine’s Day balloon decor in Toronto?', 'Yes. Happy Day Toronto offers Valentine’s Day balloon decor in Toronto and across the GTA for romantic room setups, proposals, private dinners, restaurants, cafes, retail displays, event venues, and Valentine’s Day parties. We can create balloon garlands, heart balloon backdrops, room decor, photo areas, and balloon and flower setups.'],
@@ -135,8 +156,8 @@ return [
     'cta_title' => 'Plan Your Valentine’s Day Balloon Decor',
     'event_type' => 'Valentine’s Day',
     'cta_text' => [
-        'Ready to create a romantic and photo-ready setup? Happy Day Toronto designs custom Valentine’s Day balloon decor in Toronto and the GTA for proposals, room decorations, date nights, restaurants, brand displays, private events, and festive celebrations.',
-        'Tell us your date, location, colours, occasion, and the type of Valentine balloon decoration you have in mind. We will help you plan the next step.',
+        'Happy Day Toronto designs Valentine’s Day balloons in Toronto and the GTA: room surprises, heart bouquets, backdrops for restaurants and shops, and setups for date nights.',
+        'Tell us your date, address, colours and what you have in mind, and we will help you plan the next step.',
     ],
     'cta_button' => 'Get Valentine’s Day Balloon Decor Quote',
 ];
