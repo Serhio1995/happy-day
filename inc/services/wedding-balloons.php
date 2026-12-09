@@ -2,46 +2,47 @@
 if(!defined('ABSPATH')) exit;
 $link=function($path,$label){return '<a href="'.esc_url(hd_local_url($path)).'">'.esc_html($label).'</a>';};
 return [
-'title'=>'Wedding Balloon Decor for a Day Worth Remembering','intro'=>[
-'Create a wedding space that feels elegant, personal, and ready for photos. Happy Day Toronto provides custom wedding balloon decor in Toronto and across the GTA for receptions, ceremonies, stages, backdrops, entrances, dessert tables, and intimate wedding celebrations.',
-'From soft romantic balloon garlands to statement wedding backdrops, we design each setup around your colours, venue, and celebration style.'
+'schema'=>['name'=>'Wedding Balloon Decoration','service_type'=>'Wedding balloon decoration'],
+'title'=>'Wedding Balloon Decor in Toronto: Arches, Backdrops & Ceilings','intro'=>[
+'Wedding balloon decor in Toronto and across the GTA, installed at the venue before your guests and photographer arrive. Happy Day Toronto decorates receptions, ceremonies, stages, sweetheart tables, entrances and home weddings.',
+'Organic arches with flowers, flower wall backdrops, balloon ceilings over the dance floor and smaller setups for intimate weddings, matched to your palette and your florist.'
 ],
 'hero_button'=>'Plan My Wedding Decor','hero_image'=>31,'page_class'=>'hd-wed','card_asset'=>'assets/images/wedding-balloon-decoration-toronto.webp',
 'sections'=>[
-['title'=>'Elegant Wedding Balloons and Decorations','image'=>105,'paragraphs'=>[
-'Wedding balloons can be soft, refined, romantic, and stylish when they are designed around the right colour palette and venue setting. Our wedding balloons and decorations can be created for modern receptions, classic banquet halls, intimate restaurant weddings, home celebrations, bridal events, and photo-ready ceremony spaces.',
-'We can design balloon decoration for wedding spaces in a way that complements flowers, signage, lighting, draping, tables, and the overall atmosphere of the event. The goal is not to overpower the venue, but to create a polished focal point that makes the celebration feel complete.',
+['title'=>'Wedding Balloon Decorations That Suit the Venue','image'=>105,'paragraphs'=>[
+'Do balloons belong at a wedding reception? With a controlled palette, mixed balloon sizes and flowers worked in, they look refined rather than like a kids\' party. We decorate modern receptions, classic banquet halls, restaurant weddings, home weddings and ceremony spaces.',
+'We plan the balloons around the flowers, signage, lighting, draping and tables, so they frame the couple and the room instead of competing with them. The setup couples photograph most is a pink rose flower wall with a white and blush garland curling around it. For more looks, browse our '.$link('blog/wedding-balloon-decoration-ideas','wedding balloon decoration ideas').'.',
 'For weddings that need a strong photo area, we can combine balloons with '.$link('services/backdrop-rental','backdrop rental').', '.$link('services/balloon-arch-garland','balloon arch and garland setups').', or '.$link('services/balloon-and-flower-decoration','balloon and flower decoration').'.'
 ]],
-['title'=>'Balloon Decoration for Wedding Receptions','class'=>'service-age-section','image'=>104,'paragraphs'=>[
-'A reception is often where guests spend the most time, so the decor needs to look beautiful from different angles. Balloon decoration for wedding reception spaces can be used around the sweetheart table, stage, entrance, dance floor, dessert table, guest photo area, or main feature wall.',
-'Wedding balloon decorations can be designed in white, ivory, champagne, blush, nude, gold, silver, pastel, or deeper romantic tones depending on your theme.'
-],'lead'=>'Depending on the venue and event style, we can create:','list'=>['Wedding balloon backdrops','Balloon garlands for the sweetheart table','Balloon arches for entrances or photo zones','Balloon wedding reception decorations','Wedding balloon stage decoration','Wedding table balloon decorations','Balloon accents for dessert and cake tables','Soft balloon and flower designs','Custom colour-matched balloon installations']],
-['title'=>'Wedding Backdrops, Arches & Stage Decor','class'=>'service-backdrops-section','image'=>103,'paragraphs'=>[
-'Backdrops, arches, and stage areas are some of the most important parts of wedding decor because they appear in many photos. A balloon wedding backdrop can frame the couple, highlight the sweetheart table, or create a dedicated photo zone for guests.',
-'Balloon arch wedding decorations work well for entrances, ceremony spaces, dessert tables, and reception halls. A balloon garland can also soften a backdrop, add volume to a stage, or bring your wedding colours into the room without making the setup feel too heavy.',
-'If your venue already has a backdrop or stage, we can add balloons around it. If you need a full setup, visit our '.$link('services/backdrop-rental','backdrop rental').' page to see how backdrops can be paired with balloons, signage, florals, and custom details.'
+['title'=>'Wedding Reception Balloon Decorations','class'=>'service-age-section','image'=>104,'paragraphs'=>[
+'Guests spend most of the night at the reception, so the decor has to look good from every table. We decorate the sweetheart table, the stage, the entrance, the dance floor, the dessert table, the photo area and the main feature wall.',
+'A white balloon ceiling over the dance floor changes the whole room and shows up in every candid photo; see our '.$link('services/balloon-ceiling-decor','balloon ceiling decor').' page. Colours run from white, ivory and champagne to blush, nude, sage green, gold and silver, or deeper romantic tones. "Mr & Mrs" or LOVE in '.$link('services/number-rental','light-up marquee letters').' is an easy addition to the sweetheart table.'
+],'lead'=>'Depending on the venue and event style, we can create:','list'=>['Wedding balloon backdrops','Balloon garlands for the sweetheart table','Balloon ceilings over the dance floor','Balloon arches for entrances or photo zones','Balloon wedding reception decorations','Wedding balloon stage decoration','Wedding table balloon decorations','Balloon accents for dessert and cake tables','Soft balloon and flower designs','Custom colour-matched balloon installations']],
+['title'=>'Wedding Balloon Arches & Backdrops with Flowers','class'=>'service-backdrops-section','image'=>103,'paragraphs'=>[
+'The backdrop and the arch appear in more wedding photos than anything else in the room. A balloon backdrop frames the couple at the sweetheart table or gives guests their own photo spot; an arch marks the entrance, the ceremony spot or the dessert table.',
+'Most couples ask for an arch with flowers: an organic garland in white and blush running around a flower wall or a round panel, with roses tucked in where it starts and ends. Sage green with ivory and gold is the other palette we see often. Not sure whether to put the budget into balloons or flowers? Read '.$link('blog/balloon-decor-vs-fresh-flowers','balloon decor vs fresh flowers').'.',
+'If your venue already has a backdrop or stage, we add balloons around it. For a full photo wall, see our '.$link('services/backdrop-rental','backdrop rental').' page; for sizes and styles of arches, the '.$link('services/balloon-arch-garland','balloon arch and garland').' page.'
 ]],
 ['title'=>'Simple Wedding Balloon Decorations','class'=>'service-options-section wedding-simple-options','paragraphs'=>[
-'Not every wedding needs a large installation. Simple wedding balloon decorations can still make a space feel more beautiful and intentional. A small balloon garland around a sign, a soft arch near the entrance, or a clean backdrop behind the couple can add a special touch without overwhelming the room.',
-'For smaller venues, we focus on clean placement, balanced colours, and decor that fits the room naturally.'
+'Not every wedding needs a big installation. A small garland around the welcome sign, a soft arch by the entrance, a clean backdrop behind the couple or a few balloon centerpieces on the tables can be enough.',
+'In smaller venues we keep the placement tidy and the palette short, so the decor fits the room.'
 ],'lead'=>'Simple setups are a good fit for:','list'=>['Intimate weddings','Home wedding celebrations','Restaurant receptions','Civil ceremonies','Bridal brunches','Small banquet hall events','Dessert table displays','Photo corners']],
-['title'=>'Balloon Decoration for Wedding at Home','class'=>'service-room-section','paragraphs'=>[
-'Home weddings and private celebrations can feel warm, personal, and meaningful. Balloon decoration for wedding at home can help define the main celebration area, create a beautiful photo spot, or decorate the entrance, living room, backyard, dining area, or dessert table.',
-'For home setups, we can create a compact balloon garland, mini backdrop, entrance arch, table display, or balloon and flower arrangement. These designs are planned around the size of the space, guest flow, furniture layout, and available setup time.',
-'If you are planning a home celebration before or after the wedding, we can also create decor for bridal showers, engagements, anniversaries, and family gatherings.'
+['title'=>'Wedding Balloon Decoration at Home','class'=>'service-room-section','paragraphs'=>[
+'For a wedding at home or in the backyard, the balloons mark where the ceremony happens and give the family one good photo spot. We decorate the entrance, the living room, the backyard, the dining area and the dessert table.',
+'A home setup is usually a compact garland, a mini backdrop, an entrance arch, a table display or balloons with flowers. We plan it around the size of the room, the furniture and how long we have to set up.',
+'Celebrating before or after the wedding too? See our '.$link('services/bridal-shower-balloons','bridal shower balloons').', '.$link('services/engagement-balloons','engagement decor').' and '.$link('services/anniversary-balloons','anniversary balloons').'.'
 ]],
 ['title'=>'Wedding Balloon Decor in Toronto & GTA','class'=>'service-gta-section','paragraphs'=>[
-'Happy Day Toronto provides wedding balloon decor in Toronto and across the Greater Toronto Area. We work with banquet halls, restaurants, homes, event venues, reception spaces, community halls, and private party locations.',
-'If you are planning a wedding in Toronto or the GTA, send us your event date, venue, colour palette, inspiration photos, and the type of setup you want. We can help you choose between a wedding balloon backdrop, arch, garland, stage decor, table accents, or a more complete balloon installation.'
+'Happy Day Toronto decorates weddings in Toronto and across the Greater Toronto Area: banquet halls, restaurants, homes, event venues, reception spaces and community halls.',
+'Send us the date, venue, palette, inspiration photos and the setup you want, plus your florist\'s and planner\'s contacts if you have them. We will suggest a backdrop, an arch, a garland, stage decor, table accents or a full installation.'
 ]]
 ],
 'process_title'=>'How Wedding Balloon Booking Works',
 'process'=>[
-['Share Your Wedding Details','Tell us your wedding date, venue, setup time, colour palette, inspiration photos, and the areas you want decorated.'],
-['Choose the Decor Style','We can help you choose a wedding balloon backdrop, arch, garland, stage setup, table display, or balloon and flower design based on your venue.'],
-['We Plan the Setup','Our team prepares the design, balloon colours, decor elements, installation details, and schedule before the event day.'],
-['We Install the Decor','We arrive at the venue and install the wedding balloon decorations so the space is ready before guests arrive or photos begin.']
+['Share Your Wedding Details','Tell us the date, venue, setup window, palette and the areas to decorate, and send inspiration photos.'],
+['Choose the Decor Style','Pick a backdrop, an arch, a garland, a balloon ceiling, stage decor, table displays or balloons with flowers. We can help you decide.'],
+['We Plan the Setup','We finalize the design, colours and install schedule with you and, if needed, with your venue and florist.'],
+['We Install the Decor','We install everything at the venue before guests and the photographer arrive.']
 ],
 'faq'=>[
 ['Do you offer wedding balloon decor in Toronto?','Yes. Happy Day Toronto offers wedding balloon decor in Toronto and across the GTA for receptions, ceremony spaces, entrances, stages, backdrops, dessert tables, and private wedding celebrations. We can create soft, elegant, romantic, modern, or custom balloon setups based on your colours and venue style.'],
@@ -54,6 +55,6 @@ return [
 ['How far in advance should I book wedding balloon decor?','It is best to book wedding balloon decor as early as possible, especially for weekends, summer dates, holidays, and larger venue installations. Weddings usually require more planning than small parties because setup times, venue access, colour matching, and decor coordination need to be confirmed in advance.']
 ],
 'cta_title'=>'Plan Your Wedding Balloon Decor','event_type'=>'Wedding',
-'cta_text'=>['Ready to create a beautiful setup for your wedding celebration? Happy Day Toronto designs custom wedding balloon decor in Toronto and the GTA for receptions, stages, entrances, backdrops, arches, tables, and photo areas.','Share your wedding date, venue, colours, inspiration, and the type of setup you have in mind. We will help you plan the next step.'],
+'cta_text'=>['Happy Day Toronto designs wedding balloon decor in Toronto and the GTA: receptions, stages, entrances, backdrops, arches, balloon ceilings, tables and photo areas.','Share your date, venue, colours, inspiration and the setup you have in mind, and we will help you plan the next step.'],
 'cta_button'=>'Get Wedding Balloon Decor Quote'
 ];
