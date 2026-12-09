@@ -7,32 +7,34 @@ $link = function ($path, $label) {
 
 return [
     'seo' => [
-        'title' => 'Balloon Arches & Garlands Toronto | Happy Day Toronto',
+        'title' => 'Balloon Arches & Garlands Toronto | Organic, Entrance & Columns',
     ],
-    'title' => 'Balloon Arch & Garland Decoration That Makes an Entrance',    'intro' => [
-        'Create a beautiful entrance, backdrop, or photo area with custom balloon arch and garland decoration in Toronto and across the GTA. Happy Day Toronto designs balloon arches and garlands for birthdays, weddings, baby showers, bridal showers, corporate events, graduations, grand openings, and private celebrations.',
-        'From soft balloon garlands to full entrance arches and round arch balloon decoration, we create each setup around your event colours, venue, theme, and celebration style.',
+    'schema' => ['name' => 'Balloon Arch and Garland Decoration', 'service_type' => 'Balloon arch and garland installation', 'offers' => ['garland', 'backdrop']],
+    'title' => 'Balloon Arches & Garlands in Toronto, Designed and Installed',    'intro' => [
+        'Balloon arches and garlands in Toronto and across the GTA, built on site and taken down after the event. Happy Day Toronto makes them for birthdays, weddings, baby and bridal showers, corporate events, graduations, grand openings and private parties.',
+        'Organic garlands, full entrance arches, half and round arches and balloon columns, sized to your venue and in your colours.',
     ],
     'hero_button' => 'Plan My Balloon Arch Setup',
     'hero_image' => 81,
+    'page_class' => 'hd-arch',
     'card_asset' => 'assets/images/balloon-arches-garlands-toronto.webp',
     'sections' => [
         [
-            'title' => 'Custom Balloon Arch Decor for Events',
+            'title' => 'Custom Balloon Arches for Events',
             'image' => 150,
             'paragraphs' => [
-                'Balloon arch decor is one of the most versatile ways to decorate an event. It can frame an entrance, highlight a dessert table, create a photo area, decorate a stage, or make a backdrop feel more complete.',
-                'A balloon arch can be bold and colourful for a birthday, soft and romantic for a wedding, playful for a baby shower, or clean and branded for a corporate event. The shape, size, colours, and placement can all be customized to fit your venue and event style.',
-                'For a fuller setup, balloon arch decoration can be paired with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloons-for-birthdays', 'birthday balloon decoration') . ', ' . $link('services/wedding-balloons', 'wedding balloon decor') . ', ' . $link('services/baby-shower-balloons', 'baby shower balloons') . ', or ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . '.',
+                'An arch is the piece guests walk under, stand in front of and photograph. It can frame an entrance, a dessert or head table, a stage or a backdrop, and it shows up in almost every photo from the event.',
+                'For a birthday it can be bold and colourful, for a wedding soft and romantic, for a corporate event clean and in brand colours. We choose the shape, size and balloon mix for your venue: a navy, blush and gold organic arch over a doorway is a very different build from a tidy white and gold arch around a greenery wall. Wondering how big yours should be? See ' . $link('blog/how-many-balloons-for-balloon-arch', 'how many balloons an arch or garland needs') . '.',
+                'For a fuller setup, pair the arch with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloons-for-birthdays', 'birthday balloon decoration') . ', ' . $link('services/wedding-balloons', 'wedding balloon decor') . ', ' . $link('services/baby-shower-balloons', 'baby shower balloons') . ', or ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . '.',
             ],
         ],
         [
-            'title' => 'Balloon Garland Decoration',
+            'title' => 'Organic Balloon Garlands',
             'class' => 'service-age-section',
             'image' => 151,
             'paragraphs' => [
-                'Balloon garland decoration is a great choice when you want a stylish setup that can be adapted to almost any space. A garland can be placed around a backdrop, across a wall, over a dessert table, around a welcome sign, near an entrance, or along a staircase or railing.',
-                'Balloon garlands can be simple and elegant or full and dramatic. They can include different balloon sizes, colours, metallic accents, flowers, ribbons, signage, or themed details. If you are not sure whether you need an arch or a garland, we can recommend the right setup based on your space.',
+                'Most of our garlands are organic: balloons of several sizes clustered unevenly, so the garland looks full and loose instead of a uniform tube. It fits almost anywhere: around a backdrop, across a wall, over a dessert table, around a welcome sign, by the entrance or along a staircase railing.',
+                'A garland can be simple or full and dramatic, with chrome or metallic accents, confetti balloons, flowers, ribbons or signs worked in. Not sure which you need? Read ' . $link('blog/balloon-arch-vs-balloon-garland', 'balloon arch vs balloon garland') . ', or send us a photo of the space and we will suggest one.',
             ],
             'lead' => 'Popular balloon garland setups include:',
             'list' => [
@@ -52,14 +54,15 @@ return [
             'title' => 'Entrance Arch Balloon Decoration',
             'class' => 'service-options-section',
             'paragraphs' => [
-                'Entrance arch balloon decoration is perfect when you want guests to feel the celebration before they even walk into the room. A balloon arch at the entrance can welcome guests, highlight the event theme, and create a strong first impression.',
-                'Entrance arches work well for birthday parties, weddings, baby showers, corporate events, grand openings, school events, and seasonal celebrations. They can be designed with soft colours, bold colours, branded colours, metallic tones, or a theme-specific palette.',
-                'For business events and grand openings, entrance arches can be paired with branded signage, ribbon-cutting areas, or photo backdrops. For private parties, they can match the main backdrop, cake table, or event colour palette.',
+                'An arch over the door tells guests they are in the right place before they walk in, and we keep the full doorway clear for people and deliveries.',
+                'They suit birthdays, weddings, showers, corporate events, grand openings, school events and seasonal parties, in soft, bold, brand or metallic colours.',
+                'Where an arch does not fit, a pair of balloon columns on each side of the door does the same job in less space. For grand openings, the arch can frame the ribbon-cutting spot; for private parties, it can repeat the colours of the main backdrop. Outdoor arches need a plan for wind and sun; see ' . $link('blog/how-long-do-balloon-garlands-arches-last', 'how long garlands and arches last') . '.',
             ],
             'lead' => 'Entrance arches work well for:',
             'list' => [
                 'Birthday parties',
                 'Wedding entrances',
+                'Balloon columns beside doors and stages',
                 'Baby and bridal showers',
                 'Corporate events',
                 'Grand openings',
@@ -73,27 +76,27 @@ return [
             'class' => 'service-themes-section',
             'image' => 152,
             'paragraphs' => [
-                'Half arch balloon decoration and round arch balloon decoration are popular choices for modern event setups. These styles work especially well around circular backdrops, shimmer walls, welcome signs, dessert tables, and photo zones.',
-                'A half arch creates a softer, asymmetrical look that feels stylish and less formal. A round arch creates a complete frame that works beautifully for birthdays, baby showers, bridal showers, weddings, engagements, and photo areas.',
-                'These setups can be styled with pastel balloons, beige and white tones, gold or chrome accents, floral details, custom signs, number balloons, celebration themes, wedding palettes, or corporate colours.',
+                'A half arch climbs up one side of a round backdrop, shimmer wall or sign and stops partway, which looks lighter and less formal. A round arch frames the whole circle, so the backdrop becomes a finished picture frame.',
+                'Both work for birthdays, baby and bridal showers, weddings, engagements and photo areas. We style them in pastels, beige and white, gold or chrome accents, flowers, custom signs, number balloons or brand colours.',
+                'A half arch is also the easy choice for a restaurant: it fits beside a table without blocking the aisle.',
             ],
         ],
         [
-            'title' => 'Balloon Arch Decoration for Birthday Parties',
+            'title' => 'Balloon Arches for Birthday Parties',
             'class' => 'service-room-section',
             'paragraphs' => [
-                'Balloon arch decoration for birthday parties can make the event feel more festive and photo-ready. A birthday arch can frame the cake table, highlight a number display, decorate the entrance, or create a main photo area for guests.',
-                'Birthday balloon arch decorations can be designed for kids, teens, adults, milestone birthdays, first birthdays, Sweet 16 celebrations, and themed parties.',
-                'The design can be playful, colourful, elegant, neutral, metallic, or fully themed around the celebration.',
+                'At a birthday the arch usually goes over the cake table or around the age in numbers, because that is where the photos are taken. It can also mark the entrance or a separate photo area.',
+                'We build birthday arches for kids, teens, adults, first birthdays, Sweet 16s and milestone birthdays: playful and colourful, neutral and elegant, metallic, or fully themed. A pink and white arch with a foil moon and stars over a banquet table is one example.',
+                'More birthday options are on our ' . $link('services/balloons-for-birthdays', 'birthday balloon decoration') . ' page.',
             ],
         ],
         [
-            'title' => 'Balloon Arch Wedding Decorations',
+            'title' => 'Balloon Arches for Weddings',
             'class' => 'service-backdrops-section',
             'image' => 153,
             'paragraphs' => [
-                'Balloon arch wedding decorations can be soft, romantic, and elegant when designed with the right colours and placement. A wedding balloon arch can be used around the entrance, sweetheart table, ceremony space, photo area, stage, or dessert table.',
-                'Popular wedding colours include white, ivory, champagne, blush, nude, sage, gold, silver, and soft neutrals. Balloon arches can also be combined with flowers, fabric, signage, or backdrops for a more polished wedding look.',
+                'With a restrained palette, a balloon arch looks elegant at a wedding rather than like a party prop. It can go over the reception entrance, behind the sweetheart table, around the ceremony spot, by the stage or over the dessert table.',
+                'Couples usually pick white, ivory, champagne, blush, nude, sage, gold, silver or soft neutrals, often with flowers or fabric worked in. For a ceremony arch outdoors, we plan the frame and anchoring around the site.',
                 'For wedding-focused decor, visit our ' . $link('services/wedding-balloons', 'wedding balloon decor') . ' page. For softer floral styling, visit our ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . ' page.',
             ],
             'lead' => 'Wedding arch placements include:',
@@ -107,10 +110,11 @@ return [
             ],
         ],
         [
-            'title' => 'Balloon Garland & Arch Prices',
+            'title' => 'Balloon Arch & Garland Prices',
+            'class' => 'service-prices-section',
             'paragraphs' => [
                 'Starting prices in CAD. ' . hd_price_terms(),
-                hd_price_factors() . ' Send your event details and we will confirm the exact price before you book.',
+                hd_price_factors() . ' Planning the whole event budget? Read ' . $link('blog/how-to-budget-for-balloon-decor', 'how to budget for balloon decor') . '. Send your event details and we will confirm the exact price before you book.',
             ],
             'price_table' => true,
         ],
@@ -118,17 +122,17 @@ return [
             'title' => 'Balloon Arch & Garland Decoration in Toronto & GTA',
             'class' => 'service-gta-section',
             'paragraphs' => [
-                'Happy Day Toronto provides balloon arch and garland decoration in Toronto and across the Greater Toronto Area. We create balloon setups for homes, restaurants, banquet halls, offices, schools, community spaces, retail locations, event venues, and private party spaces.',
-                'If you are searching for balloon arch decor near me, balloon arch decorations near me, balloon arch decorators near me, balloon garland decor, or balloon garland decoration in Toronto, send us your event date, location, colours, and setup ideas. We will help you choose the right arch or garland style for your celebration.',
+                'Happy Day Toronto builds balloon arches and garlands in Toronto and across the Greater Toronto Area: homes, restaurants, banquet halls, offices, schools, community spaces, stores and event venues.',
+                'Looking for balloon arch rental? Our price includes delivery-day installation and takedown, so you do not have to pick anything up or return a frame. Send your date, address, colours and setup ideas, and we will suggest the right arch or garland.',
             ],
         ],
     ],
     'process_title' => 'How Balloon Arch & Garland Booking Works',
     'process' => [
-        ['Share Your Event Details', 'Tell us your event date, location, event type, venue space, colour palette, and any inspiration photos you have.'],
-        ['Choose the Setup Style', 'We can help you choose a balloon arch, balloon garland, half arch, round arch, entrance arch, backdrop garland, or full balloon installation.'],
-        ['We Plan the Design', 'Our team prepares the balloon colours, layout, size, structure, installation details, and setup timing based on your event space.'],
-        ['We Set Up the Decor', 'We arrive at your event location and install the balloon arch or garland before guests arrive, so your space is ready for photos and celebration.'],
+        ['Share Your Event Details', 'Tell us the date, address, event type, the space and colours, and send any inspiration photos.'],
+        ['Choose the Setup Style', 'Pick an arch, a garland, a half or round arch, an entrance arch, columns or a full installation. We can help you decide.'],
+        ['We Plan the Design', 'We choose the balloon colours and sizes, the frame and the size of the arch, and agree on the install time.'],
+        ['We Set Up the Decor', 'We build the arch or garland on site before guests arrive and come back to take it down after the event.'],
     ],
     'faq' => [
         ['Do you offer balloon arch decoration in Toronto?', 'Yes. Happy Day Toronto offers balloon arch decoration in Toronto and across the GTA for birthdays, weddings, baby showers, bridal showers, corporate events, grand openings, graduations, and private celebrations. We can create entrance arches, backdrop arches, half arches, round arches, and custom balloon arch setups for different venues.'],
@@ -145,8 +149,8 @@ return [
     'cta_title' => 'Plan Your Balloon Arch or Garland Setup',
     'event_type' => 'Balloon Arch & Garland',
     'cta_text' => [
-        'Ready to create a beautiful event feature? Happy Day Toronto designs custom balloon arch and garland decoration in Toronto and the GTA for birthdays, weddings, baby showers, corporate events, entrances, backdrops, photo areas, and private celebrations.',
-        'Tell us your event date, location, colours, and the type of arch or garland setup you have in mind. We will help you plan the next step.',
+        'Happy Day Toronto designs and installs balloon arches and garlands in Toronto and the GTA for birthdays, weddings, showers, corporate events, entrances, backdrops and photo areas.',
+        'Tell us your date, address, colours and the arch or garland you have in mind, and we will help you plan the next step.',
     ],
     'cta_button' => 'Get Balloon Arch & Garland Quote',
 ];
