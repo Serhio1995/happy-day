@@ -7,7 +7,7 @@ $link = function ($path, $label) {
 
 return [
     'seo' => [
-        'title' => 'Anniversary Balloon Decoration Toronto | 25th, 50th & At Home',
+        'title' => 'Anniversary Balloons Toronto | 25th, 50th & Home Surprises',
     ],
     'schema' => ['name' => 'Anniversary Balloon Decoration', 'service_type' => 'Anniversary balloon decoration'],
     'title' => 'Anniversary Balloon Decoration for Home, Restaurants & Halls',    'intro' => [
