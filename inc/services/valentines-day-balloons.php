@@ -6,7 +6,7 @@ $link = function ($path, $label) {
 };
 
 return [
-    'schema' => ['name' => 'Valentine’s Day Balloon Decoration', 'service_type' => 'Valentine’s Day balloon decoration', 'offers' => ['garland', 'backdrop', 'latex', 'foil', 'letters']],
+    'schema' => ['name' => 'Valentine’s Day Balloon Decoration', 'service_type' => 'Valentine’s Day balloon decoration'],
     'title' => 'Valentine’s Day Balloons: Room Surprises, Bouquets & Backdrops',    'intro' => [
         'Valentine’s Day balloons in Toronto and across the GTA: surprise room setups at home or in a hotel, heart bouquets delivered to the door, and backdrops for restaurants, cafés and shops.',
         'We set everything up while your partner is out, or before your doors open, in the colours you choose.',
@@ -104,26 +104,6 @@ return [
                 'White and rose gold',
                 'Burgundy and gold',
                 'Custom brand colours',
-            ],
-        ],
-        [
-            'title' => 'Valentine’s Day Balloon Prices',
-            'class' => 'service-prices-section',
-            'paragraphs' => [
-                'Starting prices in CAD. ' . hd_price_terms(),
-                hd_price_factors() . ' February 14 install and delivery slots fill up first, so send your time and address early.',
-            ],
-            'price_table' => ['garland', 'backdrop', 'latex', 'foil', 'letters'],
-            'combos' => [
-                'title' => 'Example Prices',
-                'intro' => 'Popular Valentine’s setups and what they start at.',
-                'note' => 'Estimates from our starting prices in CAD, before delivery. Rose petals and candles are added to the quote. Your exact price is confirmed in the quote.',
-                'items' => [
-                    ['title' => 'Heart Bouquet', 'for' => 'Delivered to home or the office', 'items' => [['foil', 6, 'Foil heart balloons'], ['latex', 6, 'Latex helium balloons']]],
-                    ['title' => 'Romantic Room Surprise', 'for' => 'Bedroom, living room or hotel room', 'items' => [['latex', 50, 'Helium ceiling balloons'], ['foil', 10, 'Foil hearts']]],
-                    ['title' => 'Restaurant or Shop Display', 'for' => 'Photo spot by the door or window', 'items' => [['backdrop', 1, 'Backdrop'], ['garland', 1, 'Balloon garland']]],
-                    ['title' => 'LOVE in Lights', 'for' => 'Garland with LOVE in marquee letters', 'items' => [['garland', 1, 'Balloon garland'], ['letters', 4, 'Marquee letters “LOVE”']]],
-                ],
             ],
         ],
         [
