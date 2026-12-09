@@ -7,11 +7,12 @@ $link = function ($path, $label) {
 
 return [
     'seo' => [
-        'title' => 'Anniversary Balloon Decoration Toronto | Happy Day Toronto',
+        'title' => 'Anniversary Balloon Decoration Toronto | 25th, 50th & At Home',
     ],
-    'title' => 'Anniversary Balloon Decoration for Another Beautiful Year',    'intro' => [
-        'Celebrate another beautiful year together with custom anniversary balloon decoration in Toronto and across the GTA. Happy Day Toronto creates romantic, elegant, and photo-ready balloon setups for wedding anniversaries, milestone celebrations, private dinners, venue parties, and surprise events.',
-        'From soft balloon garlands to stylish backdrops and number displays, we design anniversary decor around your colours, venue, and celebration style.',
+    'schema' => ['name' => 'Anniversary Balloon Decoration', 'service_type' => 'Anniversary balloon decoration'],
+    'title' => 'Anniversary Balloon Decoration for Home, Restaurants & Halls',    'intro' => [
+        'Anniversary balloon decoration in Toronto and across the GTA: a surprise at home, a dinner at a restaurant or a big 25th or 50th party in a banquet hall. Happy Day Toronto designs it and installs it before the couple or the guests arrive.',
+        'Garlands, backdrops, the years in gold numbers or light-up letters, heart bouquets and balloon ceilings, in the colours of the milestone.',
     ],
     'hero_button' => 'Plan My Anniversary Decor',
     'hero_image' => 77,
@@ -19,26 +20,27 @@ return [
     'card_asset' => 'assets/images/anniversary-balloon-decoration-toronto.webp',
     'sections' => [
         [
-            'title' => 'Balloon Decor for Anniversary Celebrations',
+            'title' => 'Anniversary Balloons for Every Milestone Year',
             'image' => 110,
             'paragraphs' => [
-                'An anniversary is a personal celebration, so the decor should feel warm, meaningful, and connected to the couple or family being celebrated. Our balloon decor for anniversary events can be designed for intimate home dinners, restaurant celebrations, banquet halls, surprise parties, family gatherings, and larger milestone events.',
-                'We can create a simple romantic setup or a more detailed event display with a backdrop, balloon garland, floral accents, signage, number balloons, and a photo area. The style can be soft and elegant, modern and minimal, luxury and dramatic, or bright and festive depending on the event.',
-                'For a more complete setup, anniversary balloon decoration can be combined with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', or ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . '.',
+                'Most anniversary bookings start with a number. A 10th at a restaurant might be one big foil 10 with pink and purple bouquets; a 25th in a banquet hall, light-up 25 numbers next to a chrome and white garland where the couple poses all night.',
+                'The setup can be a few bouquets for a dinner at home or a full display with a backdrop, a garland, flowers, a sign, the year in numbers and a photo area. Elegant, minimal, dramatic or festive, depending on the couple.',
+                'For a fuller setup, combine the balloons with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', or ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . '.',
             ],
         ],
         [
-            'title' => 'Anniversary Balloon Decoration for Romantic Events',
+            'title' => 'Romantic Anniversary Room Decoration with Balloons',
             'class' => 'service-age-section',
             'image' => 111,
             'paragraphs' => [
-                'Romantic anniversary decor often works best when it feels clean, soft, and intentional. Balloon colours like white, ivory, champagne, blush, gold, silver, red, burgundy, black, nude, and soft pink can create a polished look for dinners, surprise setups, and venue celebrations.',
-                'We can help you choose the right setup based on the room size, event style, photos, and budget.',
+                'For a couple\'s anniversary, the most booked setup is a room surprise at home: helium balloons on the bedroom or living room ceiling, red heart bouquets, the years in rose gold numbers, petals and a sign. It is ready when your partner comes home. Our guide to ' . $link('blog/anniversary-balloon-decoration-at-home', 'anniversary decoration at home') . ' walks through what fits where, and for a night away see ' . $link('blog/romantic-hotel-room-decoration-ideas', 'romantic hotel room decoration ideas') . '.',
+                'White, ivory, champagne, blush, gold, silver, red, burgundy, black, nude and soft pink all work. We will suggest a setup for your room size and budget.',
             ],
             'lead' => 'Popular anniversary balloon decoration options include:',
             'list' => [
                 'Balloon garlands for photo areas',
                 'Anniversary backdrops',
+                'Heart balloon bouquets',
                 'Entrance and feature-wall arches',
                 'Number balloons for milestone years',
                 'Balloon and flower decoration',
@@ -53,8 +55,8 @@ return [
             'title' => '25th and 50th Anniversary Balloon Decorations',
             'class' => 'service-options-section',
             'paragraphs' => [
-                'Milestone anniversaries often deserve a more special setup. A 25th anniversary balloon decoration may use silver, white, ivory, or soft metallic colours to create a classic celebration style. A 50th anniversary balloon decoration often works beautifully with gold, champagne, white, black, or elegant neutral tones.',
-                'For these events, we can create decor around the main celebration area, sweetheart table, family photo zone, cake table, entrance, or stage. Number balloons, custom signage, backdrops, and floral details can help make the milestone feel more personal and memorable.',
+                'The traditional colours do most of the work: silver for a 25th, gold for a 50th, ruby red for a 40th. A 25th usually goes silver, white and chrome; a 50th gold, champagne and white with a gold 50 on the cake table.',
+                'For these parties we decorate the main area, the couple\'s table, the family photo spot, the cake table, the entrance or the stage. The year can be foil number balloons or ' . $link('services/number-rental', '4-ft light-up marquee numbers') . ', which glow when the lights go down for the first dance. An arch or a backdrop behind the cake table gives the family a place for the group photo.',
             ],
             'lead' => 'Milestone decor can include:',
             'list' => [
@@ -71,27 +73,27 @@ return [
             'class' => 'service-themes-section',
             'image' => 112,
             'paragraphs' => [
-                'Wedding anniversary balloon decoration can be created for couples celebrating a private dinner, family party, restaurant event, banquet hall celebration, or surprise setup. The decor can highlight the number of years together, the couple’s names, a favourite colour palette, or a romantic theme.',
-                'For wedding anniversaries, we often recommend a clean backdrop with balloon garlands, a small floral accent, number balloons, and a decorated cake or dessert area. This creates a clear focal point for photos without making the room feel crowded.',
+                'For a wedding anniversary we can bring back the wedding itself: the original colours, the couple\'s names, the wedding date on a sign, or white and red balloons over the dance floor for a repeat of the first dance. It works for a private dinner, a family party, a restaurant or a banquet hall.',
+                'Our usual recommendation is a clean backdrop with a garland, a few flowers, the year in numbers and a decorated cake table, so there is one clear photo spot and the room does not feel crowded.',
                 'If you are planning related romantic events, you can also explore our ' . $link('services/wedding-balloons', 'wedding balloon decor') . ' and ' . $link('services/engagement-balloons', 'engagement balloon decoration') . ' services.',
             ],
         ],
         [
-            'title' => 'Anniversary Backdrops, Garlands & Photo Areas',
+            'title' => 'Anniversary Balloon Arches & Backdrops',
             'class' => 'service-room-section',
             'paragraphs' => [
-                'A photo area is one of the most useful parts of anniversary decor because guests naturally gather there throughout the event. A backdrop with balloons gives the celebration a central visual moment and makes photos look more polished.',
-                'Anniversary backdrops can include balloon garlands, number balloons, custom signage, flowers, props, or a simple colour theme. Balloon garlands can also be placed around a dessert table, entrance, fireplace, restaurant wall, or banquet hall stage.',
+                'Guests come back to the photo area all evening, so the backdrop is usually where most of the budget goes. A white and gold garland around an arched panel with gold 25 numbers and the cake table in front is a typical 25th or 50th setup.',
+                'Backdrops can carry garlands, number balloons, a sign, flowers or props. Garlands also go around the dessert table, the entrance, a fireplace, a restaurant wall or the stage.',
                 'For more backdrop options, visit our ' . $link('services/backdrop-rental', 'backdrop rental') . ' page. For arch and garland styles, visit our ' . $link('services/balloon-arch-garland', 'balloon arch and garland') . ' page.',
             ],
         ],
         [
             'title' => 'Anniversary Balloon Decoration Ideas',
             'class' => 'service-backdrops-section',
-            'image' => 113,
+            'image' => 405,
             'paragraphs' => [
-                'If you are not sure what style to choose, we can help you plan anniversary balloon decoration ideas based on your event type and venue. Some couples prefer romantic and minimal decor, while others want a larger celebration setup with a backdrop, balloons, flowers, signage, and a cake table.',
-                'Every idea can be adjusted for a small private celebration or a larger family event.',
+                'Not sure where to start? A 20th at home can be as simple as rose gold numbers, a few red heart bouquets and white balloons on the ceiling. A bigger party adds a backdrop, flowers, a sign and a cake table.',
+                'Every idea below can be scaled down for a dinner for two or up for a family party.',
             ],
             'lead' => 'Popular ideas include:',
             'list' => [
@@ -111,8 +113,8 @@ return [
             'title' => 'Anniversary Balloon Decoration in Toronto & GTA',
             'class' => 'service-gta-section',
             'paragraphs' => [
-                'Happy Day Toronto provides anniversary balloon decoration in Toronto and across the Greater Toronto Area. We decorate homes, condos, restaurants, banquet halls, private venues, party rooms, and event spaces for anniversary celebrations of different sizes.',
-                'If you are searching for anniversary balloon decoration, balloon decor for anniversary, or wedding anniversary balloon decoration in Toronto, send us your event date, location, colour preferences, and setup ideas. We will help you choose decor that fits your celebration.',
+                'Happy Day Toronto decorates anniversaries in Toronto and across the Greater Toronto Area: homes, condos, restaurants, banquet halls, private venues and party rooms.',
+                'Send us the date, address, the year you are celebrating, colours and your ideas. For a surprise, tell us who will let us in and when the room has to be ready.',
             ],
         ],
     ],
@@ -120,8 +122,8 @@ return [
     'process' => [
         ['Share Your Event Details', 'Tell us the anniversary date, location, milestone year, colour palette, venue type, and any inspiration photos you have.'],
         ['Choose the Decor Style', 'We can help you choose a balloon garland, backdrop, arch, number display, table setup, balloon and flower decoration, or a full anniversary setup.'],
-        ['We Plan the Design', 'Our team prepares the balloon colours, decor elements, setup size, installation details, and timing based on your event space.'],
-        ['We Set Up the Decor', 'We arrive at the event location and install the anniversary balloon decorations before guests arrive or photos begin.'],
+        ['We Plan the Design', 'We work out the colours, the numbers, the size of the setup and the install time for your space.'],
+        ['We Set Up the Decor', 'We install everything before the couple or the guests arrive.'],
     ],
     'faq' => [
         ['Do you offer anniversary balloon decoration in Toronto?', 'Yes. Happy Day Toronto offers anniversary balloon decoration in Toronto and across the GTA for private dinners, restaurant celebrations, banquet halls, home events, surprise parties, and milestone anniversaries. We can create balloon garlands, backdrops, arches, number displays, balloon and flower decoration, and elegant photo-ready setups.'],
@@ -136,8 +138,8 @@ return [
     'cta_title' => 'Plan Your Anniversary Balloon Decoration',
     'event_type' => 'Anniversary',
     'cta_text' => [
-        'Ready to celebrate your special milestone? Happy Day Toronto creates custom anniversary balloon decoration in Toronto and the GTA for romantic celebrations, wedding anniversaries, milestone years, home setups, restaurant events, and venue parties.',
-        'Tell us your event date, location, anniversary year, colours, and setup ideas. We will help you plan the right balloon decor for your celebration.',
+        'Happy Day Toronto designs anniversary balloon decoration in Toronto and the GTA: surprises at home, restaurant dinners and 25th and 50th parties in banquet halls.',
+        'Tell us your date, address, the year, colours and your ideas, and we will help you plan the next step.',
     ],
     'cta_button' => 'Get Anniversary Balloon Decor Quote',
 ];
