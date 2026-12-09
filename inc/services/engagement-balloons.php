@@ -6,21 +6,23 @@ $link = function ($path, $label) {
 };
 
 return [
-    'title' => 'Engagement Balloon Decoration for the Perfect Yes',    'intro' => [
-        'Celebrate the moment with custom engagement balloon decoration in Toronto and across the GTA. Happy Day Toronto creates romantic balloon decor for proposals, engagement parties, Marry Me setups, private dinners, restaurant celebrations, home surprises, and photo-ready event spaces.',
-        'From soft balloon garlands to elegant backdrops and proposal setups, we design each engagement decoration around your colours, location, theme, and celebration style.',
+    'schema' => ['name' => 'Proposal and Engagement Balloon Decoration', 'service_type' => 'Proposal and engagement party balloon decoration'],
+    'title' => 'Engagement & Proposal Balloon Decor in Toronto',    'intro' => [
+        'Proposal and engagement balloon decor in Toronto and across the GTA. Happy Day Toronto sets up Marry Me surprises at home, in hotel rooms and restaurants, and decorates engagement parties afterwards.',
+        'Marry Me in light-up letters, red heart balloons, roses, candles and backdrops, installed quietly before the big moment.',
     ],
     'hero_button' => 'Plan My Engagement Decor',
     'hero_image' => 88,
+    'page_class' => 'hd-eng',
     'card_asset' => 'assets/images/engagement-balloon-decoration-toronto.webp',
     'sections' => [
         [
-            'title' => 'Romantic Balloon Decoration for Engagement Celebrations',
+            'title' => 'Balloon Decor for Proposals and Engagement Parties',
             'image' => 165,
             'paragraphs' => [
-                'An engagement is one of the most meaningful moments in a couple’s story, so the decor should feel personal, romantic, and beautiful in photos. Our balloon decoration for engagement events can be designed for intimate proposals, family celebrations, restaurant dinners, backyard parties, banquet halls, and private venues.',
-                'The setup can be simple and elegant or more detailed with a backdrop, balloon garland, flowers, custom signage, candles, heart balloons, or a dedicated photo area. We can create a soft romantic look, a luxury proposal setup, a playful engagement party display, or a clean modern design depending on your space.',
-                'For a fuller setup, engagement balloon decoration can be paired with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . ', or ' . $link('services/wedding-balloons', 'wedding balloon decor') . '.',
+                'We do two kinds of engagement jobs. The first is the proposal itself: a private, timed surprise where everything has to be ready before your partner walks in. The second is the engagement party a few weeks later, with family, friends and a photo wall.',
+                'A proposal can be as small as a few bouquets of red foil hearts and clear balloons in the living room, or as big as a room with heart balloons on the ceiling, red roses, candles and MARRY ME glowing on the floor. For the party, most couples choose a backdrop with a garland in champagne, blush or chrome, sometimes with their names or the ring date. Looking for a place to propose? See our ' . $link('blog/proposal-ideas-toronto', 'proposal ideas in Toronto') . '.',
+                'For a fuller setup, pair the balloons with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . ', or ' . $link('services/wedding-balloons', 'wedding balloon decor') . '.',
             ],
         ],
         [
@@ -28,8 +30,8 @@ return [
             'class' => 'service-age-section',
             'image' => 166,
             'paragraphs' => [
-                'Proposal balloon decoration helps create a clear, romantic focal point for the big question. Whether you are planning a surprise at home, a hotel room setup, a restaurant proposal, an outdoor moment, or a private venue celebration, balloons can help make the setting feel intentional and memorable.',
-                'If you already have inspiration photos or a proposal plan, send them with your request so we can help shape the decor around your idea.',
+                'The decor gives the question a place to happen: the spot where you kneel, framed so the photos come out. We set up at home, in hotel rooms, at restaurants, on rooftops and at private venues. For a hotel, the front desk needs to let us in before you arrive; our ' . $link('blog/hotel-room-proposal-ideas-toronto', 'hotel room proposal ideas') . ' cover how that works.',
+                'Send us your plan and any inspiration photos, and tell us who will let us in and when the room has to be ready.',
             ],
             'lead' => 'Popular proposal setups include:',
             'list' => [
@@ -46,12 +48,12 @@ return [
             ],
         ],
         [
-            'title' => 'Marry Me Balloons Decoration',
+            'title' => 'Marry Me Balloons & Light-Up Letters',
             'class' => 'service-options-section',
             'paragraphs' => [
-                'Marry Me balloons decoration is one of the most popular choices for proposals because it clearly frames the moment. It can be designed as a simple sign with balloons or as a full romantic setup with a backdrop, flowers, candles, heart balloons, and a photo-ready display.',
-                'A Marry Me setup can work well in homes, hotel rooms, restaurants, private rooms, rooftops, gardens, event venues, and photo studios. The design can be soft and minimal or more dramatic depending on the surprise you want to create.',
-                'We can also create Will You Marry Me balloon decoration with custom text, proposal signage, or a larger feature display.',
+                'Nothing says it more clearly than the words themselves. MARRY ME in ' . $link('services/number-rental', '4-ft light-up marquee letters') . ' glows when the lights go down, and red heart balloons above and roses at the base finish the scene. For a smaller room, a Marry Me sign or foil letter balloons do the same job.',
+                'It works in homes, hotel rooms, restaurants, private dining rooms, rooftops, gardens and photo studios. Afterwards, the same letters can be swapped for SHE SAID YES or the couple\'s initials at the engagement party.',
+                'We also make Will You Marry Me displays with custom text or a larger feature wall.',
             ],
             'lead' => 'A Marry Me setup can include:',
             'list' => [
@@ -68,18 +70,18 @@ return [
             'class' => 'service-themes-section',
             'image' => 167,
             'paragraphs' => [
-                'Engagement party balloon decor is a great way to bring the celebration together after the proposal. Balloons can decorate the entrance, dessert table, sweetheart table, photo area, stage, backyard, restaurant room, or banquet hall.',
-                'Engagement party setups can include balloon garlands, arches, backdrops, dessert table decoration, guest photo zones, balloon walls, balloon and flower decor, couple-name signage, ring-inspired balloons, and romantic table accents.',
-                'We often recommend a backdrop or balloon garland as the main feature because guests naturally gather there for photos.',
+                'At the engagement party the balloons go where the guests are: the entrance, the dessert table, the couple\'s table, the photo area, the stage, the backyard or the restaurant room. Heart and clear balloon bouquets over a long banquet table are a quick way to decorate a restaurant party.',
+                'Party setups include garlands, arches, backdrops, dessert table decor, photo walls, balloons with flowers, couple-name signs and table accents.',
+                'If you only pick one piece, make it a backdrop with a garland: that is where everyone will take photos.',
             ],
         ],
         [
-            'title' => 'Engagement Backdrops, Garlands & Photo Areas',
+            'title' => 'Engagement Party Balloon Arches & Backdrops',
             'class' => 'service-room-section',
             'paragraphs' => [
-                'Backdrops and garlands are some of the best options for engagement decorations because they create a polished area for photos. A backdrop can highlight the couple, frame the proposal moment, or become the main display at the engagement party.',
-                'Balloon garlands can be added around a backdrop, welcome sign, dessert table, or entrance. For a softer look, balloons can be combined with flowers, fabric, signage, and romantic colour palettes.',
-                'Popular colours include white, ivory, blush, champagne, gold, silver, nude, red, burgundy, black, and soft pink. For more backdrop options, visit our ' . $link('services/backdrop-rental', 'backdrop rental') . ' page.',
+                'A backdrop frames the couple at the proposal or becomes the main display at the party. A champagne and chrome half arch around a round panel, with candles and petals on the floor, is the look we are asked for most.',
+                'Garlands also go around a welcome sign, the dessert table or the entrance; flowers, fabric and signs soften them. Black and white arches are popular for evening parties.',
+                'Popular colours are white, ivory, blush, champagne, gold, silver, nude, red, burgundy, black and soft pink. For arch sizes and styles, see our ' . $link('services/balloon-arch-garland', 'balloon arch and garland') . ' page, and for panels and stands, our ' . $link('services/backdrop-rental', 'backdrop rental') . ' page.',
             ],
         ],
         [
@@ -87,8 +89,8 @@ return [
             'class' => 'service-backdrops-section',
             'image' => 168,
             'paragraphs' => [
-                'Engagement decoration with balloons can feel even more romantic when flowers are added. Balloon and flower decoration works well for proposals, engagement parties, Marry Me setups, backdrops, arches, and photo corners.',
-                'Flowers can be added to balloon garlands, around signs, on backdrops, near the floor area, or around a dessert table. This style is especially good for couples who want a soft, elegant, and polished look rather than a purely balloon-based setup.',
+                'Red roses at the base of MARRY ME, or white roses tucked into a blush garland, make a proposal setup look finished. Flowers work for proposals, engagement parties, backdrops, arches and photo corners.',
+                'We add them to garlands, around signs, on backdrops, along the floor or around the dessert table, for couples who want something softer than balloons alone.',
                 'For floral-style setups, visit our ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . ' page.',
             ],
             'lead' => 'Floral balloon details include:',
@@ -105,17 +107,17 @@ return [
             'title' => 'Engagement Balloon Decoration in Toronto & GTA',
             'class' => 'service-gta-section',
             'paragraphs' => [
-                'Happy Day Toronto provides engagement balloon decoration in Toronto and across the Greater Toronto Area. We decorate homes, condos, restaurants, hotel rooms, banquet halls, private venues, rooftops, backyards, and event spaces.',
-                'If you are looking for engagement balloon decoration, proposal balloon decoration, engagement party balloon decor, Marry Me balloons decoration, or Will You Marry Me balloon decoration in Toronto, send us your event date, location, colour preferences, and setup ideas. We will help you choose the right romantic balloon decor for the occasion.',
+                'Happy Day Toronto sets up proposals and engagement parties in Toronto and across the Greater Toronto Area: homes, condos, hotel rooms, restaurants, banquet halls, private venues, rooftops and backyards.',
+                'Send us the date, time, address, colours and your idea. For a surprise, tell us who will give us access and when the space has to be ready.',
             ],
         ],
     ],
     'process_title' => 'How Engagement Balloon Booking Works',
     'process' => [
-        ['Share Your Event Details', 'Tell us your date, location, occasion, colour palette, setup area, and whether the decor is for a proposal or engagement party.'],
-        ['Choose the Setup Style', 'We can help you choose a proposal backdrop, Marry Me setup, balloon garland, balloon arch, engagement party backdrop, balloon and flower decoration, or full romantic setup.'],
-        ['We Plan the Design', 'Our team prepares the balloon colours, layout, signage details, floral accents, installation plan, and setup timing based on your location.'],
-        ['We Set Up the Decor', 'We arrive at the event location and install the engagement balloon decorations before the proposal, party, dinner, or photo moment begins.'],
+        ['Share Your Event Details', 'Tell us the date, time, address and colours, and whether it is a proposal or an engagement party.'],
+        ['Choose the Setup Style', 'Pick a Marry Me setup, heart bouquets, a garland, an arch, a party backdrop or balloons with flowers. We can help you decide.'],
+        ['We Plan the Design', 'We work out the layout, letters, flowers and timing, and agree on how we get in without spoiling the surprise.'],
+        ['We Set Up the Decor', 'We install everything before the proposal or the party and leave before anyone arrives.'],
     ],
     'faq' => [
         ['Do you offer engagement balloon decoration in Toronto?', 'Yes. Happy Day Toronto offers engagement balloon decoration in Toronto and across the GTA for proposals, engagement parties, Marry Me setups, restaurant celebrations, home surprises, hotel room setups, banquet halls, and private venues. We can create balloon garlands, backdrops, arches, romantic photo areas, and balloon and flower setups.'],
@@ -131,8 +133,8 @@ return [
     'cta_title' => 'Plan Your Engagement Balloon Decoration',
     'event_type' => 'Engagement',
     'cta_text' => [
-        'Ready to create a romantic setup for your proposal or engagement party? Happy Day Toronto designs custom engagement balloon decoration in Toronto and the GTA for Marry Me setups, proposals, backdrops, garlands, party decor, and photo-ready celebration spaces.',
-        'Tell us your date, location, colours, occasion, and the type of engagement balloon decoration you have in mind. We will help you plan the next step.',
+        'Happy Day Toronto designs proposal and engagement balloon decor in Toronto and the GTA: Marry Me setups, heart balloons, backdrops, garlands and party decor.',
+        'Tell us your date, address, colours and your idea, and we will help you plan the next step.',
     ],
     'cta_button' => 'Get Engagement Balloon Decor Quote',
 ];
