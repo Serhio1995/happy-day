@@ -6,9 +6,13 @@ $link = function ($path, $label) {
 };
 
 return [
-    'title' => 'Halloween Balloon Decor with a Stylish Spooky Twist',    'intro' => [
-        'Create a spooky, playful, and photo-ready celebration with custom Halloween balloon decor in Toronto and across the GTA. Happy Day Toronto designs Halloween balloon decorations for parties, school events, family gatherings, restaurant displays, retail spaces, themed backdrops, photo areas, and private celebrations.',
-        'From black and orange balloon garlands to spooky arches, Halloween backdrops, and themed party displays, we create each setup around your space, colours, event style, and celebration theme.',
+    'seo' => [
+        'title' => 'Halloween Balloons Toronto | Spooky Arches & Bouquets',
+    ],
+    'schema' => ['name' => 'Halloween Balloon Decoration', 'service_type' => 'Halloween party balloon decoration'],
+    'title' => 'Halloween Balloon Decorations for Parties, Kids & Businesses',    'intro' => [
+        'Halloween balloons in Toronto and across the GTA: spooky arches and garlands, giant foil characters, Halloween bouquets and balloon columns, installed before the party starts.',
+        'We decorate homes, kids’ parties, schools, restaurants, bars, shops and offices, from cute pumpkins for little ones to black and gold decor for adults.',
     ],
     'hero_button' => 'Plan My Halloween Decor',
     'hero_image' => 90,
@@ -16,45 +20,41 @@ return [
     'card_asset' => 'assets/images/halloween-balloon-decoration-toronto.webp',
     'sections' => [
         [
-            'title' => 'Custom Halloween Balloon Decorations',
+            'title' => 'Halloween Balloon Decorations in Toronto',
             'image' => 169,
             'paragraphs' => [
-                'Halloween balloon decorations can instantly change the atmosphere of a room. They can make a space feel spooky, fun, festive, dramatic, or kid-friendly depending on the look you want.',
-                'Our Halloween balloon decor can be designed for home parties, kids’ events, school celebrations, corporate Halloween parties, restaurants, retail displays, community events, and private venues. The setup can be simple and clean or more detailed with a backdrop, balloon garland, arch, props, signage, and themed colours.',
-                'For a fuller Halloween setup, balloon decor can be paired with ' . $link('services/backdrop-rental', 'backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'balloon arch and garland setups') . ', ' . $link('services/balloon-ceiling-decor', 'balloon ceiling decor') . ', or ' . $link('services/corporate-event-balloons', 'corporate event balloons') . '.',
+                'Halloween decor works best when one piece sets the mood as soon as people walk in. In the photo, a giant skeleton-in-a-suit foil balloon greets guests in a restaurant, and it is easy to spot from across the room.',
+                'Around a centrepiece like that we can add a garland, an arch over the entrance, bouquets on the tables or balloons on the ceiling. The look can be friendly, dramatic or styled to a business’s colours.',
+                'For a fuller setup, combine Halloween balloons with ' . $link('services/backdrop-rental', 'a backdrop rental') . ', ' . $link('services/balloon-arch-garland', 'a balloon arch or garland') . ' or ' . $link('services/balloon-ceiling-decor', 'ceiling balloons') . '.',
             ],
         ],
         [
-            'title' => 'Halloween Decor with Balloons for Parties',
+            'title' => 'Halloween Party Balloons: Bouquets, Characters & Arches',
             'class' => 'service-age-section',
             'image' => 170,
             'paragraphs' => [
-                'Halloween decor with balloons works well because it adds strong colour, shape, and theme without needing permanent decoration. Balloons can be used to decorate an entrance, dessert table, photo wall, stage, party room, classroom, restaurant corner, or retail display.',
-                'Each setup can be adjusted for a fun family party, a more dramatic adult event, or a clean branded display for a business.',
+                'For a house party or a small office party, a few strong pieces are often enough. In the photo, two skeleton foil characters stand on either side of a “Happy Halloween” bouquet topped with a jack-o’-lantern in a witch hat.',
+                'Helium bouquets can be placed on a bar, a dessert table or by the door, and foil characters can stand on their own. For a bigger party, add a garland behind the food table or an arch where guests take photos.',
             ],
-            'lead' => 'Popular Halloween setups include:',
+            'lead' => 'Popular Halloween party balloons:',
             'list' => [
-                'Black and orange garlands',
-                'Halloween balloon arches',
-                'Spooky balloon backdrops',
-                'Photo-area balloon walls',
-                'Pumpkin-inspired displays',
-                'Ghost and spider decor',
-                'Dessert table decoration',
-                'Entrance balloon arches',
-                'Indoor ceiling balloons',
-                'Kids’ Halloween balloon decor',
+                'Halloween helium bouquets',
+                'Giant foil character balloons',
+                'Pumpkin balloon arches',
+                'Spooky balloon garlands',
+                'Balloon columns at the entrance',
+                'Halloween balloon centerpieces',
             ],
         ],
         [
-            'title' => 'Halloween Backdrops, Arches & Photo Areas',
+            'title' => 'Halloween Balloon Arch & Garland Backdrops',
             'class' => 'service-options-section',
             'paragraphs' => [
-                'A Halloween backdrop is one of the best ways to create a memorable photo moment. It gives guests a clear place to take pictures and helps the event feel more complete.',
-                'Halloween balloon decorations can be added around a backdrop, welcome sign, dessert table, or entrance. A balloon arch can frame the photo area, while a balloon garland can add shape and colour to the main display.',
-                'For photo-focused setups, visit our ' . $link('services/backdrop-rental', 'backdrop rental') . ' page.',
+                'A Halloween balloon arch or garland gives guests one clear place for costume photos. It can frame the entrance, run along a dessert table or sit behind a sign with the party name.',
+                'Black and orange is the classic palette. Purple, silver, green, dark red and metallic gold change the mood from playful to elegant, and pumpkins, bats or a spooky sign can be added to the garland.',
+                'Not sure which one fits your space? Our post on ' . $link('blog/balloon-arch-vs-balloon-garland', 'balloon arch vs garland') . ' compares the two.',
             ],
-            'lead' => 'Popular colour palettes include:',
+            'lead' => 'Popular Halloween colour palettes:',
             'list' => [
                 'Black and orange',
                 'Black, purple and silver',
@@ -67,50 +67,48 @@ return [
             ],
         ],
         [
-            'title' => 'Halloween Balloon Decor for Kids’ Parties',
+            'title' => 'Kids’ Halloween & Halloween Birthday Balloons',
             'class' => 'service-themes-section',
-            'image' => 171,
-            'paragraphs' => [
-                'Halloween balloon decor can be made fun and friendly for children’s parties. Instead of making the setup too scary, we can create playful Halloween balloon decorations with pumpkins, ghosts, bats, spiders, bright colours, and cute spooky details.',
-                'This type of setup works well for home parties, school events, daycare celebrations, community events, and family gatherings. A balloon garland or backdrop can create a fun space for photos, games, treats, and party activities.',
-                'For kids’ Halloween parties, we can also coordinate balloons with a cake table, candy station, entrance area, or indoor play space.',
-            ],
-        ],
-        [
-            'title' => 'Halloween Balloon Decor for Businesses',
-            'class' => 'service-room-section',
-            'paragraphs' => [
-                'Halloween is also a good seasonal opportunity for businesses. Restaurants, cafes, salons, boutiques, studios, offices, and retail stores can use Halloween balloon decor to create a festive display for customers, staff, photos, and social media content.',
-                'Business Halloween setups can include window displays, entrance arches, branded Halloween backdrops, product photo areas, balloon garlands, and themed event decor. These displays can be playful, spooky, elegant, or matched to your brand colours.',
-                'If you are planning a corporate or branded seasonal setup, explore our ' . $link('services/corporate-event-balloons', 'corporate event balloons') . ' page.',
-            ],
-        ],
-        [
-            'title' => 'Halloween Themes, Colours & Details',
-            'class' => 'service-backdrops-section',
             'image' => 172,
             'paragraphs' => [
-                'The right mix of colours and themed details helps a Halloween setup feel intentional. We can create something cute and playful, dark and dramatic, polished for adults, or branded for a business event.',
-                'Props, signs, themed balloons, dessert table accents, ceiling decor, and photo-area details can be coordinated into one consistent setup.',
-            ],
-            'lead' => 'Theme details can include:',
-            'list' => [
-                'Pumpkins and friendly ghosts',
-                'Bats, spiders and webs',
-                'Black and metallic accents',
-                'Candy table styling',
-                'Spooky custom signage',
-                'Themed foil balloons',
-                'Ceiling balloon details',
-                'Business brand colours',
+                'For children, Halloween should feel fun, not frightening. In the photo, a bouquet with a smiling jack-o’-lantern, ghosts and “Happy Halloween” balloons stands next to a scarecrow.',
+                'Bright orange, purple and green, friendly pumpkins and cute ghosts work well for school, daycare and family parties. We adjust how spooky the decor gets to the children’s ages.',
+                'Birthdays in late October often turn into Halloween birthdays. A Halloween birthday balloon arch or garland can include the child’s age and name, just like our other ' . $link('services/balloons-for-birthdays', 'birthday balloon decorations') . '.',
             ],
         ],
         [
-            'title' => 'Halloween Balloon Decor in Toronto & GTA',
+            'title' => 'Halloween Balloon Decor for Restaurants, Shops & Offices',
+            'class' => 'service-room-section',
+            'paragraphs' => [
+                'Restaurants, bars, cafes, salons, boutiques and offices use Halloween balloons to give customers and staff something to photograph. Window displays, entrance arches, a column by the counter or a backdrop for a staff party all work.',
+                'For a display that stays up for several days, tell us the full period and where it will stand. Sunlight, heat and doors that open all the time affect how long balloons last, so we suggest a spot that keeps the decor looking good.',
+                'For branded or corporate setups, see our ' . $link('services/corporate-event-balloons', 'corporate event balloons') . ' page and our ideas for ' . $link('blog/balloon-decor-ideas-for-restaurant-banquet-hall-events', 'restaurant and banquet hall decor') . '.',
+            ],
+        ],
+        [
+            'title' => 'Spooky Balloon Columns & Halloween Decor for Adults',
+            'class' => 'service-backdrops-section',
+            'image' => 171,
+            'paragraphs' => [
+                'Adult Halloween parties usually go darker and more stylish. In the photo, a column of black and chrome gold balloons is topped with a gold skull, with a dancing skeleton and a “Happy Halloween” balloon behind it.',
+                'A pair of columns can frame a doorway or a bar, and they take up much less floor space than an arch. Late October can be cold and windy, so for porches and outdoor entrances read our notes on ' . $link('blog/helium-balloons-cold-weather', 'helium balloons in cold weather') . '.',
+            ],
+            'lead' => 'Details for a Halloween setup:',
+            'list' => [
+                'Skulls and skeleton foil balloons',
+                'Pumpkins and friendly ghosts',
+                'Bats, spiders and webs',
+                'Black and metallic gold accents',
+                'Candy table styling',
+                'Spooky custom signage',
+            ],
+        ],
+        [
+            'title' => 'Halloween Balloons Across Toronto & the GTA',
             'class' => 'service-gta-section',
             'paragraphs' => [
-                'Happy Day Toronto provides Halloween balloon decor in Toronto and across the Greater Toronto Area. We decorate homes, schools, restaurants, offices, retail spaces, banquet halls, community venues, event spaces, and private party locations.',
-                'If you are looking for Halloween balloon decorations, Halloween decor balloons, Halloween decorations with balloons, or Halloween balloon decoration in Toronto, send us your event date, location, colour preferences, and setup ideas. We will help you choose the right spooky or festive balloon setup for your space.',
+                'Happy Day Toronto installs Halloween balloon decor in Toronto and across the GTA: homes and condos, schools and daycares, restaurants, bars, shops, offices and event venues.',
+                'The last weekends of October fill up first. Send us the date, the address, the kind of party, your colours and a photo of the space, and we will suggest a setup.',
             ],
         ],
     ],
@@ -134,8 +132,8 @@ return [
     'cta_title' => 'Plan Your Halloween Balloon Decor',
     'event_type' => 'Halloween Party',
     'cta_text' => [
-        'Ready to create a spooky and festive setup? Happy Day Toronto designs custom Halloween balloon decor in Toronto and the GTA for parties, schools, restaurants, retail displays, backdrops, arches, photo areas, and private events.',
-        'Tell us your event date, location, colours, theme, and the type of Halloween balloon decoration you have in mind. We will help you plan the next step.',
+        'Tell us the date, the location, who the party is for and how spooky it should be.',
+        'We will suggest Halloween balloons that fit your space, from one bouquet on the bar to a full arch at the entrance.',
     ],
     'cta_button' => 'Get Halloween Balloon Decor Quote',
 ];
