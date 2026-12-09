@@ -74,8 +74,7 @@ return [
             'image' => 132,
             'paragraphs' => [
                 'A room surprise is the most booked Valentine’s setup. We decorate around the bed, the wall above it, the floor, the table, the window and the ceiling, so the room changes completely when the door opens.',
-                'A typical room has red or pink helium balloons covering the ceiling with ribbons hanging down, foil hearts, rose petals on the bed and floor, LED candles, and a letter balloon or sign. Hotel rooms need the front desk to give us access before check-in; see our ' . $link('blog/romantic-hotel-room-decoration-ideas', 'romantic hotel room decoration ideas') . ' and ' . $link('blog/valentines-day-room-surprise-ideas', 'Valentine’s room surprise ideas') . '.',
-                'We use LED candles for anything near fabric or petals, and keep a path clear to the bed and the balcony door.',
+                'A typical room has red or pink helium balloons covering the ceiling with ribbons hanging down, foil hearts, rose petals on the bed and floor, candles, and a letter balloon or sign. Hotel rooms need the front desk to give us access before check-in; see our ' . $link('blog/romantic-hotel-room-decoration-ideas', 'romantic hotel room decoration ideas') . ' and ' . $link('blog/valentines-day-room-surprise-ideas', 'Valentine’s room surprise ideas') . '.',
             ],
         ],
         [
