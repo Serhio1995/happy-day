@@ -20,6 +20,7 @@ return [
     ],
     'hero_button' => 'Reserve My Marquee Display',
     'hero_asset' => 'assets/images/marquee-number-rental-toronto-hero.jpg',
+    'page_class' => 'hd-num',
     'card_asset' => 'assets/images/marquee-number-rental-toronto.webp',
     'sections' => [
         [
@@ -127,6 +128,7 @@ return [
         ],
         [
             'title' => 'Marquee Number & Letter Prices',
+            'class' => 'service-prices-section',
             'paragraphs' => [
                 'Starting prices in CAD. Delivery is priced by distance, and we collect the numbers and letters after the party.',
                 'The final price depends on how many digits or letters you need, the distance to your venue, the setup time, and whether balloons or a backdrop are added.',
