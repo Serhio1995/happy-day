@@ -6,41 +6,44 @@ $link = function ($path, $label) {
 };
 
 return [
+    'seo' => [
+        'title' => 'Marquee Number Rental Toronto | Light-Up Numbers & Letters',
+    ],
     'schema' => [
         'name' => 'Marquee Number and Letter Rental',
         'service_type' => 'Marquee number and letter rental',
         'offers' => ['numbers', 'letters'],
     ],
-    'title' => 'Marquee Number & Letter Rental That Lights Up the Moment',    'intro' => [
-        'Make a milestone impossible to miss with marquee number rental and marquee letter rental in Toronto and the GTA. Our 4-ft light-up numbers and marquee letters create a bold, photo-ready focal point for birthdays, proposals, weddings, anniversaries, graduations and business events.',
-        'Numbers start ' . lcfirst(hd_price('numbers')) . ' and letters are ' . hd_price('letters') . '. We deliver, set up and collect them, and we can style them with balloons, a backdrop or flowers for a complete display.',
+    'title' => 'Marquee Numbers & Light-Up Letters for Rent in Toronto',    'intro' => [
+        'Marquee number rental and marquee letter rental in Toronto and the GTA: 4-ft light-up numbers for birthdays, anniversaries and graduations, and letters for LOVE, MARRY ME, names and initials.',
+        'Numbers start ' . lcfirst(hd_price('numbers')) . ' and letters are ' . hd_price('letters') . '. We deliver, set up and collect them, and we can add balloons, a backdrop or flowers around them.',
     ],
     'hero_button' => 'Reserve My Marquee Display',
     'hero_asset' => 'assets/images/marquee-number-rental-toronto-hero.jpg',
     'card_asset' => 'assets/images/marquee-number-rental-toronto.webp',
     'sections' => [
         [
-            'title' => 'Light-Up Numbers Made for Milestones',
+            'title' => 'Giant Light-Up Number Rental for Milestones',
             'image_asset' => 'assets/images/number-rental/light-up-numbers-made-for-milestones.jpeg',
-            'image_alt' => 'Light-up marquee numbers styled for a milestone celebration',
+            'image_alt' => 'Marquee number 10 on a lawn with a pink balloon garland and tropical leaves',
             'image_width' => 900,
             'image_height' => 1200,
             'paragraphs' => [
-                'Large light-up numbers instantly show guests what the celebration is about. They work as an entrance feature, a backdrop for photos, a statement beside the cake table, or the centrepiece of a larger balloon installation.',
-                'Our marquee number rental service is planned around the age, year, anniversary, or milestone you want to highlight. We help choose a placement that suits the venue, photographs well, and leaves comfortable space for guests to move around the display.',
+                'Giant light-up numbers tell guests what the party is about before anyone says a word. They work at the entrance, behind the cake table, as a photo spot or in the middle of a bigger balloon display.',
+                'In the photo, a white “10” stands on the lawn inside a pink garland with tropical leaves. Indoors or out, we place the numbers where they photograph well and guests can still walk around them.',
                 'For a fuller setup, your numbers can be combined with ' . $link('services/balloon-arch-garland', 'balloon arches and garlands') . ', ' . $link('services/backdrop-rental', 'backdrop rental') . ', or ' . $link('services/balloon-and-flower-decoration', 'balloon and flower decoration') . '.',
             ],
         ],
         [
-            'title' => 'Birthday Marquee Numbers for Every Age',
+            'title' => 'Light-Up Birthday Numbers for Every Age',
             'class' => 'service-age-section',
             'image_asset' => 'assets/images/number-rental/birthday-marquee-numbers-for-every-age.jpeg',
-            'image_alt' => 'Birthday marquee number display with balloon decorations',
+            'image_alt' => 'Light-up marquee numbers 60 with a royal blue and silver balloon garland in a hall',
             'image_width' => 1000,
             'image_height' => 1333,
             'paragraphs' => [
-                'Birthday marquee numbers make the guest of honour’s age part of the decor. A single number can suit a first birthday, while paired numbers create a strong display for teens, adults, and milestone celebrations.',
-                'The styling can feel playful, elegant, modern, or dramatic. We coordinate the number display with your balloon palette, venue, cake table, backdrop, and party theme so it feels like one intentional setup.',
+                'Renting numbers for a birthday puts the age right in the decor. One number suits a first birthday, and two numbers make a bold display for a sweet 16, a 30th or a 60th.',
+                'In the photo, a lit “60” sits in a royal blue and silver garland in a banquet hall. We match the balloons around the numbers to your colours, the venue and the cake table.',
             ],
             'lead' => 'Popular milestone displays include:',
             'list' => [
@@ -60,7 +63,7 @@ return [
             'title' => 'Marquee Letter Rental: LOVE, Marry Me, Names & Initials',
             'class' => 'service-options-section',
             'paragraphs' => [
-                'Marquee letters spell out the moment itself. A light-up LOVE behind the sweetheart table, MARRY ME at a ' . $link('services/engagement-balloons', 'proposal') . ', a baby’s name at a shower or a company name at a launch turns a simple word into the main photo spot of the event.',
+                'Marquee letters spell out the moment itself. Light-up letters for a wedding usually mean LOVE behind the sweetheart table. MARRY ME at a ' . $link('services/engagement-balloons', 'proposal') . ', a baby’s name at a shower or a company name at a launch also become the main photo spot.',
                 'Letters are ' . hd_price('letters') . ', so a word is easy to price before you book: LOVE is four letters, MARRY ME is seven. Tell us the word or name you want and we confirm the letters available for your date.',
                 'For a proposal in a hotel room or at home, see our ' . $link('blog/hotel-room-proposal-ideas-toronto', 'hotel room proposal ideas') . ' and ' . $link('blog/proposal-ideas-toronto', 'proposal ideas in Toronto') . '.',
             ],
@@ -77,16 +80,16 @@ return [
             ],
         ],
         [
-            'title' => 'Marquee Numbers with Balloon Decor',
+            'title' => 'Marquee Numbers with Balloons',
             'class' => 'service-themes-section',
             'image_asset' => 'assets/images/number-rental/marquee-numbers-with-balloon-decor.jpg',
-            'image_alt' => 'Marquee numbers framed with coordinated balloon decor',
+            'image_alt' => 'Marquee numbers 16 with a purple, lilac and silver balloon garland with butterflies',
             'image_width' => 1000,
             'image_height' => 1333,
             'paragraphs' => [
-                'Marquee numbers and letters with balloons create a complete feature area without hiding the lights. Balloon clusters can frame the base, rise along one side, connect the numbers to a backdrop, or extend into a larger garland.',
-                'We can match soft neutrals, pastels, metallics, bright birthday colours, corporate palettes, or colours inspired by your invitation and venue. The balloon placement is adjusted to keep the numbers readable and the lighting visible in photos.',
-                'If you already have a venue layout or inspiration photo, send it with your enquiry. We can recommend a balanced number-and-balloon arrangement for the available space.',
+                'Marquee numbers with balloons make a complete photo spot. Balloons can frame the base, climb up one side, link the numbers to a backdrop or grow into a full garland, while the lights stay visible.',
+                'In the photo, a “16” is framed by purple, lilac and chrome silver balloons with butterflies. Pastels, metallics, bright birthday colours or your invitation colours all work.',
+                'Send a photo of the space or an inspiration picture, and we will suggest how many balloons fit around the numbers. For bigger setups, see our ' . $link('services/balloon-arch-garland', 'balloon arches and garlands') . '.',
             ],
         ],
         [
@@ -103,12 +106,12 @@ return [
             'title' => 'Delivery, Setup & Collection',
             'class' => 'service-backdrops-section',
             'image_asset' => 'assets/images/number-rental/delivery-setup-collection.jpg',
-            'image_alt' => 'Marquee number rental prepared for delivery and event setup',
+            'image_alt' => 'Light-up marquee number 13 set up in a dark hall with blue, white and gold balloons',
             'image_width' => 1000,
             'image_height' => 1333,
             'paragraphs' => [
-                'A marquee number display should arrive ready for the event, stand securely, and be positioned where guests can enjoy it without blocking entrances or walkways. We coordinate delivery and setup details around the venue access window and event schedule.',
-                'Collection arrangements are confirmed as part of the booking. Timing, delivery area, installation requirements, and any balloon additions are listed clearly in your quote so you know what is included before the event.',
+                'We bring the numbers, set them up and switch them on before guests arrive. In the photo, a “13” is ready in a dark hall, lit and framed with blue, white and gold balloons.',
+                'We place the display so it does not block doors or walkways and plan the delivery around the venue’s access time. Pickup is part of the booking, and the quote lists delivery, setup time and any balloons, so you know what is included.',
             ],
             'lead' => 'Please share these details with your request:',
             'list' => [
@@ -174,8 +177,8 @@ return [
     'cta_title' => 'Light Up Your Milestone',
     'event_type' => 'Other',
     'cta_text' => [
-        'Planning a birthday, proposal, wedding, graduation, or business milestone? Reserve marquee number rental or marquee letters in Toronto and the GTA for a bright, memorable display built around the moment you are celebrating.',
-        'Tell us the numbers or word you need, your event date and venue, and whether you would like balloons or a backdrop. We will confirm availability and help plan the setup.',
+        'Tell us the numbers or word you need, the date and the venue.',
+        'We will confirm availability, the price with delivery and whether to add balloons or a backdrop.',
     ],
     'cta_button' => 'Get a Marquee Rental Quote',
 ];
