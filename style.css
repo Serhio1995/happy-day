@@ -1979,12 +1979,12 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-num .service-prose h2:after{content:"";display:block;width:150px;height:22px;margin-top:16px;background:var(--nr-bulbs) left center/contain no-repeat}
 .hd-num .service-hero+.service-content-section{background:var(--nr-cluster) 1.5% 10%/130px no-repeat,var(--nr-cluster) 98.5% 95%/100px no-repeat,#fff}
 .hd-num .service-age-section.service-soft{background:var(--nr-cluster) 97.5% 6%/120px no-repeat,var(--nr-cluster) 2% 97%/95px no-repeat,#fdf2f6}
-.hd-num .service-options-section{background:var(--nr-cluster) 1.5% 94%/120px no-repeat,#fff9ef}
+.hd-num .service-options-section{background:var(--nr-cluster) 98.5% 96%/110px no-repeat,#fff9ef}
 .hd-num .service-themes-section.service-soft{background:var(--nr-cluster-light) 2% 8%/130px no-repeat,var(--nr-cluster-light) 46% 96%/100px no-repeat,#1f2b4d}
 .hd-num .service-themes-section .service-section-photo{box-shadow:18px 22px 0 rgba(255,217,138,.3),0 28px 65px rgba(8,12,30,.35)}
 .hd-num .service-room-section{background:var(--nr-cluster) 98% 10%/115px no-repeat,#fdf2f6}
 .hd-num .service-backdrops-section{background:var(--nr-cluster) 98% 8%/115px no-repeat,var(--nr-cluster) 3% 97%/90px no-repeat,#fff9ef!important}
-.hd-num .service-prices-section{background:var(--nr-cluster) 1.5% 6%/115px no-repeat,var(--nr-cluster) 98.5% 96%/95px no-repeat,#fff}
+.hd-num .service-prices-section{background:var(--nr-cluster) 98.5% 6%/115px no-repeat,var(--nr-cluster) 1.5% 97%/95px no-repeat,#fff}
 .hd-num .service-gta-section{background:var(--nr-cluster) 98% 6%/120px no-repeat,#fff!important}
 .hd-num .service-section-photo{box-shadow:16px 20px 0 rgba(241,124,164,.2),0 26px 60px rgba(31,43,77,.12)}
 
@@ -2003,7 +2003,8 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 @media(max-width:900px){.hd-num .service-room-section .service-prose:after{display:none}}
 
 .hd-num .service-backdrops-section .service-bullet-list li{padding-left:28px}
-.hd-num .service-backdrops-section .service-bullet-list li:before{top:3px;width:16px;height:20px;border-radius:0;background:var(--nr-tile) center/contain no-repeat}
+.hd-num .service-backdrops-section .service-bullet-list li:before{top:6px;width:18px;height:18px;border-radius:0;background:var(--nr-bulb) center/contain no-repeat}
+.hd-num .service-backdrops-section .service-bullet-list li:nth-child(4n+2):before,.hd-num .service-backdrops-section .service-bullet-list li:nth-child(4n+3):before{background-image:var(--nr-star)}
 
 .hd-num .service-process .process-grid .step{overflow:visible;background:#fff}
 .hd-num .service-process .process-grid .step:after{right:14px;top:14px;width:36px;height:36px;border:0;border-radius:0;box-shadow:none;background:var(--nr-bulb) center/contain no-repeat;opacity:.9}
@@ -2013,7 +2014,7 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 
 .hd-num .google-reviews-section{background:var(--nr-cluster) 1% 92%/80px no-repeat,var(--nr-cluster) 99% 8%/70px no-repeat,#fff!important}
 .hd-num .google-reviews-section:before,.hd-num .google-reviews-section:after{display:none!important}
-.hd-num .hd-instagram-section{isolation:isolate;overflow:hidden;background:var(--nr-cluster) 2% 14%/105px no-repeat,var(--nr-cluster) 98% 90%/95px no-repeat,linear-gradient(180deg,#fff,#fdf2f6)!important}
+.hd-num .hd-instagram-section{isolation:isolate;overflow:hidden;background:var(--nr-cluster) 98% 5%/105px no-repeat,var(--nr-cluster) 1.5% 96%/95px no-repeat,linear-gradient(180deg,#fff,#fdf2f6)!important}
 .hd-num .hd-instagram-section:before,.hd-num .hd-instagram-section:after{display:none!important}
 .hd-num .service-quote-section:before,.hd-num .service-faq:before{border:0;border-radius:0;background:var(--nr-cluster) center/contain no-repeat;opacity:.85}
 @media(max-width:600px){.hd-num .service-hero+.service-content-section,.hd-num .service-themes-section.service-soft{background-position:98% 1.5%,2% 99.5%,0 0;background-size:85px,75px,auto}.hd-num .service-age-section.service-soft,.hd-num .service-backdrops-section,.hd-num .service-prices-section{background-size:80px,70px,auto}}
