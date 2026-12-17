@@ -193,3 +193,6 @@ body .hd-home .home-process{background:var(--hp-bunch) calc(100% - 24px) 34px/90
 body .hd-home #contact{background:var(--hp-confetti) 98.5% 96%/105px no-repeat,#fff!important}
 body .hd-home .home-faq-section{background:var(--hp-bunch-2) calc(100% - 24px) 40px/85px no-repeat,var(--hp-confetti) 1.5% 96%/105px no-repeat,#fdf2f5!important}
 @media(max-width:600px){body .hd-home #about,body .hd-home .hd-instagram-section,body .hd-home .why-section,body .hd-home #contact{background-size:70px,auto!important}body .hd-home #services,body .hd-home .gta-events-section,body .hd-home .home-faq-section{background-size:55px,70px,24px 24px,auto!important}body .hd-home .home-process{background-size:55px,24px 24px,auto!important}}
+
+/* Text links inside homepage copy and FAQ answers. */
+.hd-home .split-copy p a:not(.hd-btn),.hd-home .faq-list p a{color:#c93f72;font-weight:700;text-decoration:underline;text-underline-offset:3px}
