@@ -2108,3 +2108,4 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
   .blog-grid .blog-card:last-child:nth-child(odd){grid-column:1/-1!important;display:grid;grid-template-columns:1fr 1fr}
   .blog-grid .blog-card:last-child:nth-child(odd) .blog-card-image{height:100%;min-height:280px;aspect-ratio:auto}
 }
+.blog-index-head p a{color:#c93f72;font-weight:700;text-decoration:underline;text-underline-offset:3px}
