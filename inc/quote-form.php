@@ -40,6 +40,7 @@ function hd_quote_form_template(){
 <div class="hd-cf7-field"><label>Budget Range [select* budget-range include_blank {$budgets}]</label></div>
 <div class="hd-cf7-field hd-cf7-full"><label>Theme, Colours &amp; Ideas [textarea event-details maxlength:5000 placeholder "Example: Pink and ivory garland for a first birthday, with a backdrop"]</label></div>
 <div class="hd-cf7-field hd-cf7-full hd-cf7-file"><label>Photo of the Setup Area <small>(optional)</small> [file setup-photo limit:10mb filetypes:jpg|jpeg|png|webp|heic]</label></div>
+<div class="hd-cf7-full hd-cf7-check">[turnstile size:flexible]</div>
 <div class="hd-cf7-full hd-cf7-submit-wrap"><button type="submit" class="hd-btn hd-cf7-submit">Send My Quote Request <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
 </div>
 CF7;
@@ -78,3 +79,22 @@ function hd_quote_form_properties($properties,$contact_form){
   return $properties;
 }
 add_filter('wpcf7_contact_form_properties','hd_quote_form_properties',10,2);
+
+/**
+ * Messages shown around the quote form by assets/site.js: a confirmation that
+ * replaces the form once the email is sent, and a fallback with direct contacts
+ * when the request could not be sent. Both stay hidden until then.
+ */
+function hd_quote_form_notices(){
+  $contacts='';
+  if(hd_phone_href()) $contacts.='<a class="hd-quote-contact" href="'.esc_url(hd_phone_href()).'"><i class="fa-solid fa-phone" aria-hidden="true"></i>Call '.esc_html(hd_phone()).'</a>';
+  if(hd_whatsapp_href()) $contacts.='<a class="hd-quote-contact" href="'.esc_url(hd_whatsapp_href()).'" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>Message us on WhatsApp</a>';
+  $contacts=$contacts?'<div class="hd-quote-contacts">'.$contacts.'</div>':'';
+  return '<div class="hd-quote-notice hd-quote-help" role="alert" tabindex="-1" hidden>'
+    .'<p class="hd-quote-notice-title">We couldn’t confirm that your request was sent.</p>'
+    .'<p>Your details are still in the form. Please try again, or contact us directly:</p>'.$contacts.'</div>'
+    .'<div class="hd-quote-notice hd-quote-thanks" role="status" tabindex="-1" hidden>'
+    .'<h3 class="hd-quote-notice-title">Thank you! We got your request.</h3>'
+    .'<p>We’ll get back to you with availability and pricing. Need an answer sooner?</p>'.$contacts
+    .'<button type="button" class="hd-quote-again">Send another request</button></div>';
+}

@@ -2018,3 +2018,23 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-num .hd-instagram-section:before,.hd-num .hd-instagram-section:after{display:none!important}
 .hd-num .service-quote-section:before,.hd-num .service-faq:before{border:0;border-radius:0;background:var(--nr-cluster) center/contain no-repeat;opacity:.85}
 @media(max-width:600px){.hd-num .service-hero+.service-content-section,.hd-num .service-themes-section.service-soft{background-position:98% 1.5%,2% 99.5%,0 0;background-size:85px,75px,auto}.hd-num .service-age-section.service-soft,.hd-num .service-backdrops-section,.hd-num .service-prices-section{background-size:80px,70px,auto}}
+
+/* Quote form result messages and sending state (inc/quote-form.php, assets/site.js). */
+.hd-cf7-shell [hidden]{display:none!important}
+.hd-cf7-check:empty{display:none}
+.hd-cf7-check p{margin:0}
+.hd-cf7-submit:disabled{opacity:.7;cursor:progress}
+.hd-cf7-card form.hd-has-help .wpcf7-response-output{display:none}
+.hd-quote-notice{color:#48546e;font-size:15px;line-height:1.55}
+.hd-quote-notice:focus{outline:none}
+.hd-quote-notice p{margin:0}
+.hd-quote-notice .hd-quote-notice-title{margin:0 0 8px;color:#263d78;font-weight:800;line-height:1.15}
+.hd-quote-help{margin-top:18px;padding:20px;border:1px solid #efb6c8;border-radius:14px;background:#fff4f7}
+.hd-quote-help .hd-quote-notice-title{font-size:18px}
+.hd-quote-thanks{padding:28px 0}
+.hd-quote-thanks .hd-quote-notice-title{font-size:32px;letter-spacing:-.03em}
+.hd-quote-contacts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.hd-quote-contact{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:9px 16px;border:1px solid #ead7df;border-radius:10px 20px 10px 10px;background:#fff;color:#263d78;font-size:14px;font-weight:750;text-decoration:none}
+.hd-quote-contact:hover{border-color:#ef709d}
+.hd-quote-contact i{color:#df5686}
+.hd-quote-again{margin-top:22px;padding:8px 0;border:0;background:none;color:#c93f72;font:inherit;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}

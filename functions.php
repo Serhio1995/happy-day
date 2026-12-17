@@ -780,9 +780,10 @@ function hd_render_quote_form($event_type=''){
     return;
   }
   printf(
-    '<div class="hd-cf7-shell" data-event-type="%1$s">%2$s</div>',
+    '<div class="hd-cf7-shell" data-event-type="%1$s">%2$s%3$s</div>',
     esc_attr($event_type),
-    do_shortcode('[contact-form-7 id="'.(int)$id.'" title="Happy Day Balloon Quote"]')
+    do_shortcode('[contact-form-7 id="'.(int)$id.'" title="Happy Day Balloon Quote"]'),
+    hd_quote_form_notices()
   );
 }
 /* hd_local_url() and the header/footer navigation resolve the same handful of

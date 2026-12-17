@@ -69,7 +69,11 @@ document.addEventListener('DOMContentLoaded',()=>{
     }else{
       loadTurnstile();
     }
-    document.addEventListener('wpcf7submit',()=>window.turnstile?.reset());
+    // The server checks the fields before it spends the Turnstile token, so after
+    // a field error the token is still good and the visitor can resend at once.
+    document.addEventListener('wpcf7submit',event=>{
+      if(event.detail?.status!=='validation_failed') window.turnstile?.reset();
+    });
   }
 
   // Background videos sit below the fold; fetch and start them only when they come near the viewport.
@@ -104,4 +108,97 @@ document.addEventListener('DOMContentLoaded',()=>{
   };
   setQuoteEventTypes();
   document.addEventListener('wpcf7reset',setQuoteEventTypes);
+
+  // Quote form sending: wait for the spam check, block double sends, and show
+  // a clear result instead of CF7's small line under the button.
+  const CHECK_TIMEOUT=25000;
+  const SEND_TIMEOUT=60000;
+  document.querySelectorAll('.hd-cf7-shell').forEach(shell=>{
+    const form=shell.querySelector('form.wpcf7-form');
+    const button=form?.querySelector('.hd-cf7-submit');
+    const help=shell.querySelector('.hd-quote-help');
+    const thanks=shell.querySelector('.hd-quote-thanks');
+    if(!form||!button||!help||!thanks) return;
+    const buttonHtml=button.innerHTML;
+    const calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let state='idle';
+    let timer=0;
+
+    const bringIntoView=element=>{
+      element.focus({preventScroll:true});
+      element.scrollIntoView({behavior:calm?'auto':'smooth',block:'center'});
+    };
+    const setState=(next,label)=>{
+      clearInterval(timer);
+      clearTimeout(timer);
+      state=next;
+      button.disabled=next!=='idle';
+      if(label) button.textContent=label; else button.innerHTML=buttonHtml;
+    };
+    const showHelp=()=>{
+      setState('idle');
+      form.classList.add('hd-has-help');
+      help.hidden=false;
+      bringIntoView(help);
+    };
+    const tokenReady=()=>!form.querySelector('.cf-turnstile')||!!form.querySelector('[name="_wpcf7_turnstile_response"]')?.value;
+    const requiredFilled=()=>[...form.querySelectorAll('[aria-required="true"]')].every(field=>field.value.trim()!=='');
+
+    // Capture on the wrapper so this runs before CF7's own submit handler.
+    shell.addEventListener('submit',event=>{
+      if(!form.wpcf7) return;
+      if(state!=='idle'){
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        return;
+      }
+      help.hidden=true;
+      form.classList.remove('hd-has-help');
+      // Empty required fields go straight to CF7, which marks them.
+      if(tokenReady()||!requiredFilled()){
+        setState('sending','Sending…');
+        timer=setTimeout(showHelp,SEND_TIMEOUT);
+        return;
+      }
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      setState('checking','Checking…');
+      const started=Date.now();
+      timer=setInterval(()=>{
+        if(tokenReady()){
+          setState('idle');
+          form.requestSubmit();
+        }else if(Date.now()-started>CHECK_TIMEOUT){
+          showHelp();
+        }
+      },250);
+    },true);
+
+    form.addEventListener('wpcf7submit',event=>{
+      const status=event.detail?.status;
+      setState('idle');
+      if(status==='mail_sent'){
+        form.hidden=true;
+        help.hidden=true;
+        form.classList.remove('hd-has-help');
+        thanks.hidden=false;
+        bringIntoView(thanks);
+      }else if(status==='validation_failed'){
+        // CF7 marks the fields right after this event.
+        setTimeout(()=>{
+          const field=form.querySelector('.wpcf7-not-valid');
+          if(field) bringIntoView(field);
+        },50);
+      }else{
+        showHelp();
+      }
+    });
+
+    thanks.querySelector('.hd-quote-again').addEventListener('click',()=>{
+      thanks.hidden=true;
+      form.hidden=false;
+      const first=form.querySelector('[name="your-name"]');
+      if(first) bringIntoView(first);
+    });
+  });
 });
