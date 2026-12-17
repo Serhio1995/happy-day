@@ -2077,10 +2077,22 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 }
 
 /* Comparison tables in the same soft style instead of the default dark grid. */
-.single-blog-content .hd-blog-table{margin:30px 0;border:1px solid #f1d9e2;border-radius:18px 46px 18px 18px;background:#fff}
-.single-blog-content .hd-blog-table table{width:100%;margin:0;border:0;border-collapse:collapse;font-size:15px;line-height:1.5}
-.single-blog-content .hd-blog-table th,.single-blog-content .hd-blog-table td{padding:14px 18px;border:0;border-top:1px solid #f5e4ea;text-align:left;vertical-align:top}
-.single-blog-content .hd-blog-table thead{border:0}
-.single-blog-content .hd-blog-table th{border-top:0;background:#fff0f5;color:var(--navy);font-size:14px;font-weight:800}
-.single-blog-content .hd-blog-table strong{color:var(--navy)}
-@media(max-width:600px){.single-blog-content .hd-blog-table table{font-size:14px}.single-blog-content .hd-blog-table th,.single-blog-content .hd-blog-table td{padding:11px 9px}.single-blog-content .hd-blog-table th{font-size:13px}}
+.single-blog-content .wp-block-table{margin:30px 0;border:1px solid #f1d9e2;border-radius:18px 46px 18px 18px;background:#fff}
+.single-blog-content .wp-block-table table{width:100%;margin:0;border:0;border-collapse:separate;border-spacing:0;font-size:15px;line-height:1.5}
+.single-blog-content .wp-block-table th,.single-blog-content .wp-block-table td{padding:14px 18px;border:0;border-top:1px solid #f5e4ea;text-align:left;vertical-align:top}
+.single-blog-content .wp-block-table thead{border:0}
+.single-blog-content .wp-block-table th{border-top:0;background:#fff0f5;color:var(--navy);font-size:14px;font-weight:800}
+.single-blog-content .wp-block-table strong{color:var(--navy)}
+@media(max-width:600px){.single-blog-content .wp-block-table table{font-size:14px}.single-blog-content .wp-block-table th,.single-blog-content .wp-block-table td{padding:11px 9px}.single-blog-content .wp-block-table th{font-size:13px}}
+
+/* The column names of a long table stay under the site header while it scrolls.
+   site.js adds hd-table-fits when the table is no wider than the column; wider
+   tables keep their own sideways scrolling, which sticky cannot work inside. */
+.single-blog-content .wp-block-table.hd-table-fits{overflow:clip}
+.single-blog-content .hd-table-fits thead th,.single-blog-content .hd-table-fits tbody:first-child tr:first-child th{position:sticky;z-index:2;top:var(--hd-header-height,118px);box-shadow:0 1px 0 #f1d9e2}
+/* overflow:hidden on .site-main turns sticky off; clip hides the same overflow
+   without that. The sidebar card was already meant to follow the reader: the
+   whole sidebar sticks, so the card does not slide over the links below it. */
+.single-post .site-main{overflow:clip}
+.single-blog-aside{position:sticky;top:150px}
+.single-aside-card{position:relative;top:auto}

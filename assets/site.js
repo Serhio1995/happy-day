@@ -109,6 +109,23 @@ document.addEventListener('DOMContentLoaded',()=>{
   setQuoteEventTypes();
   document.addEventListener('wpcf7reset',setQuoteEventTypes);
 
+  // Article tables: keep the column names visible under the site header. Only for
+  // tables that fit the column; the rest scroll sideways (see style.css).
+  const articleTables=document.querySelectorAll('.single-blog-content .wp-block-table');
+  if(articleTables.length){
+    const siteHeader=document.querySelector('.site-header');
+    const fitTables=()=>{
+      if(siteHeader) document.documentElement.style.setProperty('--hd-header-height',Math.floor(siteHeader.getBoundingClientRect().bottom)+'px');
+      articleTables.forEach(figure=>{
+        const table=figure.querySelector('table');
+        if(table) figure.classList.toggle('hd-table-fits',table.offsetWidth<=figure.clientWidth+1);
+      });
+    };
+    fitTables();
+    window.addEventListener('load',fitTables);
+    window.addEventListener('resize',fitTables);
+  }
+
   // Lazy images, reviews and the Instagram feed load while the page scrolls to an
   // anchor and push the target down, so "Request a Quote" links stopped short of
   // the form. Re-align once scrolling settles, until the visitor takes over.
