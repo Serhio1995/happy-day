@@ -65,3 +65,18 @@ function hd_jquery_to_footer(){
   }
 }
 add_action('wp_enqueue_scripts','hd_jquery_to_footer',1);
+
+/* WordPress leaves the first three content images without loading="lazy",
+   assuming they may be on the first screen. single.php always prints the
+   featured image above the article, so on blog posts every image inside the
+   text is below the fold. The featured image itself is not affected: it is
+   printed outside the_content and sets its own loading attributes. */
+function hd_lazy_post_content_images($attrs,$tag_name,$attr,$context){
+  if($tag_name!=='img'||$context!=='the_content'||!is_singular('post')) return $attrs;
+  if(!isset($attr['width'],$attr['height'])) return $attrs;
+  if(!empty($attr['loading'])||($attr['fetchpriority']??'')==='high') return $attrs;
+  $attrs['loading']='lazy';
+  unset($attrs['fetchpriority']);
+  return $attrs;
+}
+add_filter('wp_get_loading_optimization_attributes','hd_lazy_post_content_images',10,4);
