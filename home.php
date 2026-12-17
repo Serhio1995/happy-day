@@ -7,5 +7,21 @@
       <nav class="blog-pagination" aria-label="Blog pagination"><?php the_posts_pagination(['mid_size'=>1,'prev_text'=>'← Previous','next_text'=>'Next →']); ?></nav>
     <?php else: ?><div class="blog-empty"><h2>New stories are coming soon.</h2><p>Check back for balloon decor ideas and event planning inspiration.</p></div><?php endif; ?>
   </div></section>
+  <?php if (!is_paged()):
+  /* General party-decor questions only; cost, booking, helium and balloon life are answered in their own guides.
+     [question, answer, link path, link text] */
+  $blog_faqs=[
+    ['What decorations do you need for a party?','For most parties, three things are enough: one main piece such as a balloon garland, arch or backdrop, something on the food or cake table, and a sign or number that says what you’re celebrating. Put the main piece where guests will take photos. Add an entrance piece if the room is large.','blog/balloon-decoration-ideas','See 21 balloon decoration ideas'],
+    ['How do you decorate for a party on a budget?',sprintf('Spend on one spot that everyone sees, usually the wall behind the cake table, and keep the rest of the room simple. Stick to two or three colours and standard matte balloons. If you’d like us to do the main piece, our balloon garlands start %s with installation included.',lcfirst(hd_price('garland'))),'blog/how-to-budget-for-balloon-decor','More ways to stretch a decor budget'],
+    ['How do you choose a party theme?','Start with something the guest of honour already loves: a colour, a character, a hobby or a place. Then take two or three colours from it and repeat them in the balloons, the table and the sign. You don’t need to show every part of the theme.','blog/how-to-choose-balloon-colours-for-your-event','Pick colours for your theme'],
+    ['When should you start decorating for a party?','Put up signs, table covers and other items that don’t wilt or deflate the day before. An air-filled balloon garland can also go up the evening before. Leave helium balloons, fresh flowers and food for the day of the party, and try to finish about an hour before guests arrive.','blog/birthday-balloon-decoration-at-home','Ideas you can set up at home'],
+    ['How do you decorate a party table?','Put the height behind the table, not on it. A backdrop or garland on the wall frames the cake and leaves room for food. On the table itself, use a plain cover, a low centrepiece and one or two accent colours, so guests can see each other and reach the plates.','blog/balloon-decoration-home-parties','Decor for dining areas and small rooms'],
+    ['What party decorations work well for adults?','Choose a short palette such as navy and gold, black and white, or soft neutrals, and one large piece instead of many small ones. A backdrop with a name or a milestone number works well for photos. Add warm lighting and flowers for a dinner or an anniversary.','blog/50th-birthday-balloon-decorations','See milestone birthday ideas'],
+    ['Can you make a setup I found in one of your guides?','Yes. Send us the link or a screenshot with your event date, address and a photo of your space. We’ll adjust the size and colours to fit your room and reply with a quote.','#contact','Ask for a quote'],
+  ]; ?>
+  <section class="soft home-faq-section blog-faq"><div class="hd-wrap"><div class="section-head"><span class="eyebrow">Quick answers</span><h2>Party Decorating Questions</h2><p>What to put up, when to start and where to spend your budget.</p></div><div class="faq-list">
+    <?php $blog_faq_schema=[]; foreach($blog_faqs as $i=>$f): $blog_faq_schema[]=['@type'=>'Question','name'=>$f[0],'acceptedAnswer'=>['@type'=>'Answer','text'=>$f[1]]]; ?><details <?php echo $i===0?'open':''; ?>><summary><?php echo esc_html($f[0]); ?></summary><p><?php echo esc_html($f[1]); ?> <a href="<?php echo esc_url($f[2][0]==='#'?home_url('/'.$f[2]):home_url('/'.$f[2].'/')); ?>"><?php echo esc_html($f[3]); ?></a>.</p></details><?php endforeach; ?>
+  </div></div><script type="application/ld+json"><?php echo wp_json_encode(['@context'=>'https://schema.org','@type'=>'FAQPage','mainEntity'=>$blog_faq_schema],JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE); ?></script></section>
+  <?php endif; ?>
 </div>
 <?php get_footer(); ?>

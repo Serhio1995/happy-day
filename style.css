@@ -2108,7 +2108,8 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
   .blog-grid .blog-card:last-child:nth-child(odd){grid-column:1/-1!important;display:grid;grid-template-columns:1fr 1fr}
   .blog-grid .blog-card:last-child:nth-child(odd) .blog-card-image{height:100%;min-height:280px;aspect-ratio:auto}
 }
-.blog-index-head p a{color:#c93f72;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.blog-index-head p a,.blog-faq .faq-list p a{color:#c93f72;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.blog-faq{padding:88px 0 96px}@media(max-width:600px){.blog-faq{padding:62px 0 70px}}
 
 /* Blog page header background: faint outline doodles on the empty right side,
    fading out before they reach the text. Archives keep the plain gradient. */
