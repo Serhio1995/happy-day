@@ -109,6 +109,35 @@ document.addEventListener('DOMContentLoaded',()=>{
   setQuoteEventTypes();
   document.addEventListener('wpcf7reset',setQuoteEventTypes);
 
+  // Lazy images, reviews and the Instagram feed load while the page scrolls to an
+  // anchor and push the target down, so "Request a Quote" links stopped short of
+  // the form. Re-align once scrolling settles, until the visitor takes over.
+  const settleOnTarget=hash=>{
+    let target=null;
+    try{target=hash.length>1?document.getElementById(decodeURIComponent(hash.slice(1))):null;}catch(error){}
+    if(!target) return;
+    const userEvents=['wheel','touchstart','keydown','pointerdown'];
+    const deadline=Date.now()+8000;
+    let lastY=-1;
+    const stop=()=>{
+      clearInterval(timer);
+      userEvents.forEach(type=>window.removeEventListener(type,stop));
+    };
+    const timer=setInterval(()=>{
+      if(Date.now()>deadline){stop();return;}
+      const y=Math.round(window.scrollY);
+      const offset=target.getBoundingClientRect().top-(parseFloat(getComputedStyle(target).scrollMarginTop)||0);
+      if(y===lastY&&Math.abs(offset)>8) target.scrollIntoView({behavior:'instant',block:'start'});
+      lastY=Math.round(window.scrollY);
+    },200);
+    userEvents.forEach(type=>window.addEventListener(type,stop,{passive:true}));
+  };
+  if(location.hash) settleOnTarget(location.hash);
+  document.addEventListener('click',event=>{
+    const link=event.target.closest('a[href*="#"]');
+    if(link&&link.hash&&link.pathname===location.pathname&&link.host===location.host) settleOnTarget(link.hash);
+  });
+
   // Quote form sending: wait for the spam check, block double sends, and show
   // a clear result instead of CF7's small line under the button.
   const CHECK_TIMEOUT=25000;

@@ -2038,3 +2038,15 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .hd-quote-contact:hover{border-color:#ef709d}
 .hd-quote-contact i{color:#df5686}
 .hd-quote-again{margin-top:22px;padding:8px 0;border:0;background:none;color:#c93f72;font:inherit;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* Blog articles: wide tables scroll inside their own box instead of stretching
+   the page on phones; buttons and captions keep their own look. */
+.single-blog-content{min-width:0}
+.single-blog-content .wp-block-table{overflow-x:auto}
+.single-blog-content .wp-block-button__link{text-decoration:none}
+.single-blog-content .wp-block-buttons{margin:8px 0 28px}
+.single-blog-content figcaption{font-size:14px;line-height:1.5}
+@media(max-width:600px){.single-blog-content .wp-block-table table{font-size:14px;line-height:1.45}}
+
+/* Keep the quote section's heading clear of the sticky header after a jump. */
+#service-quote,.hd-home #contact{scroll-margin-top:60px}
