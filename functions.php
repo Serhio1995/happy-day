@@ -918,3 +918,22 @@ add_filter('login_errors',function(){return 'The login details are incorrect.';}
 add_action('pre_ping',function(&$links){$home=home_url();foreach($links as $key=>$link){if(strpos($link,$home)===0) unset($links[$key]);}});
 
 require_once get_template_directory().'/inc/location-seo.php';
+
+/* Twelve posts per page fill complete rows in the blog grid: 3 columns on
+   desktop, 2 on tablets. */
+function hd_blog_posts_per_page($query){
+  if(is_admin()||!$query->is_main_query()) return;
+  if($query->is_home()||$query->is_category()||$query->is_tag()||$query->is_author()||$query->is_date()||$query->is_search()) $query->set('posts_per_page',12);
+}
+add_action('pre_get_posts','hd_blog_posts_per_page');
+
+/* Fewer pages than before: send page numbers that no longer exist to the first
+   page of the same blog list instead of a 404. */
+function hd_redirect_missing_blog_page(){
+  if(!is_404()||(int)get_query_var('paged')<2) return;
+  $path=(string)wp_parse_url($_SERVER['REQUEST_URI']??'',PHP_URL_PATH);
+  if(!preg_match('#^(.*/blog/(?:category/[^/]+/)?)page/\d+/?$#',$path,$match)) return;
+  wp_safe_redirect(home_url($match[1]),301);
+  exit;
+}
+add_action('template_redirect','hd_redirect_missing_blog_page');

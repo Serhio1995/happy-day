@@ -2095,3 +2095,16 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 .single-post .site-main{overflow:clip}
 .single-blog-aside{position:sticky;top:150px}
 .single-aside-card{position:relative;top:auto}
+
+/* A single card left over in the last row of the blog grid fills the row as a
+   wide card, photo on the left, instead of standing alone. */
+@media(min-width:1001px){
+  .blog-grid .blog-card:last-child:nth-child(3n+1){grid-column:1/-1!important;display:grid;grid-template-columns:1.1fr 1fr}
+  .blog-grid .blog-card:last-child:nth-child(3n+1) .blog-card-image{height:100%;min-height:340px;aspect-ratio:auto}
+  .blog-grid .blog-card:last-child:nth-child(3n+1) .blog-card-body{padding:38px 40px 32px}
+  .blog-grid .blog-card:last-child:nth-child(3n+1) h2{font-size:30px}
+}
+@media(min-width:601px) and (max-width:1000px){
+  .blog-grid .blog-card:last-child:nth-child(odd){grid-column:1/-1!important;display:grid;grid-template-columns:1fr 1fr}
+  .blog-grid .blog-card:last-child:nth-child(odd) .blog-card-image{height:100%;min-height:280px;aspect-ratio:auto}
+}
