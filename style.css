@@ -448,7 +448,7 @@ body.hd-gallery-lightbox-open{overflow:hidden}
 }
 .hd-instagram-head{
   display:flex;
-  align-items:flex-end;
+  align-items:center;
   justify-content:space-between;
   gap:42px;
   margin-bottom:34px;
