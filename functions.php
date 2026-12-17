@@ -767,6 +767,33 @@ function hd_quote_form_id(){
   return 0;
 }
 
+/* Call-to-action copy for a blog post: the card under the article and the
+   sidebar card. Proposal posts lead to the engagement page's quote form, where
+   the occasion is already selected; every other post keeps the general copy. */
+function hd_blog_cta_copy(){
+  $slug=(string)get_post_field('post_name',get_queried_object_id());
+  if(strpos($slug,'proposal')!==false) return [
+    'eyebrow'=>'Planning to propose?',
+    'title'=>'You ask the question. We set up the room.',
+    'text'=>'Marry Me letters, heart balloons, flowers and candles at home, in a hotel suite or in a restaurant, ready before your partner walks in. Send your date and address to get a price.',
+    'button'=>'Get a Proposal Quote',
+    'url'=>hd_local_url('services/engagement-balloons').'#service-quote',
+    'aside_eyebrow'=>'Planning to propose?',
+    'aside_title'=>'Is your date free?',
+    'aside_text'=>'Send us the date, the address and a photo of the room. We’ll reply with a setup and a price.',
+  ];
+  return [
+    'eyebrow'=>'Ready when you are',
+    'title'=>'Let’s design this for your celebration.',
+    'text'=>'Custom, colour-matched balloon installations for birthdays, weddings, corporate events and every moment worth marking — planned around your date, venue and palette across Toronto & the GTA.',
+    'button'=>'Request a Quote',
+    'url'=>hd_local_url('contact'),
+    'aside_eyebrow'=>'Planning an event?',
+    'aside_title'=>'Let’s create your moment.',
+    'aside_text'=>'Tell us your date, venue, colours, and the setup you have in mind.',
+  ];
+}
+
 function hd_render_quote_form($event_type=''){
   $id=hd_quote_form_id();
   if(!$id||!shortcode_exists('contact-form-7')){
