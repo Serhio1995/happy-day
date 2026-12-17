@@ -2086,10 +2086,9 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 @media(max-width:600px){.single-blog-content .wp-block-table table{font-size:14px}.single-blog-content .wp-block-table th,.single-blog-content .wp-block-table td{padding:11px 9px}.single-blog-content .wp-block-table th{font-size:13px}}
 
 /* The column names of a long table stay under the site header while it scrolls.
-   site.js adds hd-table-fits when the table is no wider than the column; wider
-   tables keep their own sideways scrolling, which sticky cannot work inside. */
-.single-blog-content .wp-block-table.hd-table-fits{overflow:clip}
-.single-blog-content .hd-table-fits thead th,.single-blog-content .hd-table-fits tbody:first-child tr:first-child th{position:sticky;z-index:2;top:var(--hd-header-height,118px);box-shadow:0 1px 0 #f1d9e2}
+   site.js adds hd-table-long only to tables taller than the visible screen. */
+.single-blog-content .wp-block-table.hd-table-long{overflow:clip}
+.single-blog-content .hd-table-long thead th,.single-blog-content .hd-table-long tbody:first-child tr:first-child th{position:sticky;z-index:2;top:var(--hd-header-height,118px);box-shadow:0 1px 0 #f1d9e2}
 /* overflow:hidden on .site-main turns sticky off; clip hides the same overflow
    without that. The sidebar card was already meant to follow the reader: the
    whole sidebar sticks, so the card does not slide over the links below it. */
