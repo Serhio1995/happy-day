@@ -779,8 +779,8 @@ function hd_blog_cta_copy(){
     'button'=>'Get a Proposal Quote',
     'url'=>hd_local_url('services/engagement-balloons').'#service-quote',
     'aside_eyebrow'=>'Planning to propose?',
-    'aside_title'=>'Is your date free?',
-    'aside_text'=>'Send us the date, the address and a photo of the room. We’ll reply with a setup and a price.',
+    'aside_title'=>'We’ll decorate the room.',
+    'aside_text'=>'Balloons, Marry Me letters, flowers and candles for your proposal. Send the date and address to get a price.',
   ];
   return [
     'eyebrow'=>'Ready when you are',
