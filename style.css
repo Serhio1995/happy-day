@@ -2050,3 +2050,37 @@ ol.hd-zones .hd-zone-2 .hd-zone-band,ol.hd-zones .hd-zone-3 .hd-zone-band{backgr
 
 /* Keep the quote section's heading clear of the sticky header after a jump. */
 #service-quote,.hd-home #contact{scroll-margin-top:60px}
+
+/* Photo blocks in blog articles (Media & Text block): the photo, text and button
+   form one piece as wide as the column. hd-photo-card is the call to action,
+   hd-photo-row illustrates a paragraph. */
+.single-blog-content .hd-photo-card,.single-blog-content .hd-photo-row{display:grid;align-items:center;margin:38px 0}
+.single-blog-content .hd-photo-card{overflow:hidden;align-items:stretch;border-radius:18px 46px 18px 18px;background:#fff0f5}
+.single-blog-content .hd-photo-card .wp-block-media-text__media,.single-blog-content .hd-photo-row .wp-block-media-text__media{align-self:stretch;margin:0}
+.single-blog-content .hd-photo-card img,.single-blog-content .hd-photo-row img{display:block;width:100%;height:100%;min-height:390px;object-fit:cover}
+.single-blog-content .hd-photo-card img{border-radius:0}
+.single-blog-content .hd-photo-card .wp-block-media-text__content{align-self:center;padding:32px 36px}
+.single-blog-content .hd-photo-row .wp-block-media-text__content{padding:0 0 0 36px}
+.single-blog-content .hd-photo-row h3{margin-top:0}
+.single-blog-content .hd-photo-card p{margin:0 0 14px;font-size:16px;line-height:1.65}
+.single-blog-content .hd-photo-card p:first-child{color:var(--navy);font-size:26px;line-height:1.18;letter-spacing:-.025em}
+.single-blog-content .hd-photo-card .wp-block-buttons{margin:22px 0 20px}
+.single-blog-content .hd-photo-card .wp-block-button__link{padding:15px 24px;font-size:15px;line-height:1.3}
+.single-blog-content .hd-photo-card p:last-child,.single-blog-content .hd-photo-row p:last-child{margin-bottom:0}
+.single-blog-content .hd-photo-card p:last-child{font-size:14px}
+@media(max-width:600px){
+  .single-blog-content .hd-photo-card,.single-blog-content .hd-photo-row{grid-template-columns:1fr!important;margin:32px 0}
+  .single-blog-content .hd-photo-card img,.single-blog-content .hd-photo-row img{min-height:0;height:auto;aspect-ratio:4/5}
+  .single-blog-content .hd-photo-card .wp-block-media-text__content{padding:26px 22px 28px}
+  .single-blog-content .hd-photo-row .wp-block-media-text__content{padding:24px 0 0}
+  .single-blog-content .hd-photo-card .wp-block-button,.single-blog-content .hd-photo-card .wp-block-button__link{width:100%}
+}
+
+/* Comparison tables in the same soft style instead of the default dark grid. */
+.single-blog-content .hd-blog-table{margin:30px 0;border:1px solid #f1d9e2;border-radius:18px 46px 18px 18px;background:#fff}
+.single-blog-content .hd-blog-table table{width:100%;margin:0;border:0;border-collapse:collapse;font-size:15px;line-height:1.5}
+.single-blog-content .hd-blog-table th,.single-blog-content .hd-blog-table td{padding:14px 18px;border:0;border-top:1px solid #f5e4ea;text-align:left;vertical-align:top}
+.single-blog-content .hd-blog-table thead{border:0}
+.single-blog-content .hd-blog-table th{border-top:0;background:#fff0f5;color:var(--navy);font-size:14px;font-weight:800}
+.single-blog-content .hd-blog-table strong{color:var(--navy)}
+@media(max-width:600px){.single-blog-content .hd-blog-table table{font-size:14px}.single-blog-content .hd-blog-table th,.single-blog-content .hd-blog-table td{padding:11px 9px}.single-blog-content .hd-blog-table th{font-size:13px}}
