@@ -41,8 +41,8 @@ get_header();
     <div class="hd-gallery-hero-orb hd-gallery-hero-orb-two" aria-hidden="true"></div>
     <div class="hd-wrap hd-gallery-hero-grid">
       <div class="hd-gallery-hero-copy">
-        <h1>Balloon Decoration<br>Ideas &amp; Real Photos</h1>
-        <p>Browse real balloon decoration photos and ideas from Happy Day Toronto: balloon arches, garlands, backdrops and themed setups for birthdays, weddings, baby and bridal showers, corporate events and milestones across Toronto and the GTA.</p>
+        <h1>Balloon Decoration<br>Photos &amp; Pictures</h1>
+        <p>Balloon decoration photos from real Happy Day Toronto events: arches, garlands, backdrops, ceiling installations and number displays we set up for birthdays, baby showers, bar and bat mitzvahs, anniversaries and corporate parties across Toronto and the GTA.</p>
         <a class="hd-gallery-hero-link" href="<?php echo esc_url(home_url('/contact/')); ?>">
           Plan your balloon decor <span aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
         </a>
@@ -69,9 +69,9 @@ get_header();
     <div class="hd-wrap">
       <header class="hd-gallery-heading">
         <div>
-          <h2 id="gallery-heading">Browse Balloon Decoration Ideas by Celebration</h2>
+          <h2 id="gallery-heading">Balloon Decoration Gallery by Celebration</h2>
         </div>
-        <p>Every photo is a real balloon decoration we designed and installed. Filter the gallery by celebration — birthdays, weddings, baby and bridal showers, corporate events — or by style, such as balloon arches, garlands and backdrops.</p>
+        <p>Every picture shows balloon decor our team built. Filter by celebration or style, then open any photo to see it full size. For planning advice, read our <a href="<?php echo esc_url(home_url('/blog/balloon-decoration-ideas/')); ?>">balloon decoration ideas</a>.</p>
       </header>
 
       <div class="hd-gallery-filter-shell">
@@ -123,13 +123,13 @@ get_header();
       </div>
 
       <div class="hd-gallery-empty" hidden>
-        <h3>No balloon decor photos in this category yet.</h3>
-        <p>Pick another filter to see more balloon decoration ideas.</p>
+        <h3>No balloon decoration photos in this category yet.</h3>
+        <p>Pick another filter to see more balloon decor pictures.</p>
       </div>
 
       <div class="hd-gallery-more-wrap" hidden>
         <button class="hd-gallery-more" type="button" aria-controls="hd-gallery-grid" aria-expanded="false">
-          <span>Show more balloon decor</span>
+          <span>Show more photos</span>
           <small><b class="hd-gallery-more-count">0</b> more</small>
           <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
         </button>
@@ -140,7 +140,7 @@ get_header();
   <?php if (!empty($gallery_faqs)): ?>
   <section class="service-faq">
     <div class="hd-wrap">
-      <h2>Balloon Decoration Ideas: Frequently Asked Questions</h2>
+      <h2>Balloon Decoration Photos: Frequently Asked Questions</h2>
       <div class="faq-list">
         <?php foreach ($gallery_faqs as $i=>$faq): ?>
           <details <?php echo $i===0?'open':''; ?>><summary><?php echo esc_html($faq['q']); ?></summary><p><?php echo wp_kses_post($faq['a']); ?></p></details>
@@ -164,7 +164,7 @@ get_header();
   <section class="hd-gallery-cta">
     <div class="hd-wrap hd-gallery-cta-inner">
       <div><span>Seen balloon decor you love?</span><h2>Let’s Create Yours.</h2></div>
-      <p>Tell us which balloon decoration ideas from our gallery caught your eye, plus your event type, venue and colours. We’ll design a custom balloon setup for your celebration in Toronto or the GTA.</p>
+      <p>Send us the gallery photo that caught your eye, plus your event date, venue and colours. We’ll design a custom balloon setup for your celebration in Toronto or the GTA.</p>
       <a href="<?php echo esc_url(home_url('/contact/')); ?>">Request a Quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
   </section>
